@@ -64,6 +64,7 @@ Options:
   -x, --proxy <url>             Use the specified proxy (example: "socks5://username:password@127.0.0.1:1234")
   --days <days>                 Number of days for which the program will be loaded (defaults to the value from the site config)
   --maxConnections <number>     Number of concurrent requests (default: 1)
+  --paceSites                   Serialize per site and pause a site on HTTP 429
   --gzip [path]                 Specifies whether or not to create a compressed version of the guide (default: false)
   --json [path]                 Specifies whether or not to create a JSON version of the guide (default: false)
   --curl                        Display each request as CURL (default: false)
@@ -84,6 +85,8 @@ npm run grab --- --sites=example1.com,example2.com --output=guides/{site}.xml
 ```
 
 ### Parallel downloading
+
+For mixed lineups, `--paceSites --maxConnections=5 --delay=3000` queues earlier dates first and runs at most one channel job per site at a time, up to five globally. A reported HTTP 429 skips remaining jobs for that site until the next run. The output can therefore contain channels without listings. Check the log before replacing a previous guide.
 
 By default, the guide for each channel is downloaded one by one, but you can change this behavior by increasing the number of simultaneous requests using the `--maxConnections` attribute:
 

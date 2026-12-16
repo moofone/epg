@@ -4,7 +4,7 @@ import { CurlBody } from 'curl-generator/dist/bodies/body'
 import { Channel, Guide, Program } from '../../models'
 import { SocksProxyAgent } from 'socks-proxy-agent'
 import defaultConfig from '../../default.config'
-import pLimit from 'p-limit'
+import { SiteQueue } from './siteQueue'
 import { Storage } from '@freearhey/storage-js'
 import { CurlGenerator } from 'curl-generator'
 import { QueueItem } from '../../types/queue'
@@ -56,6 +56,7 @@ program
       .argParser(parseNumber)
       .env('DAYS')
   )
+  .option('--paceSites', 'Serialize each site and pause it after HTTP 429')
   .addOption(
     new Option('--maxConnections <number>', 'Limit on the number of concurrent requests')
       .argParser(parseNumber)
@@ -85,6 +86,7 @@ interface GrabOptions {
   json?: boolean | string
   curl?: boolean
   debug?: boolean
+  paceSites?: boolean
   maxConnections?: number
   timeout?: number
   delay?: number
@@ -244,7 +246,7 @@ async function main() {
   }
 
   const maxConnections = globalConfig.maxConnections || defaultConfig.maxConnections
-  const limit = pLimit(maxConnections)
+  const scheduler = new SiteQueue(maxConnections, !!options.paceSites)
 
   const channels = new Collection<Channel>()
   const programs = new Collection<Program>()
@@ -256,9 +258,15 @@ async function main() {
   const timer = new Timer()
   timer.start()
 
-  const requests = queue.all().map((queueItem: QueueItem) =>
-    limit(async () => {
+  const items = [...queue.all()]
+  if (options.paceSites) items.sort((a, b) => a.date.valueOf() - b.date.valueOf())
+  const requests = items.map((queueItem: QueueItem) =>
+    scheduler.run(queueItem.channel.site, async paused => {
       const { channel, config, date } = queueItem
+      if (paused) {
+        channels.add(channel)
+        return
+      }
 
       if (!channel.logo) {
         if (config.logo) {
@@ -282,6 +290,9 @@ async function main() {
           if (i < total) i++
 
           if (error) {
+            if (scheduler.pauseOnLimit(channel.site, error)) {
+              logger.info(`rate-limited: ${channel.site}; paused for this run`)
+            }
             logger.info(`    ERR: ${error.message}`)
           }
         }
