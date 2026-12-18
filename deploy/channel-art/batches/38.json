@@ -1,0 +1,444 @@
+[
+ {
+  "brandID": "B0760",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE ROMANCES",
+  "rowNames": [
+   "US| MUSIC CHOICE ROMANCES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoiceRomances.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceRomances.us",
+    "name": "Music Choice Romances",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0761",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE TROPICALES",
+  "rowNames": [
+   "US: MUSIC CHOICE TROPICALES HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "MusicChoiceTropicales.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceTropicales.us",
+    "name": "Music Choice Tropicales",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0762",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 13 LOS ANGELES (KCOP)",
+  "rowNames": [
+   "US| MY 13 LOS ANGELES (KCOP)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0763",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 20 HOUSTON TX (KTXH)",
+  "rowNames": [
+   "US| MY 20 HOUSTON TX (KTXH)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (KTXH) Houston, TX"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0764",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 21 HARRISBURG PA (WHP)",
+  "rowNames": [
+   "US| MY 21 HARRISBURG PA (WHP)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (WHP-DT2) Harrisburg, PA"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0765",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 22 PITTSBURGH PA (WPNT)",
+  "rowNames": [
+   "US| MY 22 PITTSBURGH PA (WPNT)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (WPNT) Pittsburgh, PA"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0766",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 28 DURHAM NC (WRDC)",
+  "rowNames": [
+   "US| MY 28 DURHAM NC (WRDC)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (WRDC) Raleigh, NC"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0767",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 30 NASHVILLE TN (WUXP)",
+  "rowNames": [
+   "US| MY 30 NASHVILLE TN (WUXP)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (WUXP) Nashville, TN"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0768",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 33 MIAMI FL (WBFS)",
+  "rowNames": [
+   "US| MY 33 MIAMI FL (WBFS)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (WBFS) Miami, FL"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0769",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 33 (WBFS) Miami (F)",
+  "rowNames": [
+   "US: MY 33 (WBFS) Miami (F) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0770",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 38 BOSTON MA (WSBK)",
+  "rowNames": [
+   "US| MY 38 BOSTON MA (WSBK)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.WSBK (TV-38) Boston"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0771",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 48 GREENSBORO NC (WMYV)",
+  "rowNames": [
+   "US| MY 48 GREENSBORO NC (WMYV)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (WMYV) Winston-Salem, NC"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0772",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 49 BUFFALO NY (WNYO)",
+  "rowNames": [
+   "US: MY 49 BUFFALO NY (WNYO)",
+   "US| MY 49 BUFFALO NY (WNYO)"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (WNYO) Buffalo, NY"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0773",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 49 PADUCAH KY (WDKA)",
+  "rowNames": [
+   "US| MY 49 PADUCAH KY (WDKA)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (WDKA) Paducah, KY"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0774",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 50 CHICAGO IL (WPWR)",
+  "rowNames": [
+   "US| MY 50 CHICAGO IL (WPWR)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.My50 Chicago, IL"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0775",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 53 WILLIAMSPORT PA (WQMY)",
+  "rowNames": [
+   "US| MY 53 WILLIAMSPORT PA (WQMY)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (WQMY) Williamsport, PA"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0776",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 55 CHARLOTTE NC (WMYT)",
+  "rowNames": [
+   "US| MY 55 CHARLOTTE NC (WMYT)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (WMYT) Charlotte, NC"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0777",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 62 KANSAS CITY MO (KSMO)",
+  "rowNames": [
+   "US| MY 62 KANSAS CITY MO (KSMO)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (KSMO) Kansas City, MO"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0778",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 9 SECAUCUS NY (WWOR)",
+  "rowNames": [
+   "US| MY 9 SECAUCUS NY (WWOR)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (WWOR) New York, NY"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0779",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 9 WWOR NEW YORK",
+  "rowNames": [
+   "US: MY 9 WWOR NEW YORK"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

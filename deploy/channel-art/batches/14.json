@@ -1,0 +1,432 @@
+[
+ {
+  "brandID": "B0280",
+  "country": "US",
+  "kind": "channel",
+  "key": "B R MAX SPORTS EVENTS 2",
+  "rowNames": [
+   "US: B/R MAX SPORTS EVENTS 2 ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0281",
+  "country": "US",
+  "kind": "channel",
+  "key": "B R MAX SPORTS EVENTS 3",
+  "rowNames": [
+   "US: B/R MAX SPORTS EVENTS 3 ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0282",
+  "country": "US",
+  "kind": "channel",
+  "key": "B R MAX SPORTS EVENTS 4",
+  "rowNames": [
+   "US: B/R MAX SPORTS EVENTS 4 ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0283",
+  "country": "US",
+  "kind": "channel",
+  "key": "B R MAX SPORTS EVENTS 5",
+  "rowNames": [
+   "US: B/R MAX SPORTS EVENTS 5 ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0284",
+  "country": "US",
+  "kind": "channel",
+  "key": "B R MAX SPORTS EVENTS 6",
+  "rowNames": [
+   "US: B/R MAX SPORTS EVENTS 6 ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0285",
+  "country": "US",
+  "kind": "channel",
+  "key": "B R MAX SPORTS EVENTS 7",
+  "rowNames": [
+   "US: B/R MAX SPORTS EVENTS 7 ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0286",
+  "country": "US",
+  "kind": "channel",
+  "key": "B R MAX SPORTS EVENTS 8",
+  "rowNames": [
+   "US: B/R MAX SPORTS EVENTS 8 ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0287",
+  "country": "US",
+  "kind": "channel",
+  "key": "B R MAX SPORTS EVENTS 9",
+  "rowNames": [
+   "US: B/R MAX SPORTS EVENTS 9 ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0288",
+  "country": "US",
+  "kind": "channel",
+  "key": "BABY DADDY",
+  "rowNames": [
+   "US: BABY DADDY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0289",
+  "country": "US",
+  "kind": "channel",
+  "key": "BACK TO THE FUTURE",
+  "rowNames": [
+   "US: BACK TO THE FUTURE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0290",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLERS",
+  "rowNames": [
+   "US: BALLERS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0291",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS ARIZONA",
+  "rowNames": [
+   "US: BALLY SPORTS ARIZONA HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "BallySportsArizona.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BallySportsArizona.us",
+    "name": "Bally Sports Arizona",
+    "closed": "2023-10-21",
+    "website": "https://www.ballysports.com/arizona/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/SmZoEph.png",
+      "w": 512,
+      "h": 365,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0292",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS ARIZONA PLUS",
+  "rowNames": [
+   "US: BALLY SPORTS ARIZONA PLUS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "BallySportsArizonaPlus.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BallySportsArizonaPlus.us",
+    "name": "Bally Sports Arizona Plus",
+    "closed": "2023-10-21",
+    "website": "https://www.ballysports.com/arizona/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/p0RMElK.png",
+      "w": 151,
+      "h": 135,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0293",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS CINCINNATI",
+  "rowNames": [
+   "US: BALLY SPORTS CINCINNATI HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0294",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS CINCINNATI PLUS",
+  "rowNames": [
+   "US: BALLY SPORTS CINCINNATI PLUS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0295",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS DETROIT",
+  "rowNames": [
+   "US: BALLY SPORTS DETROIT HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkDetroit.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkDetroit.us",
+    "name": "FanDuel Sports Network Detroit",
+    "closed": null,
+    "website": "http://fanduelsportsNetworknetwork.com/detroit",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/FanDuel_Sports_Network_Detroit_logo.svg",
+      "w": 142,
+      "h": 49,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0296",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS DETROIT PLUS",
+  "rowNames": [
+   "US: BALLY SPORTS DETROIT PLUS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0297",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS FLORIDA (MIAMI)",
+  "rowNames": [
+   "US: BALLY SPORTS FLORIDA (MIAMI) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0298",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS GREAT LAKES",
+  "rowNames": [
+   "US: BALLY SPORTS GREAT LAKES HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkGreatLakes.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkGreatLakes.us",
+    "name": "FanDuel Sports Network Great Lakes",
+    "closed": "2025-03-01",
+    "website": "https://fanduelsportsNetworknetwork.com/ohio-greatlakes/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/OyZZ2J5.png",
+      "w": 512,
+      "h": 368,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0299",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS INDIANA",
+  "rowNames": [
+   "US: BALLY SPORTS INDIANA HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkIndiana.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkIndiana.us",
+    "name": "FanDuel Sports Network Indiana",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/indiana/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/HrtNQLu.png",
+      "w": 512,
+      "h": 367,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ }
+]

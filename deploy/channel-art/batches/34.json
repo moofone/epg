@@ -1,0 +1,544 @@
+[
+ {
+  "brandID": "B0680",
+  "country": "US",
+  "kind": "channel",
+  "key": "IN THE HEAT OF THE NIGHT",
+  "rowNames": [
+   "US: IN THE HEAT OF THE NIGHT 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0681",
+  "country": "US",
+  "kind": "channel",
+  "key": "INDIEPLEX",
+  "rowNames": [
+   "US: INDIEPLEX HD",
+   "US| INDIEPLEX HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "INDIEplex.us",
+   "IndiePlex.us",
+   "epg:INDIEplex.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "IndiePlex.us",
+    "name": "IndiePlex",
+    "closed": null,
+    "website": "https://www.starz.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Indieplex_logo.svg/960px-Indieplex_logo.svg.png",
+      "w": 960,
+      "h": 186,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0682",
+  "country": "US",
+  "kind": "channel",
+  "key": "INFOWARS TV",
+  "rowNames": [
+   "US: INFOWARS TV HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0683",
+  "country": "US",
+  "kind": "channel",
+  "key": "INK MASTER",
+  "rowNames": [
+   "US: INK MASTER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "InkMaster.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "InkMaster.us@SD",
+    "names": [
+     "Ink Master"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "InkMaster.us",
+    "name": "Ink Master",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/ink-master",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/DiBojYh.png",
+      "w": 438,
+      "h": 160,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/655f2d713944b60008bc7e90/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/655f2d713944b60008bc7e90/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0684",
+  "country": "US",
+  "kind": "channel",
+  "key": "ION MYSTERY",
+  "rowNames": [
+   "US: ION MYSTERY ᴿᴬᵂ",
+   "US: ION MYSTERY"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "IONMystery.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "WNCN174.us@SD",
+    "names": [
+     "ION Mystery (WNCN4) Goldsboro, NC"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "WRALTV54.us@SD",
+    "names": [
+     "ION Mystery (WRAL-TV4) Raleigh, NC"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "WRPXTV473.us@SD",
+    "names": [
+     "ION Mystery (WRPX-TV3) Raleigh-Durham, NC"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "WYOU222.us@SD",
+    "names": [
+     "WYOU ION Mystery"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "IONMystery.us",
+    "name": "ION Mystery",
+    "closed": null,
+    "website": "https://ionmystery.com/",
+    "logos": [
+     {
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjYpxzUVryBYUpJKt2cGw-xXkltOtiqS5qiVYSzQi23_sK3U4fQIexnHaGfW7NTpWQeaE&usqp=CAU",
+      "w": 225,
+      "h": 225,
+      "fmt": "JPEG",
+      "feed": null
+     },
+     {
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkm47c3kk6adkBxuYm7q6mFKqr0a_xu9iiOw&s",
+      "w": 225,
+      "h": 225,
+      "fmt": "JPEG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/gvIbj7R.jpeg",
+      "w": 225,
+      "h": 225,
+      "fmt": "JPEG",
+      "feed": null
+     },
+     {
+      "url": "https://i.postimg.cc/mDjtJBYs/logo.jpg",
+      "w": 225,
+      "h": 225,
+      "fmt": "JPEG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0685",
+  "country": "US",
+  "kind": "channel",
+  "key": "JACKASS",
+  "rowNames": [
+   "US: JACKASS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0686",
+  "country": "US",
+  "kind": "channel",
+  "key": "JACKIE CHAN ADVENTURES",
+  "rowNames": [
+   "US: JACKIE CHAN ADVENTURES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0687",
+  "country": "US",
+  "kind": "channel",
+  "key": "JOHNNY CARSON TV",
+  "rowNames": [
+   "US| JOHNNY CARSON TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [
+   "JohnnyCarsonTV.us",
+   "epg:JohnnyCarsonTV.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "JohnnyCarsonTV.us@SD",
+    "names": [
+     "Johnny Carson TV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "JohnnyCarsonTV.us",
+    "name": "Johnny Carson TV",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/johnny-carson-tv",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/KBTqpJ7.png",
+      "w": 328,
+      "h": 248,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0688",
+  "country": "US",
+  "kind": "channel",
+  "key": "JONNY QUEST",
+  "rowNames": [
+   "US: JONNY QUEST 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0689",
+  "country": "US",
+  "kind": "channel",
+  "key": "JURASSIC WORLD: CAMP CRETACEOUS",
+  "rowNames": [
+   "US: JURASSIC WORLD: CAMP CRETACEOUS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0690",
+  "country": "US",
+  "kind": "channel",
+  "key": "JUST GOOD FRIENDS",
+  "rowNames": [
+   "US: JUST GOOD FRIENDS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0691",
+  "country": "US",
+  "kind": "channel",
+  "key": "JUSTICE CENTRAL",
+  "rowNames": [
+   "US: JUSTICE CENTRAL HD",
+   "US| JUSTICE CENTRAL HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:JusticeCentral.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "JusticeCentralTV.us",
+    "name": "Justice Central.TV",
+    "closed": null,
+    "website": "https://justicecentral.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/peuHszg.png",
+      "w": 246,
+      "h": 155,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0692",
+  "country": "US",
+  "kind": "channel",
+  "key": "KEEPING UP APPEARANCES",
+  "rowNames": [
+   "US: KEEPING UP APPEARANCES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0693",
+  "country": "US",
+  "kind": "channel",
+  "key": "KEEPING UP WITH THE KARDASHIANS",
+  "rowNames": [
+   "US: KEEPING UP WITH THE KARDASHIANS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0694",
+  "country": "US",
+  "kind": "channel",
+  "key": "KEY AND PEELE",
+  "rowNames": [
+   "US: KEY AND  PEELE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0695",
+  "country": "US",
+  "kind": "channel",
+  "key": "KEY TV",
+  "rowNames": [
+   "US: KEY TV HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "WCAYCD.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "WCAYCD.us",
+    "name": "WCAY-CD",
+    "closed": null,
+    "website": "https://wcay.floridakeystv.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/os2okGl.png",
+      "w": 400,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0696",
+  "country": "US",
+  "kind": "channel",
+  "key": "KING OF THE HILL",
+  "rowNames": [
+   "US: KING OF THE HILL 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0697",
+  "country": "US",
+  "kind": "channel",
+  "key": "KIRO 7 NEWS",
+  "rowNames": [
+   "US: KIRO 7 NEWS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0698",
+  "country": "US",
+  "kind": "channel",
+  "key": "KITCHEN NIGHTMARES UK",
+  "rowNames": [
+   "US: KITCHEN NIGHTMARES UK 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0699",
+  "country": "US",
+  "kind": "channel",
+  "key": "KITCHEN NIGHTMARES US",
+  "rowNames": [
+   "US: KITCHEN NIGHTMARES US 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

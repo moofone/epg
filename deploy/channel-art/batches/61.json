@@ -1,0 +1,19 @@
+[
+ {
+  "brandID": "B1220",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 920) | [FC|2025 UAH vs Spring Hill College Women`s] (2025-11-02 14:00:10)",
+  "rowNames": [
+   "US (Flo 920) | [FC|2025 UAH vs Spring Hill College _ Women`s] (2025-11-02 14:00:10)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

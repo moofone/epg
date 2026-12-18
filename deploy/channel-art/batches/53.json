@@ -1,0 +1,470 @@
+[
+ {
+  "brandID": "B1060",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM NEWS MO ST LOUIS",
+  "rowNames": [
+   "US| SPECTRUM NEWS MO ST LOUIS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1061",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM NEWS MO ST LOUIS- IP",
+  "rowNames": [
+   "US: SPECTRUM NEWS MO ST LOUIS- IP ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1062",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM NEWS - (NEW YORK) ROCHESTER",
+  "rowNames": [
+   "US: SPECTRUM NEWS - (NEW YORK) ROCHESTER ᴴᴰ",
+   "US| SPECTRUM NEWS - (NEW YORK) ROCHESTER"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1063",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM NEWS NY1",
+  "rowNames": [
+   "US: SPECTRUM NEWS NY1 ᴴᴰ",
+   "US: SPECTRUM NEWS - NY1 ᴴᴰ",
+   "US: SPECTRUM NEWS NY1 HD",
+   "US| SPECTRUM NEWS NY1"
+  ],
+  "rows": 5,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET",
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [
+   "SpectrumNewsNY1.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "SpectrumNewsNY1.us",
+    "name": "Spectrum News NY1",
+    "closed": null,
+    "website": "https://www.ny1.com/nyc/all-boroughs",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/rM8ENny.png",
+      "w": 511,
+      "h": 180,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1064",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM NEWS SAN ANTONIO",
+  "rowNames": [
+   "US: SPECTRUM NEWS SAN ANTONIO ᴴᴰ",
+   "US| SPECTRUM NEWS SAN ANTONIO"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1065",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM NOTICIAS NY1",
+  "rowNames": [
+   "US| SPECTRUM NOTICIAS NY1"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1066",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM OC16",
+  "rowNames": [
+   "US: SPECTRUM OC16 ᴴᴰ",
+   "US| SPECTRUM OC16",
+   "US| SPECTRUM OC16®"
+  ],
+  "rows": 3,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [
+   "SpectrumOC16.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "SpectrumOC16.us",
+    "name": "Spectrum OC16",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/4a/Oc16_Television.png",
+      "w": 200,
+      "h": 86,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1067",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM SPORTS 1",
+  "rowNames": [
+   "US: SPECTRUM SPORTS 1 ᴴᴰ",
+   "US| SPECTRUM SPORTS 1"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1068",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM SPORTS 2",
+  "rowNames": [
+   "US: SPECTRUM SPORTS 2 ᴴᴰ",
+   "US| SPECTRUM SPORTS 2"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1069",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM SPORTSNET [LA DODGERS]",
+  "rowNames": [
+   "US: SPECTRUM SPORTSNET [LA DODGERS]"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1070",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM XCAST",
+  "rowNames": [
+   "US: SPECTRUM XCAST ᴴᴰ",
+   "US| SPECTRUM XCast"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1071",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM XCAST 2",
+  "rowNames": [
+   "US: SPECTRUM XCAST 2 ᴴᴰ",
+   "US| SPECTRUM XCast 2"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1072",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM XCAST 3",
+  "rowNames": [
+   "US: SPECTRUM XCAST 3 ᴴᴰ",
+   "US| SPECTRUM XCast 3"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1073",
+  "country": "US",
+  "kind": "channel",
+  "key": "Sport Stak",
+  "rowNames": [
+   "US: Sport Stak"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "SportStak.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1074",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPORTSNET LA DODGERS",
+  "rowNames": [
+   "US: SPORTSNET LA DODGERS HD",
+   "US| SPORTSNET LA DODGERS HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1075",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPORTSNET LA LAKERS",
+  "rowNames": [
+   "US: SPORTSNET LA LAKERS HD",
+   "US| SPORTSNET LA LAKERS HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "epg:SPECSN Spectrum SportsNet HD"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1076",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPORTSNET PITTSBURGH",
+  "rowNames": [
+   "US| SPORTSNET PITTSBURGH HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "ATTSportsNetPittsburgh.us",
+   "epg:ATTSportsNetPittsburgh.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATTSportsNetPittsburgh.us",
+    "name": "AT&T SportsNet Pittsburgh",
+    "closed": "2023-12-31",
+    "website": "http://pittsburgh-attsn.att.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/3VcEarY.png",
+      "w": 512,
+      "h": 109,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ATTSportsNetPittsburghAlternate.us",
+    "name": "AT&T SportsNet Pittsburgh Alternate",
+    "closed": "2023-12-31",
+    "website": "http://pittsburgh-attsn.att.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/3LRJzqZ.png",
+      "w": 512,
+      "h": 109,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1077",
+  "country": "US",
+  "kind": "channel",
+  "key": "ST LOUIS BLUES",
+  "rowNames": [
+   "US: ST LOUIS BLUES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1078",
+  "country": "US",
+  "kind": "channel",
+  "key": "STADIUM 1",
+  "rowNames": [
+   "US: STADIUM 1 HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1079",
+  "country": "US",
+  "kind": "channel",
+  "key": "STADIUM 2",
+  "rowNames": [
+   "US: STADIUM 2 HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

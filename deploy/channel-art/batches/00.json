@@ -1,0 +1,885 @@
+[
+ {
+  "brandID": "B0000",
+  "country": "CA",
+  "kind": "channel",
+  "key": "A & E",
+  "rowNames": [
+   "CA: A & E"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "AE.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "AE.us@East",
+    "names": [
+     "A&E"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "AELatinAmerica.us@Brazil",
+    "names": [
+     "A&E"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "AE.us",
+    "name": "A&E",
+    "closed": null,
+    "website": "http://www.aetv.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
+      "w": 960,
+      "h": 499,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0001",
+  "country": "CA",
+  "kind": "channel",
+  "key": "A&E",
+  "rowNames": [
+   "CA| A&E HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "AE.us",
+   "epg:AandE.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "AE.us@East",
+    "names": [
+     "A&E"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "AELatinAmerica.us@Brazil",
+    "names": [
+     "A&E"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "AE.us",
+    "name": "A&E",
+    "closed": null,
+    "website": "http://www.aetv.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
+      "w": 960,
+      "h": 499,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0002",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ABBOTSFORD CANUCKS",
+  "rowNames": [
+   "CA: ABBOTSFORD CANUCKS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0003",
+  "country": "CA",
+  "kind": "channel",
+  "key": "APTN",
+  "rowNames": [
+   "CA: APTN",
+   "CA FR: APTN",
+   "CA| APTN HD"
+  ],
+  "rows": 3,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "APTN.ca",
+   "epg:APTN.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "APTN.ca",
+    "name": "APTN",
+    "closed": null,
+    "website": "https://www.aptntv.ca/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/APTN_Colour-300x300.svg/500px-APTN_Colour-300x300.svg.png",
+      "w": 500,
+      "h": 542,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0004",
+  "country": "CA",
+  "kind": "channel",
+  "key": "APTN (CA)",
+  "rowNames": [
+   "CA EN: APTN HD (CA)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "APTN.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0005",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ARY DIGITAL",
+  "rowNames": [
+   "CA| ARY DIGITAL"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "epg:AryDigital.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNARYDigital.ca",
+    "name": "ATN ARY Digital",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-ary-digital",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/wvwDcXF.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0006",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ARY DIGITAL THE MUSIK",
+  "rowNames": [
+   "CA| ARY DIGITAL THE MUSIK"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "epg:AryDigital.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0007",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ARY QTV",
+  "rowNames": [
+   "CA| ARY QTV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "epg:AryQtv.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0008",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ASSEMBLEE NATIONALE",
+  "rowNames": [
+   "CA| ASSEMBLEE NATIONALE HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FRENCH"
+  ],
+  "providerHints": [
+   "AssembleenationaleduQuebec.ca",
+   "epg:AssembleeNationale.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "AssembleenationaleduQuebec.ca@SD",
+    "names": [
+     "Assemblee nationale du Quebec",
+     "Le Canal de l'Assemblée"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "AssembleenationaleduQuebec.ca",
+    "name": "Assemblee nationale du Quebec",
+    "closed": null,
+    "website": "https://www.assnat.qc.ca/fr/abc-assemblee/assemblee-nationale/index.html",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/KFhhkEB.png",
+      "w": 461,
+      "h": 512,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0009",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN",
+  "rowNames": [
+   "CA| ATN"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNHD.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "ATNBanglaUK.uk@SD",
+    "names": [
+     "ATN"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNABPSanjha.ca",
+    "name": "ATN ABP Sanjha",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-abp-sanjha",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/lLYUclH.png",
+      "w": 83,
+      "h": 60,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ATNARYDigital.ca",
+    "name": "ATN ARY Digital",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-ary-digital",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/wvwDcXF.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ATNARYMusik.ca",
+    "name": "ATN ARY Musik",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-ary-musik",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/lqtbVpF.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ATNARYNews.ca",
+    "name": "ATN ARY News",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-ary-news",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/dmtIoKW.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ATNARYZauq.ca",
+    "name": "ATN ARY Zauq",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-ary-zauq",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/5awTqUx.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ATNAapkaColors.ca",
+    "name": "ATN Aapka Colors",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-aapka-colors",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/RlTJx1f.png",
+      "w": 85,
+      "h": 53,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ATNAasthaTV.ca",
+    "name": "ATN Aastha TV",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-aastha",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/rQ7930C.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ATNB4UMovies.ca",
+    "name": "ATN B4U Movies",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-b4u-movies",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/PUBxtpk.png",
+      "w": 83,
+      "h": 71,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ATNB4UMusic.ca",
+    "name": "ATN B4U Music",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-b4u-music",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/LacwebD.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ATNB4UPlus.ca",
+    "name": "ATN B4U Plus",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-b4u-plus",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/K0PIITv.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ATNBritAsiaTV.ca",
+    "name": "ATN Brit Asia TV",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-brit-asia",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/qyWgPW4.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ATNChannel.ca",
+    "name": "ATN Channel",
+    "closed": null,
+    "website": "http://asiantelevision.net/channel/atn-hd",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/9MXeTF0.png",
+      "w": 1000,
+      "h": 560,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0010",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN AASTHA",
+  "rowNames": [
+   "CA| ATN AASTHA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNAasthaTV.ca",
+    "name": "ATN Aastha TV",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-aastha",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/rQ7930C.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0011",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN ABP NEWS",
+  "rowNames": [
+   "CA| ATN ABP NEWS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0012",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN ARY NEWS",
+  "rowNames": [
+   "CA| ATN ARY NEWS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNARYNews.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNARYNews.ca",
+    "name": "ATN ARY News",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-ary-news",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/dmtIoKW.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0013",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN B4U MUSIC",
+  "rowNames": [
+   "CA| ATN B4U MUSIC"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNB4UMusic.ca",
+   "epg:B4UMovies.uk"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNB4UMusic.ca",
+    "name": "ATN B4U Music",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-b4u-music",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/LacwebD.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0014",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN BANGLA",
+  "rowNames": [
+   "CA| ATN BANGLA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0015",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN COLORS",
+  "rowNames": [
+   "CA| ATN COLORS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "epg:ATNColors.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNColorsBangla.ca",
+    "name": "ATN Colors Bangla",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-colors-bangla",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/vNOe5sq.png",
+      "w": 77,
+      "h": 64,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ATNColorsMarathi.ca",
+    "name": "ATN Colors Marathi",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-colors-marathi",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Sfh3E9t.png",
+      "w": 75,
+      "h": 62,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ATNColorsRishtey.ca",
+    "name": "ATN Colors Rishtey",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-colors-rishtey",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/rQweU9H.png",
+      "w": 84,
+      "h": 58,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0016",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN COLORS BANGLA",
+  "rowNames": [
+   "CA| ATN COLORS BANGLA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNColorsBangla.ca",
+   "epg:ATNColors.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNColorsBangla.ca",
+    "name": "ATN Colors Bangla",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-colors-bangla",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/vNOe5sq.png",
+      "w": 77,
+      "h": 64,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0017",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN COLORS MARATHI",
+  "rowNames": [
+   "CA| ATN COLORS MARATHI"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNColorsMarathi.ca",
+   "epg:ATNColors.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNColorsMarathi.ca",
+    "name": "ATN Colors Marathi",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-colors-marathi",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Sfh3E9t.png",
+      "w": 75,
+      "h": 62,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0018",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN CRICKET PLUS",
+  "rowNames": [
+   "CA| ATN CRICKET PLUS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNCricketPlus.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNCricketPlus.ca",
+    "name": "ATN Cricket Plus",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-cricket-plus",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/C4WBetH.png",
+      "w": 83,
+      "h": 53,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0019",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN DD BHARATI",
+  "rowNames": [
+   "CA| ATN DD BHARATI"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNDDBharati.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNDDBharati.ca",
+    "name": "ATN DD Bharati",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-dd-bharati",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/bTdUdCx.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ }
+]

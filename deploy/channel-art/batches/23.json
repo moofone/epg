@@ -1,0 +1,383 @@
+[
+ {
+  "brandID": "B0460",
+  "country": "US",
+  "kind": "channel",
+  "key": "CIRCLE COUNTRY",
+  "rowNames": [
+   "US: CIRCLE COUNTRY ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "CircleCountry.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "CircleCountry.us",
+    "name": "Circle Country",
+    "closed": null,
+    "website": "https://www.circlecountry.com",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Circle_Country_logo.webp/1280px-Circle_Country_logo.webp.png",
+      "w": 1280,
+      "h": 972,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0461",
+  "country": "US",
+  "kind": "channel",
+  "key": "CITIES OF THE UNDERWORLD",
+  "rowNames": [
+   "US: CITIES OF THE UNDERWORLD 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0462",
+  "country": "US",
+  "kind": "channel",
+  "key": "CLEO TV",
+  "rowNames": [
+   "US: CLEO TV 4K",
+   "US| CLEO TV HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "CleoTV.us",
+   "epg:CleoTV.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "CleoTV.us",
+    "name": "Cleo TV",
+    "closed": null,
+    "website": "https://mycleo.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/US0T6DC.png",
+      "w": 510,
+      "h": 147,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0463",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM AMAZON 1",
+  "rowNames": [
+   "US: CM AMAZON 1 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0464",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM AMAZON 2",
+  "rowNames": [
+   "US: CM AMAZON 2 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0465",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM AMAZON 3",
+  "rowNames": [
+   "US: CM AMAZON 3 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0466",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM AMAZON 4",
+  "rowNames": [
+   "US: CM AMAZON 4 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0467",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM AMAZON 5",
+  "rowNames": [
+   "US: CM AMAZON 5 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0468",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM APPLE TV PLUS 1",
+  "rowNames": [
+   "US: CM APPLE TV PLUS 1 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0469",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM APPLE TV PLUS 2",
+  "rowNames": [
+   "US: CM APPLE TV PLUS 2 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0470",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM APPLE TV PLUS 3",
+  "rowNames": [
+   "US: CM APPLE TV PLUS 3 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0471",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM DISNEY PLUS 1",
+  "rowNames": [
+   "US: CM DISNEY PLUS 1 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0472",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM DISNEY PLUS 2",
+  "rowNames": [
+   "US: CM DISNEY PLUS 2 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0473",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM DISNEY PLUS 3",
+  "rowNames": [
+   "US: CM DISNEY PLUS 3 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0474",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM DISNEY PLUS 4",
+  "rowNames": [
+   "US: CM DISNEY PLUS 4 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0475",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM DISNEY PLUS 5",
+  "rowNames": [
+   "US: CM DISNEY PLUS 5 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0476",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM HOLLYWOOD PREMIERE 1",
+  "rowNames": [
+   "US: CM HOLLYWOOD PREMIERE 1 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0477",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM HOLLYWOOD PREMIERE 2",
+  "rowNames": [
+   "US: CM HOLLYWOOD PREMIERE 2 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0478",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM HOLLYWOOD PREMIERE 3",
+  "rowNames": [
+   "US: CM HOLLYWOOD PREMIERE 3 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0479",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM HOLLYWOOD PREMIERE 4",
+  "rowNames": [
+   "US: CM HOLLYWOOD PREMIERE 4 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

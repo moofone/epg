@@ -1,0 +1,423 @@
+[
+ {
+  "brandID": "B0820",
+  "country": "US",
+  "kind": "channel",
+  "key": "NETFLIX PPV 7 - | EXCLUSIVE",
+  "rowNames": [
+   "US: NETFLIX PPV 7 - | 8K EXCLUSIVE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NETFLIX PPV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0821",
+  "country": "US",
+  "kind": "channel",
+  "key": "NETFLIX PPV 8 - | EXCLUSIVE",
+  "rowNames": [
+   "US: NETFLIX PPV 8 - | 8K EXCLUSIVE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NETFLIX PPV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0822",
+  "country": "US",
+  "kind": "channel",
+  "key": "NETFLIX PPV 9 - | EXCLUSIVE",
+  "rowNames": [
+   "US: NETFLIX PPV 9 - | 8K EXCLUSIVE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NETFLIX PPV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0823",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEW JERSEY 12 NEWS",
+  "rowNames": [
+   "US: NEW JERSEY 12 NEWS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0824",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEW JERSEY DEVILS",
+  "rowNames": [
+   "US: NEW JERSEY DEVILS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0825",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEW YORK ISLANDERS",
+  "rowNames": [
+   "US: NEW YORK ISLANDERS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0826",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEW YORK RANGERS",
+  "rowNames": [
+   "US: NEW YORK RANGERS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0827",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEWS 12 BROOKLYN",
+  "rowNames": [
+   "US: NEWS 12 BROOKLYN",
+   "US| NEWS 12 BROOKLYN"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "News12Brooklyn.us",
+   "epg:us.News 12 Brooklyn HDTV"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0828",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEWS 12 CONNECTICUT",
+  "rowNames": [
+   "US: NEWS 12 CONNECTICUT",
+   "US| NEWS 12 CONNECTICUT"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "News12PlusConnecticut.us",
+   "epg:News12CT.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0829",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEWS 12 LONG ISLAND",
+  "rowNames": [
+   "US: NEWS 12 LONG ISLAND 4K",
+   "US| NEWS 12 LONG ISLAND"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "News12LongIsland.us",
+   "epg:News12LongIsland.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0830",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEWS 12 NEW JERSEY",
+  "rowNames": [
+   "US| NEWS 12 NEW JERSEY"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0831",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEWS 12 NEW YORK",
+  "rowNames": [
+   "US: NEWS 12 NEW YORK ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "News12NewYork.us@SD",
+    "names": [
+     "News 12 New York"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0832",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEWS 12 THE BRONX",
+  "rowNames": [
+   "US: NEWS 12 THE BRONX 4K",
+   "US| NEWS 12 THE BRONX"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "News12Bronx.us",
+   "epg:News12Bronx.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0833",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEWS 12 WESTCHESTER",
+  "rowNames": [
+   "US: NEWS 12 WESTCHESTER HD",
+   "US| NEWS 12 WESTCHESTER"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "News12Westchester.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0834",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEXT LEVEL SPORTS",
+  "rowNames": [
+   "US| NEXT LEVEL SPORTS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "NextLevelSportsEntertainment.us",
+    "name": "Next Level Sports Entertainment",
+    "closed": null,
+    "website": "https://nlse.com/",
+    "logos": [
+     {
+      "url": "https://www.sportsvideo.org/wp-content/uploads/2025/08/NLSE_c.png",
+      "w": 448,
+      "h": 168,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0835",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK-ALT (S)",
+  "rowNames": [
+   "US| NFL NETWORK-ALT (S)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL"
+  ],
+  "providerHints": [
+   "NFLNetwork.us",
+   "epg:NFLNetwork.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0836",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N528) KEY WEST",
+  "rowNames": [
+   "US| NFL NETWORK (N528) KEY WEST"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0837",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N535) COLUMBUS OH",
+  "rowNames": [
+   "US| NFL NETWORK (N535) COLUMBUS OH"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0838",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N539) TAMPA BAY",
+  "rowNames": [
+   "US| NFL NETWORK (N539) TAMPA BAY"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0839",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N570) MYRTLE BEACH",
+  "rowNames": [
+   "US| NFL NETWORK (N570) MYRTLE BEACH"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

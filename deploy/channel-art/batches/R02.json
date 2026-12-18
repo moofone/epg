@@ -1,0 +1,482 @@
+[
+ {
+  "brandID": "B0294",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS CINCINNATI PLUS",
+  "rowNames": [
+   "US: BALLY SPORTS CINCINNATI PLUS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "FanDuel Sports Network Ohio Plus",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/5/53/FanDuel_Sports_Network_Ohio_logo.svg",
+   "previousNotes": "No current Ohio Plus/overflow logo found on Commons; iptv-org Plus logo is stale Bally branding, rejected; using current FanDuel Ohio main logo"
+  }
+ },
+ {
+  "brandID": "B0295",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS DETROIT",
+  "rowNames": [
+   "US: BALLY SPORTS DETROIT HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkDetroit.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkDetroit.us",
+    "name": "FanDuel Sports Network Detroit",
+    "closed": null,
+    "website": "http://fanduelsportsNetworknetwork.com/detroit",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/FanDuel_Sports_Network_Detroit_logo.svg",
+      "w": 142,
+      "h": 49,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "FanDuel Sports Network Detroit",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/b/b2/FanDuel_Sports_Network_Detroit_logo.svg",
+   "previousNotes": "Commons FanDuel Sports Network Detroit logo.svg via Wikipedia; Bally Sports Detroit renamed Oct 2024"
+  }
+ },
+ {
+  "brandID": "B0298",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS GREAT LAKES",
+  "rowNames": [
+   "US: BALLY SPORTS GREAT LAKES HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkGreatLakes.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkGreatLakes.us",
+    "name": "FanDuel Sports Network Great Lakes",
+    "closed": "2025-03-01",
+    "website": "https://fanduelsportsNetworknetwork.com/ohio-greatlakes/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/OyZZ2J5.png",
+      "w": 512,
+      "h": 368,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "FanDuel Sports Network Great Lakes",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/6/62/FanDuel_Sports_Network_Great_Lakes_logo.svg",
+   "previousNotes": "Wikidata Q3494154 P154 FanDuel Sports Network Great Lakes logo.svg (Commons); channel closed 2025-03-01, FanDuel logo is its final logo"
+  }
+ },
+ {
+  "brandID": "B0301",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS KANSAS CITY",
+  "rowNames": [
+   "US: BALLY SPORTS KANSAS CITY HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkKansasCity.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkKansasCity.us",
+    "name": "FanDuel Sports Network Kansas City",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/kansas-city/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/RKM4iKv.png",
+      "w": 512,
+      "h": 363,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "FanDuel Sports Network Kansas City",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/e/e5/FanDuel_Sports_Network_Kansas_City_logo.svg",
+   "previousNotes": "Commons FanDuel Kansas City logo.svg (current FanDuel rebrand of Bally Sports Kansas City); no guide station match"
+  }
+ },
+ {
+  "brandID": "B0303",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS MIDWEST (MISSOURI)",
+  "rowNames": [
+   "US: BALLY SPORTS MIDWEST (MISSOURI) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "FanDuel Sports Network Midwest",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/0/0e/FanDuel_Sports_Network_Midwest_logo.svg",
+   "previousNotes": "(Missouri) feed of FanDuel Sports Network Midwest; no separate Missouri FanDuel logo found, using current Midwest main logo"
+  }
+ },
+ {
+  "brandID": "B0305",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS NEW ORLEANS",
+  "rowNames": [
+   "US: BALLY SPORTS NEW ORLEANS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "BallySportsNewOrleans.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BallySportsNewOrleans.us",
+    "name": "Bally Sports New Orleans",
+    "closed": "2024-10-21",
+    "website": "https://www.ballysports.com/southwest/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/3qxKrIf.png",
+      "w": 512,
+      "h": 354,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "not crisp 578x225",
+   "previousChannel": "Bally Sports New Orleans",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bally_Sports_New_Orleans.png",
+   "previousNotes": "Closed 2024-10-21 (iptv-org), never rebranded to FanDuel; Commons Bally logo is its last/current-at-closure logo"
+  }
+ },
+ {
+  "brandID": "B0316",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SOUTH (NORTH CAROLINA)",
+  "rowNames": [
+   "US: BALLY SPORTS SOUTH (NORTH CAROLINA) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "FanDuel Sports Network South",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/d/dc/FanDuel_Sports_Network_South_logo.svg",
+   "previousNotes": "North Carolina subfeed of FanDuel Sports Network South; no separate subfeed logo found, using current South main logo"
+  }
+ },
+ {
+  "brandID": "B0317",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SOUTH (NORTH CAROLINA 2)",
+  "rowNames": [
+   "US: BALLY SPORTS SOUTH (NORTH CAROLINA 2) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "FanDuel Sports Network South",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/d/dc/FanDuel_Sports_Network_South_logo.svg",
+   "previousNotes": "(North Carolina 2) second/overflow South feed; no own logo found, using current South main logo"
+  }
+ },
+ {
+  "brandID": "B0322",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SOUTHWEST (DALLAS)",
+  "rowNames": [
+   "US: BALLY SPORTS SOUTHWEST (DALLAS) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkSouthwestDallasFortWorth.us",
+    "name": "FanDuel Sports Network Southwest/Dallas Fort Worth",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/southwest/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/zsQOT6O.png",
+      "w": 800,
+      "h": 450,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "FanDuel Sports Network Southwest Dallas Fort Worth",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/2/28/FanDuel_Sports_Network_Southwest_logo.svg",
+   "previousNotes": "Dallas feed is Southwest subfeed with no own Commons logo, parent Southwest current Commons SVG used; iptv candidate FanDuelSportsNetworkSouthwestDallasFortWorth.us"
+  }
+ },
+ {
+  "brandID": "B0323",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SOUTHWEST PLUS (DALLAS)",
+  "rowNames": [
+   "US: BALLY SPORTS SOUTHWEST PLUS (DALLAS) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "FanDuel Sports Network Southwest Plus",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/2/28/FanDuel_Sports_Network_Southwest_logo.svg",
+   "previousNotes": "Southwest Plus (Dallas) overflow feed; no Commons Plus logo found (checked File:FanDuel Sports Network Southwest Plus logo.svg missing), parent Southwest current Commons SVG used; iptv FanDuelSportsNetworkSouthwestPlus.us"
+  }
+ },
+ {
+  "brandID": "B0337",
+  "country": "US",
+  "kind": "channel",
+  "key": "BAYWATCH",
+  "rowNames": [
+   "US: BAYWATCH 4K",
+   "US| BAYWATCH"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [
+   "Baywatch.us",
+   "epg:Baywatch.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "Baywatch.us@US",
+    "names": [
+     "Baywatch"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "Baywatch.us",
+    "name": "Baywatch",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/baywatch",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/c2esKHg.png",
+      "w": 512,
+      "h": 163,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "not crisp 512x163",
+   "previousChannel": "Baywatch",
+   "previousLogoURL": "https://i.imgur.com/c2esKHg.png",
+   "previousNotes": "Pluto TV linear Baywatch channel; iptv-org PNG 512x163 RGBA verified hasAlpha yes via sips; guide Baywatch.us@US exact"
+  }
+ },
+ {
+  "brandID": "B0341",
+  "country": "US",
+  "kind": "channel",
+  "key": "BEING MARY JANE",
+  "rowNames": [
+   "US: BEING MARY JANE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BETBeingMaryJane.us",
+    "name": "BET Being Mary Jane",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/bet-being-mary-jane",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/B4hkCZp.png",
+      "w": 512,
+      "h": 230,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "not crisp 512x230",
+   "previousChannel": "BET Being Mary Jane",
+   "previousLogoURL": "https://i.imgur.com/B4hkCZp.png",
+   "previousNotes": "Pluto TV linear BET Being Mary Jane channel; iptv-org PNG 512x230 RGBA verified hasAlpha yes"
+  }
+ },
+ {
+  "brandID": "B0345",
+  "country": "US",
+  "kind": "channel",
+  "key": "BIG BROTHER 1",
+  "rowNames": [
+   "US: BIG BROTHER 1 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "Big Brother",
+   "previousLogoURL": "https://images.pluto.tv/channels/6661f11a41af6400080e90d8/colorLogoSVG.svg",
+   "previousNotes": "Pluto TV linear Big Brother channel; numbered provider feed 1 mapped to the Pluto channel logo; Pluto SVG 576x288 verified clean"
+  }
+ },
+ {
+  "brandID": "B0346",
+  "country": "US",
+  "kind": "channel",
+  "key": "BIG BROTHER 2",
+  "rowNames": [
+   "US: BIG BROTHER 2 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "Big Brother",
+   "previousLogoURL": "https://images.pluto.tv/channels/6661f11a41af6400080e90d8/colorLogoSVG.svg",
+   "previousNotes": "Pluto TV linear Big Brother channel; numbered provider feed 2 mapped to the Pluto channel logo; Pluto SVG verified clean"
+  }
+ },
+ {
+  "brandID": "B0347",
+  "country": "US",
+  "kind": "channel",
+  "key": "BIG BROTHER 3",
+  "rowNames": [
+   "US: BIG BROTHER 3 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "Big Brother",
+   "previousLogoURL": "https://images.pluto.tv/channels/6661f11a41af6400080e90d8/colorLogoSVG.svg",
+   "previousNotes": "Pluto TV linear Big Brother channel; numbered provider feed 3 mapped to the Pluto channel logo; Pluto SVG verified clean"
+  }
+ }
+]

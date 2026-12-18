@@ -1,0 +1,493 @@
+[
+ {
+  "brandID": "B0620",
+  "country": "US",
+  "kind": "channel",
+  "key": "FXM",
+  "rowNames": [
+   "US: FXM HD",
+   "US| FXM HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:US-FX Movie Channel"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "FXM.us@East",
+    "names": [
+     "FX Movies"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "FXMLatinAmerica.us",
+    "name": "FXM Latin America",
+    "closed": "2022-04-01",
+    "website": "https://www.fxnetworks.com/fxm",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/7dyLCv4.png",
+      "w": 152,
+      "h": 72,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0621",
+  "country": "US",
+  "kind": "channel",
+  "key": "GAME OF THRONES",
+  "rowNames": [
+   "US: GAME OF THRONES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0622",
+  "country": "US",
+  "kind": "channel",
+  "key": "GAME TV",
+  "rowNames": [
+   "US: GAME TV HD",
+   "US| GAME TV HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:us.Game TV"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "GameTV.ca@SD",
+    "names": [
+     "GAME TV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "GameTV.ca",
+    "name": "Game TV",
+    "closed": null,
+    "website": "http://www.igametv.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/9ddVzCC.png",
+      "w": 576,
+      "h": 179,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0623",
+  "country": "US",
+  "kind": "channel",
+  "key": "GANGLAND",
+  "rowNames": [
+   "US: GANGLAND 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0624",
+  "country": "US",
+  "kind": "channel",
+  "key": "GANGLAND UNDERCOVER",
+  "rowNames": [
+   "US: GANGLAND UNDERCOVER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0625",
+  "country": "US",
+  "kind": "channel",
+  "key": "GAVIN AND STACEY",
+  "rowNames": [
+   "US: GAVIN AND STACEY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0626",
+  "country": "US",
+  "kind": "channel",
+  "key": "GET SMART",
+  "rowNames": [
+   "US: GET SMART 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0627",
+  "country": "US",
+  "kind": "channel",
+  "key": "GHOST ADVENTURES",
+  "rowNames": [
+   "US: GHOST ADVENTURES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0628",
+  "country": "US",
+  "kind": "channel",
+  "key": "GHOST HUNTERS",
+  "rowNames": [
+   "US: GHOST HUNTERS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "GhostHunters.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "GhostHunters.us@UK",
+    "names": [
+     "Ghost Hunters Channel"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "GhostHunters.us",
+    "name": "Ghost Hunters",
+    "closed": null,
+    "website": "https://lionsgatechannels.com/channel/ghost-hunters",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/KdBr6rG.png",
+      "w": 434,
+      "h": 232,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0629",
+  "country": "US",
+  "kind": "channel",
+  "key": "GHOST HUNTERS CHANNEL",
+  "rowNames": [
+   "US: GHOST HUNTERS CHANNEL ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "GhostHunters.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "GhostHunters.us@UK",
+    "names": [
+     "Ghost Hunters Channel"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "GhostHunters.us",
+    "name": "Ghost Hunters",
+    "closed": null,
+    "website": "https://lionsgatechannels.com/channel/ghost-hunters",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/KdBr6rG.png",
+      "w": 434,
+      "h": 232,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0630",
+  "country": "US",
+  "kind": "channel",
+  "key": "GILLIGANS ISLAND",
+  "rowNames": [
+   "US: GILLIGANS ISLAND 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0631",
+  "country": "US",
+  "kind": "channel",
+  "key": "GILMORE GIRLS",
+  "rowNames": [
+   "US: GILMORE GIRLS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0632",
+  "country": "US",
+  "kind": "channel",
+  "key": "GINX ESPORTS",
+  "rowNames": [
+   "US: GINX ESPORTS HD",
+   "US| GINX ESPORTS HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "epg:us.Ginx eSports TV Canada"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "GINXEsportsTVCanada.ca@SD",
+    "names": [
+     "Super Channel 4",
+     "GINX Esports TV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "GINXEsportsTVCanada.ca",
+    "name": "GINX Esports TV Canada",
+    "closed": "2024-09-04",
+    "website": "https://www.superchannel.ca/Ginx",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/6rlGu3V.png",
+      "w": 394,
+      "h": 208,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0633",
+  "country": "US",
+  "kind": "channel",
+  "key": "GODFATHER OF HARLEM",
+  "rowNames": [
+   "US: GODFATHER OF HARLEM 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0634",
+  "country": "US",
+  "kind": "channel",
+  "key": "GOL TV",
+  "rowNames": [
+   "US: GOL TV HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "GolTVLatinAmerica.us@SD",
+    "names": [
+     "GOL TV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0635",
+  "country": "US",
+  "kind": "channel",
+  "key": "GOLD RUSH",
+  "rowNames": [
+   "US: GOLD RUSH 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0636",
+  "country": "US",
+  "kind": "channel",
+  "key": "GOMER PYLE U.S.M.C",
+  "rowNames": [
+   "US: GOMER PYLE U.S.M.C 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0637",
+  "country": "US",
+  "kind": "channel",
+  "key": "GOOD LUCK CHARLIE",
+  "rowNames": [
+   "US: GOOD LUCK CHARLIE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0638",
+  "country": "US",
+  "kind": "channel",
+  "key": "GOOD TIMES",
+  "rowNames": [
+   "US: GOOD TIMES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0639",
+  "country": "US",
+  "kind": "channel",
+  "key": "GOODNIGHT SWEETHEART",
+  "rowNames": [
+   "US: GOODNIGHT SWEETHEART 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

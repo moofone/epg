@@ -1,0 +1,19 @@
+[
+  {
+    "brandID": "B1220",
+    "verdict": "found",
+    "channelName": "FloSports",
+    "country": "US",
+    "wikidataQID": "Q69652198",
+    "guideStationID": null,
+    "iptvOrgID": null,
+    "logoURL": "https://upload.wikimedia.org/wikipedia/en/2/21/FloSports_Logo.svg",
+    "logoPage": "https://en.wikipedia.org/wiki/FloSports",
+    "stagedFile": "staging/B1220.svg",
+    "format": "SVG",
+    "width": 512,
+    "height": 58,
+    "confidence": "medium",
+    "notes": "Event row (Flo 920, UAH vs Spring Hill College women's) on FloCollege/FloSports; per brief event rows use carrying service brand FloSports. Enwiki FloSports Logo.svg (Q69652198 article infobox file) used; Wikidata P154 Commons FloSports logo.png is only 400x68 and fails PNG size gate, Commons search for FloCollege was busy/no specific logo found, no FloCollege/FloSports entry in guide-channels or iptv-org (only FloHockey/FloRacing). SVG verified: no script/image/foreignObject/external href."
+  }
+]

@@ -1,0 +1,472 @@
+[
+ {
+  "brandID": "B0340",
+  "country": "US",
+  "kind": "channel",
+  "key": "BEAVIS AND BUTT HEAD",
+  "rowNames": [
+   "US: BEAVIS AND BUTT HEAD 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0341",
+  "country": "US",
+  "kind": "channel",
+  "key": "BEING MARY JANE",
+  "rowNames": [
+   "US: BEING MARY JANE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BETBeingMaryJane.us",
+    "name": "BET Being Mary Jane",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/bet-being-mary-jane",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/B4hkCZp.png",
+      "w": 512,
+      "h": 230,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0342",
+  "country": "US",
+  "kind": "channel",
+  "key": "BEN 10",
+  "rowNames": [
+   "US: BEN 10 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0343",
+  "country": "US",
+  "kind": "channel",
+  "key": "BEVERLY HILLS BORDELLO",
+  "rowNames": [
+   "US: BEVERLY HILLS BORDELLO 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0344",
+  "country": "US",
+  "kind": "channel",
+  "key": "BEWITCHED",
+  "rowNames": [
+   "US: BEWITCHED 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0345",
+  "country": "US",
+  "kind": "channel",
+  "key": "BIG BROTHER 1",
+  "rowNames": [
+   "US: BIG BROTHER 1 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0346",
+  "country": "US",
+  "kind": "channel",
+  "key": "BIG BROTHER 2",
+  "rowNames": [
+   "US: BIG BROTHER 2 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0347",
+  "country": "US",
+  "kind": "channel",
+  "key": "BIG BROTHER 3",
+  "rowNames": [
+   "US: BIG BROTHER 3 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0348",
+  "country": "US",
+  "kind": "channel",
+  "key": "BIG BROTHER 4",
+  "rowNames": [
+   "US: BIG BROTHER 4 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0349",
+  "country": "US",
+  "kind": "channel",
+  "key": "BIG BROTHER QUAD VIEW",
+  "rowNames": [
+   "US: BIG BROTHER QUAD VIEW 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0350",
+  "country": "US",
+  "kind": "channel",
+  "key": "BILLIARD TV",
+  "rowNames": [
+   "US: BILLIARD TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "BilliardTV.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "BilliardTV.us@SD",
+    "names": [
+     "Billiard TV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BilliardTV.us",
+    "name": "Billiard TV",
+    "closed": null,
+    "website": "https://streamstak.com/billiardtv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/BZijfKh.png",
+      "w": 297,
+      "h": 48,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0351",
+  "country": "US",
+  "kind": "channel",
+  "key": "BITTEN",
+  "rowNames": [
+   "US: BITTEN 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0352",
+  "country": "US",
+  "kind": "channel",
+  "key": "BLACK BOOKS",
+  "rowNames": [
+   "US: BLACK BOOKS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0353",
+  "country": "US",
+  "kind": "channel",
+  "key": "BLACK CINEMA",
+  "rowNames": [
+   "US| BLACK CINEMA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [
+   "BlackCinema.us",
+   "epg:BlackCinema.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "MaverickBlackCinema.us@SD",
+    "names": [
+     "Maverick Black Cinema"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BlackCinema.us",
+    "name": "Black Cinema",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/black-cinema",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/FKBp987.png",
+      "w": 428,
+      "h": 192,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0354",
+  "country": "US",
+  "kind": "channel",
+  "key": "BLACK-ISH",
+  "rowNames": [
+   "US: BLACK-ISH 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0355",
+  "country": "US",
+  "kind": "channel",
+  "key": "BLACK JESUS",
+  "rowNames": [
+   "US: BLACK JESUS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "AdultSwimBlackJesus.us",
+    "name": "Adult Swim Black Jesus",
+    "closed": null,
+    "website": "https://www.adultswim.com/videos/black-jesus",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/QWzEK8i.png",
+      "w": 512,
+      "h": 250,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0356",
+  "country": "US",
+  "kind": "channel",
+  "key": "BLACK MIRROR",
+  "rowNames": [
+   "US: BLACK MIRROR 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0357",
+  "country": "US",
+  "kind": "channel",
+  "key": "BLAZE AND THE MONSTER MACHINES",
+  "rowNames": [
+   "US: BLAZE AND THE MONSTER MACHINES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0358",
+  "country": "US",
+  "kind": "channel",
+  "key": "BLAZE TV",
+  "rowNames": [
+   "US: BLAZE TV",
+   "US| BLAZE TV HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "BlazeTV.us",
+   "epg:BlazeTV.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BlazeTV.us",
+    "name": "Blaze TV",
+    "closed": null,
+    "website": "https://www.blazetv.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/xaLmmRV.png",
+      "w": 479,
+      "h": 129,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0359",
+  "country": "US",
+  "kind": "channel",
+  "key": "BLOOMBERG QUICKTAKE",
+  "rowNames": [
+   "US| BLOOMBERG QUICKTAKE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "BloombergQuicktake.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BloombergQuicktake.us",
+    "name": "Bloomberg Quicktake",
+    "closed": null,
+    "website": "https://www.bloomberg.com/qt",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/T4HwPUn.png",
+      "w": 512,
+      "h": 170,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ }
+]

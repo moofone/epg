@@ -1,0 +1,77 @@
+[
+ {
+  "brandID": "B1215",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 776) | [Hockey|2025 Central Plains Capitals U18 AAA vs Southwest Cougars U18 AAA] (2025-11-01 21:02:25)",
+  "rowNames": [
+   "US (Flo 776) | [Hockey|2025 Central Plains Capitals U18 AAA vs Southwest Cougars U18 AAA] (2025-11-01 21:02:25)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "FloHockey",
+   "previousLogoURL": "https://flosports.tv/assets/images/logos/flohockey.svg",
+   "previousNotes": "Event row (US (Flo 776) | [Hockey|2025 Central Plains Capitals U18 AAA vs Southwest Cougars U18 AAA] (2025-11-01 21:02:25)) carried by FloHockey per brief event rule; iptv-org FloHockey.us. Official FloHockey SVG from flosports.tv (white on transparent, viewBox 2021.94x383.87); Commons/Wikidata have no FloHockey logo (Wikidata search empty, Commons File:FloHockey logo.svg/png missing). SVG verified: file=SVG, no script/image/foreignObject/external hrefs."
+  }
+ },
+ {
+  "brandID": "B1216",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 777) | [Hockey|2025 Blackfalds Bulldogs vs Okotoks Oilers Home] (2025-11-01 21:05:00)",
+  "rowNames": [
+   "US (Flo 777) | [Hockey|2025 Blackfalds Bulldogs vs Okotoks Oilers Home] (2025-11-01 21:05:00)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "FloHockey",
+   "previousLogoURL": "https://flosports.tv/assets/images/logos/flohockey.svg",
+   "previousNotes": "Event row (US (Flo 777) | [Hockey|2025 Blackfalds Bulldogs vs Okotoks Oilers Home] (2025-11-01 21:05:00)) carried by FloHockey per brief event rule; iptv-org FloHockey.us. Official FloHockey SVG from flosports.tv (white on transparent, viewBox 2021.94x383.87); Commons/Wikidata have no FloHockey logo (Wikidata search empty, Commons File:FloHockey logo.svg/png missing). SVG verified: file=SVG, no script/image/foreignObject/external hrefs."
+  }
+ },
+ {
+  "brandID": "B1217",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 778) | [Hockey|2025 Blackfalds Bulldogs vs Okotoks Oilers Away] (2025-11-01 21:05:05)",
+  "rowNames": [
+   "US (Flo 778) | [Hockey|2025 Blackfalds Bulldogs vs Okotoks Oilers Away] (2025-11-01 21:05:05)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "FloHockey",
+   "previousLogoURL": "https://flosports.tv/assets/images/logos/flohockey.svg",
+   "previousNotes": "Event row (US (Flo 778) | [Hockey|2025 Blackfalds Bulldogs vs Okotoks Oilers Away] (2025-11-01 21:05:05)) carried by FloHockey per brief event rule; iptv-org FloHockey.us. Official FloHockey SVG from flosports.tv (white on transparent, viewBox 2021.94x383.87); Commons/Wikidata have no FloHockey logo (Wikidata search empty, Commons File:FloHockey logo.svg/png missing). SVG verified: file=SVG, no script/image/foreignObject/external hrefs."
+  }
+ }
+]

@@ -1,0 +1,796 @@
+[
+ {
+  "brandID": "B0040",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BBC CANADA",
+  "rowNames": [
+   "CA: BBC CANADA",
+   "CA| BBC CANADA"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:ca.BBC Canada East"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0041",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BBC CANADA (CA)",
+  "rowNames": [
+   "CA EN: BBC CANADA HD (CA)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0042",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BBC FIRST",
+  "rowNames": [
+   "CA| BBC FIRST HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "BBCFirst.ca",
+   "epg:BBCFirst.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "BBCFirst.uk@Asia",
+    "names": [
+     "BBC First HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "BBCFirst.uk@Benelux",
+    "names": [
+     "BBC First"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "BBCFirst.uk@Poland",
+    "names": [
+     "BBC First"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BBCFirst.ca",
+    "name": "BBC First",
+    "closed": null,
+    "website": "https://bbcfirst.ca/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/9/91/BBC_First_Foxtel_logo.svg/960px-BBC_First_Foxtel_logo.svg.png",
+      "w": 960,
+      "h": 723,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0043",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BELLEVILLE SENATORS",
+  "rowNames": [
+   "CA: BELLEVILLE SENATORS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0044",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BENFICA TV",
+  "rowNames": [
+   "CA| BENFICA TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0045",
+  "country": "CA",
+  "kind": "channel",
+  "key": "Best Hits Radio 80's",
+  "rowNames": [
+   "CA: Best Hits Radio 80's"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0046",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BLOOMBERG",
+  "rowNames": [
+   "CA| BLOOMBERG HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:BusinessNewsNetworkBloomberg.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "Bloomberg.us@SD",
+    "names": [
+     "Bloomberg"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "BloombergTV.us@Africa",
+    "names": [
+     "BLOOMBERG"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "BloombergTV.us@Europe",
+    "names": [
+     "Bloomberg HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "BloombergTV.us@EuropeHD",
+    "names": [
+     "Bloomberg HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BNNBloomberg.ca",
+    "name": "BNN Bloomberg",
+    "closed": null,
+    "website": "https://www.bnnbloomberg.ca/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/BNN_Bloomberg.svg/960px-BNN_Bloomberg.svg.png",
+      "w": 960,
+      "h": 358,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "BloombergOriginals.us",
+    "name": "Bloomberg Originals",
+    "closed": null,
+    "website": "https://www.bloomberg.com/originals/live",
+    "logos": [
+     {
+      "url": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png",
+      "w": 376,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://provider-static.plex.tv/epg/cms/production/a69341a2-fce3-4a05-af2e-469540b25d73/BBOriginals_2023_Plex_Stacked_WHTrdx.png",
+      "w": 1500,
+      "h": 1000,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "BloombergQuicktake.us",
+    "name": "Bloomberg Quicktake",
+    "closed": null,
+    "website": "https://www.bloomberg.com/qt",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/T4HwPUn.png",
+      "w": 512,
+      "h": 170,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "BloombergTV.us",
+    "name": "Bloomberg TV",
+    "closed": null,
+    "website": "https://www.bloomberg.com/live/us/btv",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/OuogLHx.png",
+      "w": 512,
+      "h": 160,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/R7FCaB5.png",
+      "w": 3200,
+      "h": 2400,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_TV.png",
+      "w": 376,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": "Plus"
+     }
+    ]
+   },
+   {
+    "id": "BloombergTVCanada.ca",
+    "name": "Bloomberg TV Canada",
+    "closed": "2017-10-05",
+    "website": "http://bloombergtv.ca/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Bloomberg_TV_Canada_Logo.png/960px-Bloomberg_TV_Canada_Logo.png",
+      "w": 960,
+      "h": 298,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0047",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BNN",
+  "rowNames": [
+   "CA: BNN",
+   "CA| BNN HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "BNNBloomberg.ca",
+   "epg:ca.BNN Bloomberg"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "BNNBloomberg.ca@SD",
+    "names": [
+     "BNN Bloomberg"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BNNBloomberg.ca",
+    "name": "BNN Bloomberg",
+    "closed": null,
+    "website": "https://www.bnnbloomberg.ca/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/BNN_Bloomberg.svg/960px-BNN_Bloomberg.svg.png",
+      "w": 960,
+      "h": 358,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "BotflixNewsNetwork.us",
+    "name": "Botflix News Network",
+    "closed": null,
+    "website": "https://botflix.tv/watch/bnn",
+    "logos": [
+     {
+      "url": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+      "w": 184,
+      "h": 192,
+      "fmt": "WebP",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0048",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BOOK TV",
+  "rowNames": [
+   "CA| BOOK TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0049",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BOOMERANG",
+  "rowNames": [
+   "CA| BOOMERANG HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | KIDS"
+  ],
+  "providerHints": [
+   "Boomerang.ca",
+   "epg:Boomerang.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "Boomerang.fr@Plus1",
+    "names": [
+     "Boomerang+1"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "Boomerang.fr@SD",
+    "names": [
+     "Boomerang"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "Boomerang.uk@HD",
+    "names": [
+     "Boomerang HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "Boomerang.uk@Plus1",
+    "names": [
+     "Boomerang+1"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "Boomerang.uk@SD",
+    "names": [
+     "Boomerang"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "Boomerang.us@SD",
+    "names": [
+     "Boomerang HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "CartoonitoCEE.uk@SD",
+    "names": [
+     "Boomerang"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "Boomerang.ca",
+    "name": "Boomerang",
+    "closed": null,
+    "website": "https://www.boomerang-tv.ca/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
+      "w": 960,
+      "h": 730,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "Boomerang.us",
+    "name": "Boomerang",
+    "closed": null,
+    "website": "http://www.cartoonnetwork.com/boomerang/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
+      "w": 960,
+      "h": 729,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0050",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BRIDGEPORT ISLANDERS",
+  "rowNames": [
+   "CA: BRIDGEPORT ISLANDERS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0051",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BT",
+  "rowNames": [
+   "CA EN: BT HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "BTSportMosaic.uk@SD",
+    "names": [
+     "BT Sport Mosaic"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "BTSportMosaic2.uk@SD",
+    "names": [
+     "BT Sport Mosaic 2"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0052",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BUSINESS NEWS NETWORK",
+  "rowNames": [
+   "CA EN: BUSINESS NEWS NETWORK HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "BNNBloomberg.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BNNBloomberg.ca",
+    "name": "BNN Bloomberg",
+    "closed": null,
+    "website": "https://www.bnnbloomberg.ca/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/BNN_Bloomberg.svg/960px-BNN_Bloomberg.svg.png",
+      "w": 960,
+      "h": 358,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0053",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CABLE 14",
+  "rowNames": [
+   "CA| CABLE 14"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | LOCALS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "Cable14Hamilton.ca",
+    "name": "Cable 14 Hamilton",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/bJ7ygTq.png",
+      "w": 100,
+      "h": 43,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "MetroCable14.us",
+    "name": "Metro Cable 14",
+    "closed": null,
+    "website": "https://metro14live.saccounty.net/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/yuyZz42.png",
+      "w": 204,
+      "h": 74,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0054",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CALGARY WRANGLERS",
+  "rowNames": [
+   "CA: CALGARY WRANGLERS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0055",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CANAL INVESTIGATION",
+  "rowNames": [
+   "CA| CANAL INVESTIGATION HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FRENCH"
+  ],
+  "providerHints": [
+   "Investigation.ca",
+   "epg:Investigation.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "InvestigationDiscoveryLatinAmerica.us@Mexico",
+    "names": [
+     "Canal Investigation Discovery (México)"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "InvestigationDiscoveryLatinAmerica.us@Panregional",
+    "names": [
+     "Canal Investigation Discovery (Panregional)"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0056",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CANAL M FM",
+  "rowNames": [
+   "CA FR: CANAL M FM"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0057",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CBN",
+  "rowNames": [
+   "CA| CBN"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "CBN.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "CBN.ca@SD",
+    "names": [
+     "CBN (Commonwealth Broadcasting Network)"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "CBN.ca",
+    "name": "CBN",
+    "closed": null,
+    "website": "http://www.asiantelevision.com/channel/cbn",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/ct7TD3Q.png",
+      "w": 100,
+      "h": 44,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "WBNA2111.us",
+    "name": "WBNA 21.11",
+    "closed": null,
+    "website": "https://www.wbna21.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/8saxbk0.png",
+      "w": 257,
+      "h": 80,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0058",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CCTV ENTERTAINMENT",
+  "rowNames": [
+   "CA| CCTV ENTERTAINMENT"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0059",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CCTV4-CHINA CENTRAL TV",
+  "rowNames": [
+   "CA| CCTV4-CHINA CENTRAL TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

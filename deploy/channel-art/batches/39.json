@@ -1,0 +1,458 @@
+[
+ {
+  "brandID": "B0780",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY FAMILY",
+  "rowNames": [
+   "US: MY FAMILY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0781",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY LITTLE PONY",
+  "rowNames": [
+   "US: MY LITTLE PONY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0782",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY NAME IS EARL",
+  "rowNames": [
+   "US: MY NAME IS EARL 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0783",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY24 MILWAUKEE",
+  "rowNames": [
+   "US| MY24 MILWAUKEE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:WVTVDT2.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0784",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY27 KDFI DALLAS",
+  "rowNames": [
+   "US| MY27 KDFI DALLAS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0785",
+  "country": "US",
+  "kind": "channel",
+  "key": "MYTV 20 (WMYD) Detroit",
+  "rowNames": [
+   "US|MYTV 20 (WMYD) Detroit"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0786",
+  "country": "US",
+  "kind": "channel",
+  "key": "MYTV 9 (WCTX) WATERBURY",
+  "rowNames": [
+   "US: MYTV 9 (WCTX)  WATERBURY HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0787",
+  "country": "US",
+  "kind": "channel",
+  "key": "NASHVILLE PREDATORS",
+  "rowNames": [
+   "US: NASHVILLE PREDATORS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0788",
+  "country": "US",
+  "kind": "channel",
+  "key": "NAT GEO",
+  "rowNames": [
+   "US| NAT GEO HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:NatGeo.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "NationalGeographic.uk@HD",
+    "names": [
+     "Nat Geo HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "NationalGeographic.uk@SD",
+    "names": [
+     "Nat Geo"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "NationalGeographic.ca",
+    "name": "National Geographic",
+    "closed": null,
+    "website": "http://natgeotv.com/ca",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "w": 960,
+      "h": 283,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0789",
+  "country": "US",
+  "kind": "channel",
+  "key": "NAT GEO WILD",
+  "rowNames": [
+   "US| NAT GEO WILD HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:national-geographic-wild"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "NationalGeographicWild.fr@SD",
+    "names": [
+     "Nat Geo Wild"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "NationalGeographicWild.uk@SD",
+    "names": [
+     "Nat Geo Wild"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "NationalGeographicWild.ca",
+    "name": "National Geographic Wild",
+    "closed": null,
+    "website": "http://www.natgeotv.com/ca/wild",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+      "w": 960,
+      "h": 538,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0790",
+  "country": "US",
+  "kind": "channel",
+  "key": "NAUTICAL CHANNEL",
+  "rowNames": [
+   "US| NAUTICAL CHANNEL HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "epg:us.Nautical Channel (US)"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0791",
+  "country": "US",
+  "kind": "channel",
+  "key": "NBC BAY AREA",
+  "rowNames": [
+   "US| NBC BAY AREA HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "epg:US-NBC Sports Bay Area"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0792",
+  "country": "US",
+  "kind": "channel",
+  "key": "NBC DATELINE",
+  "rowNames": [
+   "US| NBC DATELINE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NBC NET"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0793",
+  "country": "US",
+  "kind": "channel",
+  "key": "NBC KOMU (A)",
+  "rowNames": [
+   "US: NBC KOMU (A) ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0794",
+  "country": "US",
+  "kind": "channel",
+  "key": "NBC KSHB (A)",
+  "rowNames": [
+   "US: NBC KSHB (A) ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0795",
+  "country": "US",
+  "kind": "channel",
+  "key": "NBC LX HOME",
+  "rowNames": [
+   "US: NBC LX HOME ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "NBCLXHome.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "NBCLX.us@SD",
+    "names": [
+     "NBC LX Home"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "NBCLXHome.us",
+    "name": "NBC LX Home",
+    "closed": null,
+    "website": "https://www.lx.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/NBC_LX_Home_2023.svg",
+      "w": 1000,
+      "h": 458,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0796",
+  "country": "US",
+  "kind": "channel",
+  "key": "NBC LX HOME (PC)",
+  "rowNames": [
+   "US: NBC LX HOME (PC) ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0797",
+  "country": "US",
+  "kind": "channel",
+  "key": "NBC NEW ENGLAND CABLE NEWS (NECN) (D)",
+  "rowNames": [
+   "US: NBC NEW ENGLAND CABLE NEWS (NECN) (D) ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0798",
+  "country": "US",
+  "kind": "channel",
+  "key": "NBC UNIVERSO (EAST) (D)",
+  "rowNames": [
+   "US: NBC UNIVERSO (EAST) (D) ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "NBCUniverso.us@East"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0799",
+  "country": "US",
+  "kind": "channel",
+  "key": "NBC WNDU (A)",
+  "rowNames": [
+   "US: NBC WNDU (A) ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

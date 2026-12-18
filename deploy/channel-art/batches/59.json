@@ -1,0 +1,482 @@
+[
+ {
+  "brandID": "B1180",
+  "country": "US",
+  "kind": "channel",
+  "key": "WNBA INDIANA FEVER",
+  "rowNames": [
+   "US: WNBA INDIANA FEVER"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1181",
+  "country": "US",
+  "kind": "channel",
+  "key": "WNBA LAS VEGAS ACES",
+  "rowNames": [
+   "US: WNBA LAS VEGAS ACES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1182",
+  "country": "US",
+  "kind": "channel",
+  "key": "WNBA LOS ANGELES SPARKS",
+  "rowNames": [
+   "US: WNBA LOS ANGELES SPARKS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1183",
+  "country": "US",
+  "kind": "channel",
+  "key": "WNBA MINNESOTA LYNX",
+  "rowNames": [
+   "US: WNBA MINNESOTA LYNX"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1184",
+  "country": "US",
+  "kind": "channel",
+  "key": "WNBA NEW YORK LIBERTY",
+  "rowNames": [
+   "US: WNBA NEW YORK LIBERTY"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1185",
+  "country": "US",
+  "kind": "channel",
+  "key": "WNBA PHOENIX MERCURY",
+  "rowNames": [
+   "US: WNBA PHOENIX MERCURY"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1186",
+  "country": "US",
+  "kind": "channel",
+  "key": "WNBA PORTLAND FIRE",
+  "rowNames": [
+   "US: WNBA PORTLAND FIRE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1187",
+  "country": "US",
+  "kind": "channel",
+  "key": "WNBA SEATTLE STORM",
+  "rowNames": [
+   "US: WNBA SEATTLE STORM"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1188",
+  "country": "US",
+  "kind": "channel",
+  "key": "WNBA TORONTO TEMPO",
+  "rowNames": [
+   "US: WNBA TORONTO TEMPO"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1189",
+  "country": "US",
+  "kind": "channel",
+  "key": "WNBA WASHINGTON MYSTICS",
+  "rowNames": [
+   "US: WNBA WASHINGTON MYSTICS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1190",
+  "country": "US",
+  "kind": "channel",
+  "key": "WORLD FISHING NETWORK",
+  "rowNames": [
+   "US: WORLD FISHING NETWORK HD",
+   "US| WORLD FISHING NETWORK HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "WorldFishingNetwork.us",
+   "epg:US-WFN-World Fishing Network HD"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "WorldFishingNetwork.us@SD",
+    "names": [
+     "World Fishing Network"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "WorldFishingNetwork.us",
+    "name": "World Fishing Network",
+    "closed": null,
+    "website": "https://www.worldfishingnetwork.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/2llPsSV.png",
+      "w": 144,
+      "h": 120,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1191",
+  "country": "US",
+  "kind": "channel",
+  "key": "WORLD POKER TOUR",
+  "rowNames": [
+   "US| WORLD POKER TOUR",
+   "US| WORLD POKER TOUR HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV",
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "WorldPokerTour.us",
+   "epg:WorldPokerTour.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "WorldPokerTour.us@Germany",
+    "names": [
+     "World Poker Tour"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "WorldPokerTour.us@Italy",
+    "names": [
+     "World Poker Tour"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "WorldPokerTour.us@Spain",
+    "names": [
+     "World Poker Tour"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "WorldPokerTour.us@UK",
+    "names": [
+     "World Poker Tour"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "WorldPokerTour.us@US",
+    "names": [
+     "World Poker Tour"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "WorldPokerTour.us",
+    "name": "World Poker Tour",
+    "closed": null,
+    "website": "https://www.worldpokertour.tv/watch/channel/live/live/hFz9XetVSqRy-pluto",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/98kLMjj.png",
+      "w": 452,
+      "h": 140,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1192",
+  "country": "US",
+  "kind": "channel",
+  "key": "YAHOO SPORTS NETWORK",
+  "rowNames": [
+   "US: YAHOO SPORTS NETWORK ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1193",
+  "country": "US",
+  "kind": "channel",
+  "key": "YELLOWSTONE",
+  "rowNames": [
+   "US: YELLOWSTONE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1194",
+  "country": "US",
+  "kind": "channel",
+  "key": "YOGA EXERCISE",
+  "rowNames": [
+   "US| YOGA EXERCISE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1195",
+  "country": "US",
+  "kind": "channel",
+  "key": "Z CLASSIC",
+  "rowNames": [
+   "US: Z CLASSIC"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1196",
+  "country": "US",
+  "kind": "channel",
+  "key": "ZEE TV",
+  "rowNames": [
+   "US: ZEE TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "ZeeTVUK.uk@SD",
+    "names": [
+     "Zee TV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "ZeeTVCanada.ca",
+    "name": "Zee TV Canada",
+    "closed": null,
+    "website": "http://www.zeetvcanada.ca/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/mARKUZ9.png",
+      "w": 512,
+      "h": 158,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ZeeTVUSA.us",
+    "name": "Zee TV USA",
+    "closed": null,
+    "website": "http://www.zeetvusa.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Zee_TV_Logo_2025.svg",
+      "w": 247,
+      "h": 150,
+      "fmt": "SVG",
+      "feed": null
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Zee_TV_Logo_2025.svg/960px-Zee_TV_Logo_2025.svg.png",
+      "w": 960,
+      "h": 583,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1197",
+  "country": "CA",
+  "kind": "event",
+  "key": "CFL 00x: Montreal Alouettes vs Hamilton Tiger-Cats | Sat 8th Nov 3:00 PM ET",
+  "rowNames": [
+   "CA | CFL 00ⓧ: Montreal Alouettes vs Hamilton Tiger-Cats | Sat 8th Nov 3:00 PM ET"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1198",
+  "country": "CA",
+  "kind": "event",
+  "key": "CFL 01x: Saskatchewan Roughriders vs B.C. Lions | Sat 8th Nov 6:30 PM ET",
+  "rowNames": [
+   "CA | CFL 01ⓧ: Saskatchewan Roughriders vs B.C. Lions | Sat 8th Nov 6:30 PM ET"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1199",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 391) | [Volleyball|2025 Valdosta State vs UAH Women`s] (2025-11-01 15:00:30)",
+  "rowNames": [
+   "US (Flo 391) | [Volleyball|2025 Valdosta State vs UAH _ Women`s] (2025-11-01 15:00:30)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

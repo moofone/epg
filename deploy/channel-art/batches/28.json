@@ -1,0 +1,477 @@
+[
+ {
+  "brandID": "B0560",
+  "country": "US",
+  "kind": "channel",
+  "key": "ENTOURAGE",
+  "rowNames": [
+   "US: ENTOURAGE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0561",
+  "country": "US",
+  "kind": "channel",
+  "key": "ER",
+  "rowNames": [
+   "US: ER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0562",
+  "country": "US",
+  "kind": "channel",
+  "key": "EVER DECREASING CIRCLES",
+  "rowNames": [
+   "US: EVER DECREASING CIRCLES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0563",
+  "country": "US",
+  "kind": "channel",
+  "key": "EVERYBODY HATES CHRIS",
+  "rowNames": [
+   "US: EVERYBODY HATES CHRIS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0564",
+  "country": "US",
+  "kind": "channel",
+  "key": "EVERYBODY LOVES RAYMOND",
+  "rowNames": [
+   "US: EVERYBODY LOVES RAYMOND 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0565",
+  "country": "US",
+  "kind": "channel",
+  "key": "EWTN CATHOLIC",
+  "rowNames": [
+   "US: EWTN CATHOLIC",
+   "US| EWTN CATHOLIC"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "EWTN.us",
+   "epg:EWTN.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "EWTN.us@Europe",
+    "names": [
+     "EWTN Catholic"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0566",
+  "country": "US",
+  "kind": "channel",
+  "key": "F IS FOR FAMILY",
+  "rowNames": [
+   "US: F IS FOR FAMILY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0567",
+  "country": "US",
+  "kind": "channel",
+  "key": "F-TROOP",
+  "rowNames": [
+   "US: F-TROOP 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0568",
+  "country": "US",
+  "kind": "channel",
+  "key": "FAMILY FEUD STEVE HARVEY",
+  "rowNames": [
+   "US: FAMILY FEUD STEVE HARVEY ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0569",
+  "country": "US",
+  "kind": "channel",
+  "key": "FAMILY GUY",
+  "rowNames": [
+   "US: FAMILY GUY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0570",
+  "country": "US",
+  "kind": "channel",
+  "key": "FAMILY MATTERS",
+  "rowNames": [
+   "US: FAMILY MATTERS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0571",
+  "country": "US",
+  "kind": "channel",
+  "key": "FAMILY TIES",
+  "rowNames": [
+   "US: FAMILY TIES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FamilyTies.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "FamilyTies.us@SD",
+    "names": [
+     "Family Ties"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "FamilyTies.us",
+    "name": "Family Ties",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/family-ties",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/WJEkKCb.png",
+      "w": 460,
+      "h": 236,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0572",
+  "country": "US",
+  "kind": "channel",
+  "key": "FANCY NANCY",
+  "rowNames": [
+   "US: FANCY NANCY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0573",
+  "country": "US",
+  "kind": "channel",
+  "key": "FANDUEL MIDWEST",
+  "rowNames": [
+   "US: FANDUEL MIDWEST"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0574",
+  "country": "US",
+  "kind": "channel",
+  "key": "FANDUEL SPORTS SUN",
+  "rowNames": [
+   "US: FANDUEL SPORTS SUN HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0575",
+  "country": "US",
+  "kind": "channel",
+  "key": "FANDUEL TV",
+  "rowNames": [
+   "US: FANDUEL TV HD",
+   "US| FANDUEL TV"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "FanDuelTV.us",
+   "epg:Fanduel.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "FanDuelTV.us@SD",
+    "names": [
+     "FanDuel TV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelTV.us",
+    "name": "FanDuel TV",
+    "closed": null,
+    "website": "https://www.tvg.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/YPHrFU0.png",
+      "w": 3200,
+      "h": 2400,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0576",
+  "country": "US",
+  "kind": "channel",
+  "key": "FANDUEL TV EXTRA",
+  "rowNames": [
+   "US| FANDUEL TV EXTRA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0577",
+  "country": "US",
+  "kind": "channel",
+  "key": "FANTASY ISLAND",
+  "rowNames": [
+   "US: FANTASY ISLAND 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0578",
+  "country": "US",
+  "kind": "channel",
+  "key": "FANTASY SPORTS NETWORK",
+  "rowNames": [
+   "US: FANTASY SPORTS NETWORK"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "GamePlus.ca",
+    "name": "Game+",
+    "closed": null,
+    "website": "https://www.gameplusnetwork.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Lj69WbR.png",
+      "w": 460,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0579",
+  "country": "US",
+  "kind": "channel",
+  "key": "FARGO",
+  "rowNames": [
+   "US: FARGO 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "KVLYTV111.us@HD",
+    "names": [
+     "NBC (KVLY) Fargo, ND HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "KVLYTV113.us@SD",
+    "names": [
+     "MeTV (KVLY-TV3) Fargo, ND"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "KVRR151.us@HD",
+    "names": [
+     "FOX (KVRR) Fargo, ND HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "WDAYTV61.us@HD",
+    "names": [
+     "ABC (WDAY) Fargo, ND HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "TVFargo56.us",
+    "name": "TV Fargo 56",
+    "closed": null,
+    "website": "https://fargond.gov/live/access-tv/watch-tv-fargo-56-live",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Hg5NeBM.png",
+      "w": 140,
+      "h": 140,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ }
+]

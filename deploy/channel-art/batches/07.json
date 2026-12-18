@@ -1,0 +1,720 @@
+[
+ {
+  "brandID": "B0140",
+  "country": "CA",
+  "kind": "channel",
+  "key": "NICK",
+  "rowNames": [
+   "CA: NICK"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "NickJr.uk@HD",
+    "names": [
+     "Nick Jr. HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "NickJr.uk@Plus1",
+    "names": [
+     "Nick Jr+1"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "NickJr.uk@SD",
+    "names": [
+     "Nick Jr."
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "NickJr.us@East",
+    "names": [
+     "Nick Jr. - East"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "NickJr.us@West",
+    "names": [
+     "Nick Jr. - West"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "NickJrLatinAmerica.us@Panregional",
+    "names": [
+     "NICK JR"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "NickJrLatinAmerica.us@South",
+    "names": [
+     "Nick Jr."
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "NickJrPlutoTV.us@CA",
+    "names": [
+     "Nick Jr. Pluto TV"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "NickJrPlutoTV.us@US",
+    "names": [
+     "Nick Jr. Pluto TV"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "NickPlutoTV.us@US",
+    "names": [
+     "Nick Pluto TV"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "Nicktoons.uk@SD",
+    "names": [
+     "Nick Alvinnn!!!"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BlazeunddieMonsterMaschinenNick.us",
+    "name": "Blaze und die Monster-Maschinen Nick",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/blaze-de",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/mMj4wOj.png",
+      "w": 420,
+      "h": 179,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "EmmaeinfachmagischNick.us",
+    "name": "Emma einfach magisch! Nick",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/emma-einfach-magisch-de",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/AYlN745.png",
+      "w": 506,
+      "h": 158,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "NickClasico.us",
+    "name": "Nick Clasico",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/yxOuiqj.png",
+      "w": 302,
+      "h": 199,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "NickClassico.us",
+    "name": "Nick Classico",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/nick-classico-ptv1",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Crip6wT.png",
+      "w": 324,
+      "h": 208,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "NickJr.us",
+    "name": "Nick Jr.",
+    "closed": null,
+    "website": "http://www.nickjr.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/KT4tdQs.png",
+      "w": 512,
+      "h": 487,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "NickJrClub.us",
+    "name": "Nick Jr. Club",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/nick-jr-club-1",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/GCenuyl.png",
+      "w": 484,
+      "h": 218,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoSVG_1748351854967.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "NickJrLatinAmerica.us",
+    "name": "Nick Jr. Latin America",
+    "closed": null,
+    "website": "http://la.nickjr.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/KT4tdQs.png",
+      "w": 512,
+      "h": 487,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "NickJrPlutoTV.us",
+    "name": "Nick Jr. Pluto TV",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/nick-jr-pluto-tv-ptv1",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/8DAe8wr.png",
+      "w": 420,
+      "h": 68,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "NickJrenEspanol.us",
+    "name": "Nick Jr. en Espanol",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/nick-jr-en-espanol",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/OmmWgcr.png",
+      "w": 392,
+      "h": 170,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "NickPlutoTV.us",
+    "name": "Nick Pluto TV",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/nick-pluto-tv",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/N7rQyzN.png",
+      "w": 361,
+      "h": 238,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "NickSpace.us",
+    "name": "Nick Space",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/nick-space-de",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/DNzsCLg.png",
+      "w": 412,
+      "h": 180,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "NickSpotlight.us",
+    "name": "Nick Spotlight",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/nick-spotlight-de",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Kv8OPwD.png",
+      "w": 441,
+      "h": 180,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0141",
+  "country": "CA",
+  "kind": "channel",
+  "key": "NOOVOO QUEBEC",
+  "rowNames": [
+   "CA| NOOVOO QUEBEC"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FRENCH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0142",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ONE SOCCER",
+  "rowNames": [
+   "CA: ONE SOCCER HD",
+   "CA| ONE SOCCER HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | SPORTS"
+  ],
+  "providerHints": [
+   "OneSoccer.ca",
+   "epg:OneSoccer.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0143",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ONTARIO REIGN",
+  "rowNames": [
+   "CA: ONTARIO REIGN"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0144",
+  "country": "CA",
+  "kind": "channel",
+  "key": "PALM SPRINGS: UNIVISION 41 KVER-CD",
+  "rowNames": [
+   "CA: PALM SPRINGS: UNIVISION 41 KVER-CD ᴿᴬᵂ",
+   "CA| PALM SPRINGS| UNIVISION 41 KVER-CD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | LATIN UNIVISION"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0145",
+  "country": "CA",
+  "kind": "channel",
+  "key": "PLANETE+ CANADA",
+  "rowNames": [
+   "CA| PLANETE+ CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FRENCH"
+  ],
+  "providerHints": [
+   "PlanetePlusCanada.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "PlanetePlusCanada.ca",
+    "name": "Planete+ Canada",
+    "closed": null,
+    "website": "http://www.planetepluscanada.ca/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/xmwKS1g.png",
+      "w": 233,
+      "h": 129,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0146",
+  "country": "CA",
+  "kind": "channel",
+  "key": "PRESS TV",
+  "rowNames": [
+   "CA| PRESS TV HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0147",
+  "country": "CA",
+  "kind": "channel",
+  "key": "PROVIDENCE BRUINS",
+  "rowNames": [
+   "CA: PROVIDENCE BRUINS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0148",
+  "country": "CA",
+  "kind": "channel",
+  "key": "PTC PUNJABI TV",
+  "rowNames": [
+   "CA| PTC PUNJABI TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "epg:PTCPunjabi.in"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0149",
+  "country": "CA",
+  "kind": "channel",
+  "key": "RAI NEWS 24",
+  "rowNames": [
+   "CA| RAI NEWS 24"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "epg:RaiNews.it"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0150",
+  "country": "CA",
+  "kind": "channel",
+  "key": "RIDE TV",
+  "rowNames": [
+   "CA EN: RIDE TV HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "RideTV.us",
+    "name": "Ride TV",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/QCRbXmf.png",
+      "w": 100,
+      "h": 30,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0151",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ROCHESTER AMERICANS",
+  "rowNames": [
+   "CA: ROCHESTER AMERICANS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0152",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ROCKFORD ICEHOGS",
+  "rowNames": [
+   "CA: ROCKFORD ICEHOGS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0153",
+  "country": "CA",
+  "kind": "channel",
+  "key": "RUSSIA TODAY",
+  "rowNames": [
+   "CA| RUSSIA TODAY HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0154",
+  "country": "CA",
+  "kind": "channel",
+  "key": "SALINAS-MONTEREY: UNIMÁS 33 KDJT-CD",
+  "rowNames": [
+   "CA: SALINAS-MONTEREY: UNIMÁS 33 KDJT-CD ᴿᴬᵂ",
+   "CA| SALINAS-MONTEREY| UNIMÁS 33 KDJT-CD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | LATIN UNIMAS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0155",
+  "country": "CA",
+  "kind": "channel",
+  "key": "SALT LIGHT",
+  "rowNames": [
+   "CA| SALT LIGHT HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:SaltLightTV.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0156",
+  "country": "CA",
+  "kind": "channel",
+  "key": "SAN DIEGO GULLS",
+  "rowNames": [
+   "CA: SAN DIEGO GULLS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0157",
+  "country": "CA",
+  "kind": "channel",
+  "key": "SAN DIEGO: UNIMÁS 36 KDTF-LD",
+  "rowNames": [
+   "CA: SAN DIEGO: UNIMÁS 36 KDTF-LD ᴿᴬᵂ",
+   "CA| SAN DIEGO| UNIMÁS 36 KDTF-LD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | LATIN UNIMAS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0158",
+  "country": "CA",
+  "kind": "channel",
+  "key": "SAN DIEGO: UNIVISION 17 KBNT-CD",
+  "rowNames": [
+   "CA: SAN DIEGO: UNIVISION 17 KBNT-CD ᴿᴬᵂ",
+   "CA| SAN DIEGO| UNIVISION 17 KBNT-CD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | LATIN UNIVISION"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0159",
+  "country": "CA",
+  "kind": "channel",
+  "key": "SAN FRANCISCO-OAKLAND-SAN JOSE: UNIMÁS 66 KFSF-DT",
+  "rowNames": [
+   "CA: SAN FRANCISCO-OAKLAND-SAN JOSE: UNIMÁS 66 KFSF-DT ᴿᴬᵂ",
+   "CA| SAN FRANCISCO-OAKLAND-SAN JOSE| UNIMÁS 66 KFSF-DT"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | LATIN UNIMAS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

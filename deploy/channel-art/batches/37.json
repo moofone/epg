@@ -1,0 +1,690 @@
+[
+ {
+  "brandID": "B0740",
+  "country": "US",
+  "kind": "channel",
+  "key": "MIGHTY DUCKS",
+  "rowNames": [
+   "US: MIGHTY DUCKS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0741",
+  "country": "US",
+  "kind": "channel",
+  "key": "MILITARY HISTORY",
+  "rowNames": [
+   "US: MILITARY HISTORY",
+   "US| MILITARY HISTORY"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MilitaryHistory.us",
+   "epg:MilitaryHistory.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MilitaryHistory.us",
+    "name": "Military History",
+    "closed": null,
+    "website": "http://military.history.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/S1SnpoA.png",
+      "w": 512,
+      "h": 618,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0742",
+  "country": "US",
+  "kind": "channel",
+  "key": "MINNESOTA WILD",
+  "rowNames": [
+   "US: MINNESOTA WILD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0743",
+  "country": "US",
+  "kind": "channel",
+  "key": "MOM",
+  "rowNames": [
+   "US: MOM 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "MTVTeenMom.us@Germany",
+    "names": [
+     "MTV Teen Mom"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "MTVTeenMom.us@Spain",
+    "names": [
+     "MTV Teen Mom"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "TeenMom.us@SD",
+    "names": [
+     "Teen Mom"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "AnalMom.us",
+    "name": "Anal Mom",
+    "closed": null,
+    "website": "https://www.analmom.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/osNYJR4.png",
+      "w": 505,
+      "h": 72,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "MTVTeenMom.us",
+    "name": "MTV Teen Mom",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/mtv-teen-mom-ptv1/details",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/6EzdThG.png",
+      "w": 471,
+      "h": 62,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/620fd9f4afb9a80007a9c6d5/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/620fd9f4afb9a80007a9c6d5/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "TeenMom.us",
+    "name": "Teen Mom",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/teen-mom",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/8o3ClCV.png",
+      "w": 416,
+      "h": 64,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0744",
+  "country": "US",
+  "kind": "channel",
+  "key": "MONTREAL CANADIENS",
+  "rowNames": [
+   "US: MONTREAL CANADIENS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0745",
+  "country": "US",
+  "kind": "channel",
+  "key": "MONUMENTAL SPORTS NETWORK",
+  "rowNames": [
+   "US: MONUMENTAL SPORTS NETWORK HD",
+   "US| MONUMENTAL SPORTS NETWORK HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0746",
+  "country": "US",
+  "kind": "channel",
+  "key": "Moto America TV",
+  "rowNames": [
+   "US: Moto America TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0747",
+  "country": "US",
+  "kind": "channel",
+  "key": "MOVIEMAX",
+  "rowNames": [
+   "US: MOVIEMAX HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "MovieMax.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "MovieMax.us@East",
+    "names": [
+     "MovieMax"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "MovieMax.us",
+    "name": "MovieMax",
+    "closed": "2025-08-15",
+    "website": "http://www.cinemax.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/MovieMax_Logo.svg/960px-MovieMax_Logo.svg.png",
+      "w": 960,
+      "h": 274,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0748",
+  "country": "US",
+  "kind": "channel",
+  "key": "MOVIEPLEX",
+  "rowNames": [
+   "US: MOVIEPLEX HD",
+   "US| MOVIEPLEX HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [
+   "MOVIEplex.us",
+   "MoviePlex.us",
+   "epg:MOVIEplex.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MoviePlex.us",
+    "name": "MoviePlex",
+    "closed": null,
+    "website": "https://www.starz.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Movieplex_logo.svg/960px-Movieplex_logo.svg.png",
+      "w": 960,
+      "h": 167,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0749",
+  "country": "US",
+  "kind": "channel",
+  "key": "MOVIESPHERE BY LIONSGATE",
+  "rowNames": [
+   "US: MOVIESPHERE BY LIONSGATE ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "MovieSphere.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MovieSphere.us",
+    "name": "MovieSphere",
+    "closed": null,
+    "website": "https://lionsgatechannels.com/movie-sphere",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/0sfk3yp.png",
+      "w": 1500,
+      "h": 1000,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/h1ejU90.png",
+      "w": 512,
+      "h": 363,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/mFxUpGU.png",
+      "w": 1500,
+      "h": 1000,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/PHBgi3h.png",
+      "w": 1500,
+      "h": 1000,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0750",
+  "country": "US",
+  "kind": "channel",
+  "key": "MR BEAN ANIMATED",
+  "rowNames": [
+   "US: MR BEAN ANIMATED 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0751",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUPPET BABIES",
+  "rowNames": [
+   "US: MUPPET BABIES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0752",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE '70's",
+  "rowNames": [
+   "US| MUSIC CHOICE '70's"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoice70s.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0753",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE CLASSIC COUNTRY",
+  "rowNames": [
+   "US: MUSIC CHOICE CLASSIC COUNTRY HD",
+   "US| MUSIC CHOICE CLASSIC COUNTRY"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoiceClassicCountry.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceClassicCountry.us",
+    "name": "Music Choice Classic Country",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0754",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE HIP-HOP AND R&B",
+  "rowNames": [
+   "US: MUSIC CHOICE HIP-HOP AND R&B",
+   "US| MUSIC CHOICE HIP-HOP AND R&B"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoiceHipHopandRB.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceHipHopandRB.us",
+    "name": "Music Choice Hip-Hop and R&B",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0755",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE: HIP-HOP CLASSICS",
+  "rowNames": [
+   "US: MUSIC CHOICE: HIP-HOP CLASSICS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "MusicChoiceHipHopClassics.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceHipHopClassics.us",
+    "name": "Music Choice Hip-Hop Classics",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0756",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE JAZZ",
+  "rowNames": [
+   "US| MUSIC CHOICE JAZZ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoiceJazz.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceJazz.us",
+    "name": "Music Choice Jazz",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0757",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE MAX",
+  "rowNames": [
+   "US: MUSIC CHOICE  MAX",
+   "US| MUSIC CHOICE  MAX"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoiceMax.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceMax.us",
+    "name": "Music Choice Max",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0758",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE POP HITS",
+  "rowNames": [
+   "US:  MUSIC CHOICE POP HITS",
+   "US| MUSIC CHOICE POP HITS"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoicePopHits.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoicePopHits.us",
+    "name": "Music Choice Pop Hits",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0759",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE ROCK HITS",
+  "rowNames": [
+   "US| MUSIC CHOICE ROCK HITS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoiceRockHits.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceRockHits.us",
+    "name": "Music Choice Rock Hits",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ }
+]

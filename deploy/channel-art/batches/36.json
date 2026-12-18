@@ -1,0 +1,634 @@
+[
+ {
+  "brandID": "B0720",
+  "country": "US",
+  "kind": "channel",
+  "key": "LOONEY TUNES CARTOONS",
+  "rowNames": [
+   "US: LOONEY TUNES CARTOONS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0721",
+  "country": "US",
+  "kind": "channel",
+  "key": "LOONEY TUNES CARTOONS CLASSIC",
+  "rowNames": [
+   "US: LOONEY TUNES CARTOONS CLASSIC 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0722",
+  "country": "US",
+  "kind": "channel",
+  "key": "LOS ANGELES KINGS",
+  "rowNames": [
+   "US: LOS ANGELES KINGS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0723",
+  "country": "US",
+  "kind": "channel",
+  "key": "LUCIFER",
+  "rowNames": [
+   "US: LUCIFER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0724",
+  "country": "US",
+  "kind": "channel",
+  "key": "MAGNUM",
+  "rowNames": [
+   "US: MAGNUM 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0725",
+  "country": "US",
+  "kind": "channel",
+  "key": "MALCOLM IN THE MIDDLE",
+  "rowNames": [
+   "US: MALCOLM IN THE MIDDLE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0726",
+  "country": "US",
+  "kind": "channel",
+  "key": "MARTIN",
+  "rowNames": [
+   "US: MARTIN 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "DocMartin.us",
+    "name": "Doc Martin",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/doc-martin-ca/details",
+    "logos": [
+     {
+      "url": "https://images.pluto.tv/channels/62e922f6675f71000736db3b/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62e922f6675f71000736db3b/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "MartinCountyTV.us",
+    "name": "Martin County TV",
+    "closed": null,
+    "website": "https://martin.granicus.com/ViewPublisher.php?view_id=24",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/7VzlbLp.png",
+      "w": 258,
+      "h": 242,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0727",
+  "country": "US",
+  "kind": "channel",
+  "key": "MARVELS DAREDEVIL",
+  "rowNames": [
+   "US: MARVELS DAREDEVIL 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0728",
+  "country": "US",
+  "kind": "channel",
+  "key": "MASN",
+  "rowNames": [
+   "US| MASN"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "MASN.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MASN.us",
+    "name": "MASN",
+    "closed": null,
+    "website": "https://www.masnsports.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/ZF5HKKY.png",
+      "w": 512,
+      "h": 214,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0729",
+  "country": "US",
+  "kind": "channel",
+  "key": "MASSN",
+  "rowNames": [
+   "US: MASSN HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0730",
+  "country": "US",
+  "kind": "channel",
+  "key": "MASSN 2",
+  "rowNames": [
+   "US: MASSN 2 HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0731",
+  "country": "US",
+  "kind": "channel",
+  "key": "MEGA TV",
+  "rowNames": [
+   "US: MEGA TV",
+   "US| MEGA TV"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "MegaTV.us",
+   "epg:MegaTV.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MegaTV.us",
+    "name": "Mega TV",
+    "closed": null,
+    "website": "https://mega.tv/?=inicio",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/MiPdjSX.png",
+      "w": 248,
+      "h": 220,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/MegaTV.png",
+      "w": 200,
+      "h": 41,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0732",
+  "country": "US",
+  "kind": "channel",
+  "key": "MeTV PLUS",
+  "rowNames": [
+   "US| MeTV PLUS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [
+   "epg:WMEU4.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "WZME491.us@SD",
+    "names": [
+     "WZME MeTV+"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "MeTVPlus.us",
+    "name": "MeTV+",
+    "closed": null,
+    "website": "https://www.metv.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/ubCl0S9.png",
+      "w": 553,
+      "h": 147,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/VdBEyMd.png",
+      "w": 512,
+      "h": 134,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://www.tvinsider.com/wp-content/uploads/2023/10/metv-plus.png",
+      "w": 220,
+      "h": 110,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0733",
+  "country": "US",
+  "kind": "channel",
+  "key": "MeTV Plus (WZME) (SP)",
+  "rowNames": [
+   "US: MeTV Plus (WZME) HD (SP)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0734",
+  "country": "US",
+  "kind": "channel",
+  "key": "METV TOONS",
+  "rowNames": [
+   "US: METV TOONS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "MeTVToons.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MeTVToons.us",
+    "name": "MeTV Toons",
+    "closed": null,
+    "website": "https://metvtoons.com/",
+    "logos": [
+     {
+      "url": "https://imageio.forbes.com/specials-images/imageserve/66324b9df74b11c48a2f3be5/0x0.jpg?format=jpg&height=512&fit=bounds",
+      "w": 512,
+      "h": 288,
+      "fmt": "JPEG",
+      "feed": null
+     },
+     {
+      "url": "https://pbs.twimg.com/profile_images/1786074842564866048/6W0P7qFT_400x400.jpg",
+      "w": 0,
+      "h": 0,
+      "fmt": "JPEG",
+      "feed": null
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MeTV_Toons.png/250px-MeTV_Toons.png",
+      "w": 250,
+      "h": 131,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://www.cartoonbrew.com/wp-content/uploads/2024/05/metvtoons_logo.jpg",
+      "w": 400,
+      "h": 285,
+      "fmt": "JPEG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0735",
+  "country": "US",
+  "kind": "channel",
+  "key": "MGM",
+  "rowNames": [
+   "US: MGM HD",
+   "US| MGM HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:MGM.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "MGMHD.us@SD",
+    "names": [
+     "MGM HD (USA)"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "MGMPlusDriveIn.us@SD",
+    "names": [
+     "MGM+ Drive-In"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "MGMPlusHits.us@East",
+    "names": [
+     "MGM+ Hits HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "MGMPlusMarquee.us@SD",
+    "names": [
+     "MGM+ Marquee HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "MGMHD.us",
+    "name": "MGM HD",
+    "closed": "2022-10-31",
+    "website": "http://www.mgmhd.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/FRbtrxo.png",
+      "w": 250,
+      "h": 174,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0736",
+  "country": "US",
+  "kind": "channel",
+  "key": "MGM+",
+  "rowNames": [
+   "US| MGM+ HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [
+   "MGMPlus.us",
+   "epg:MGMPlus.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "MGMPlusDriveIn.us@SD",
+    "names": [
+     "MGM+ Drive-In"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "MGMPlusHits.us@East",
+    "names": [
+     "MGM+ Hits HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "MGMPlusMarquee.us@SD",
+    "names": [
+     "MGM+ Marquee HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "MGMPlus.us",
+    "name": "MGM+",
+    "closed": null,
+    "website": "http://www.epix.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/MGM%2B_logo.svg/960px-MGM%2B_logo.svg.png",
+      "w": 960,
+      "h": 405,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0737",
+  "country": "US",
+  "kind": "channel",
+  "key": "MGM+ DRIVE",
+  "rowNames": [
+   "US| MGM+ DRIVE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [
+   "MGMPlusDriveIn.us",
+   "epg:MGMPlusDriveIn.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "MGMPlusDriveIn.us@SD",
+    "names": [
+     "MGM+ Drive-In"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "MGMPlusDriveIn.us",
+    "name": "MGM+ Drive-In",
+    "closed": null,
+    "website": "http://www.epix.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/MGM%2B_Drive-In_2023.svg/960px-MGM%2B_Drive-In_2023.svg.png",
+      "w": 960,
+      "h": 441,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0738",
+  "country": "US",
+  "kind": "channel",
+  "key": "MIAMI VICE",
+  "rowNames": [
+   "US: MIAMI VICE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0739",
+  "country": "US",
+  "kind": "channel",
+  "key": "MICKEY MOUSE CLUBHOUSE",
+  "rowNames": [
+   "US: MICKEY MOUSE CLUBHOUSE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

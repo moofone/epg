@@ -1,0 +1,522 @@
+[
+ {
+  "brandID": "B0100",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FUBO PPV SPORTS 1",
+  "rowNames": [
+   "CA: FUBO PPV SPORTS 1 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0101",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FUBO PPV SPORTS 10",
+  "rowNames": [
+   "CA: FUBO PPV SPORTS 10 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0102",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FUBO PPV SPORTS 2",
+  "rowNames": [
+   "CA: FUBO PPV SPORTS 2 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0103",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FUBO PPV SPORTS 3",
+  "rowNames": [
+   "CA: FUBO PPV SPORTS 3 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0104",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FUBO PPV SPORTS 3840P",
+  "rowNames": [
+   "CA: FUBO PPV SPORTS ᵁᴴᴰ ³⁸⁴⁰ᴾ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0105",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FUBO PPV SPORTS 4",
+  "rowNames": [
+   "CA: FUBO PPV SPORTS 4 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0106",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FUBO PPV SPORTS 5",
+  "rowNames": [
+   "CA: FUBO PPV SPORTS 5 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0107",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FUBO PPV SPORTS 6",
+  "rowNames": [
+   "CA: FUBO PPV SPORTS 6 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0108",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FUBO PPV SPORTS 7",
+  "rowNames": [
+   "CA: FUBO PPV SPORTS 7 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0109",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FUBO PPV SPORTS 8",
+  "rowNames": [
+   "CA: FUBO PPV SPORTS 8 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0110",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FUBO PPV SPORTS 9",
+  "rowNames": [
+   "CA: FUBO PPV SPORTS 9 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0111",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FYI",
+  "rowNames": [
+   "CA| FYI HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:ca.FYI Canada"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "FYI.us@East",
+    "names": [
+     "FYI USA - Eastern"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "FYI.us@West",
+    "names": [
+     "FYI USA - Pacific"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "FYI.us",
+    "name": "FYI",
+    "closed": null,
+    "website": "http://www.fyi.tv/",
+    "logos": [
+     {
+      "url": "https://i.ibb.co/zWBsG1kx/IMG-2211.png",
+      "w": 100,
+      "h": 60,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/PggQk7F.png",
+      "w": 360,
+      "h": 239,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/FYI%2C_logo.svg/960px-FYI%2C_logo.svg.png",
+      "w": 960,
+      "h": 650,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0112",
+  "country": "CA",
+  "kind": "channel",
+  "key": "GAME SHOW NETWORK",
+  "rowNames": [
+   "CA| GAME SHOW NETWORK HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:GameShowNetwork.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "GameShowNetwork.us@East",
+    "names": [
+     "GAME SHOW NETWORK"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "GameShowNetwork.us",
+    "name": "Game Show Network",
+    "closed": null,
+    "website": "https://www.gsntv.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Game_Show_Network_2018.svg/960px-Game_Show_Network_2018.svg.png",
+      "w": 960,
+      "h": 852,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0113",
+  "country": "CA",
+  "kind": "channel",
+  "key": "GlLOBL EDMONTON",
+  "rowNames": [
+   "CA: GlLOBL EDMONTON"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0114",
+  "country": "CA",
+  "kind": "channel",
+  "key": "GLOBAL OKANAGAN",
+  "rowNames": [
+   "CA| GLOBAL OKANAGAN HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | LOCALS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0115",
+  "country": "CA",
+  "kind": "channel",
+  "key": "GRAND RAPIDS GRIFFINS",
+  "rowNames": [
+   "CA: GRAND RAPIDS GRIFFINS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0116",
+  "country": "CA",
+  "kind": "channel",
+  "key": "GSN",
+  "rowNames": [
+   "CA: GSN"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "GSNCanada.ca@SD",
+    "names": [
+     "GSN (Canada)"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "GSN7.us",
+    "name": "GSN 7",
+    "closed": null,
+    "website": "https://gsn7.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/9FHbuVg.png",
+      "w": 512,
+      "h": 362,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0117",
+  "country": "CA",
+  "kind": "channel",
+  "key": "H2",
+  "rowNames": [
+   "CA EN: H2 HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "History2.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "History2.ca@SD",
+    "names": [
+     "H2",
+     "H2 Canada"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "History2MiddleEast.us@SD",
+    "names": [
+     "H2 HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "History2Nordic.us@SD",
+    "names": [
+     "H2"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "H2.us",
+    "name": "H2",
+    "closed": "2016-02-29",
+    "website": null,
+    "logos": [
+     {
+      "url": "https://assets.qz.com/media/91edd772bcc9cfae2d33246013f91159.jpg",
+      "w": 1908,
+      "h": 1074,
+      "fmt": "JPEG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "History2.ca",
+    "name": "History2",
+    "closed": null,
+    "website": "https://www.history.ca/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png",
+      "w": 500,
+      "h": 517,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "VICETV.us",
+    "name": "VICE TV",
+    "closed": null,
+    "website": "https://www.vicetv.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png",
+      "w": 960,
+      "h": 259,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0118",
+  "country": "CA",
+  "kind": "channel",
+  "key": "HARTFORD WOLF PACK",
+  "rowNames": [
+   "CA: HARTFORD WOLF PACK"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0119",
+  "country": "CA",
+  "kind": "channel",
+  "key": "HENDERSON SILVER KNIGHTS",
+  "rowNames": [
+   "CA: HENDERSON SILVER KNIGHTS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

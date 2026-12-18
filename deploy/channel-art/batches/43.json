@@ -1,0 +1,348 @@
+[
+ {
+  "brandID": "B0860",
+  "country": "US",
+  "kind": "channel",
+  "key": "NOT GOING OUT",
+  "rowNames": [
+   "US: NOT GOING OUT 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0861",
+  "country": "US",
+  "kind": "channel",
+  "key": "NOTICIAS TELEMUNDO AHORA",
+  "rowNames": [
+   "US: NOTICIAS TELEMUNDO AHORA ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0862",
+  "country": "US",
+  "kind": "channel",
+  "key": "ON THE BUSES",
+  "rowNames": [
+   "US: ON THE BUSES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0863",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONE AMERICAN NEWS NETWORK",
+  "rowNames": [
+   "US: ONE AMERICAN NEWS NETWORK HD",
+   "US| ONE AMERICAN NEWS NETWORK HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "epg:One America News Network"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0864",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - 007",
+  "rowNames": [
+   "US: ONEPLAY - 007 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0865",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - 007classic",
+  "rowNames": [
+   "US: ONEPLAY - 007classic ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0866",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY 123",
+  "rowNames": [
+   "US: ONEPLAY 123 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0867",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY 90s",
+  "rowNames": [
+   "US: ONEPLAY 90s ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0868",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ABC",
+  "rowNames": [
+   "US: ONEPLAY ABC ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0869",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ACTION",
+  "rowNames": [
+   "US: ONEPLAY ACTION ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0870",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ACTION+1",
+  "rowNames": [
+   "US: ONEPLAY ACTION+1 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0871",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 1",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 1 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0872",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 10",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 10 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0873",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 11",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 11 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0874",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 12",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 12 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0875",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 13",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 13 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0876",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 14",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 14 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0877",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 15",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 15 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0878",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 16",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 16 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0879",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 17",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 17 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

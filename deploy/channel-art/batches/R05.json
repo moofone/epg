@@ -1,0 +1,294 @@
+[
+ {
+  "brandID": "B0845",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N643) LAKE CHARLES",
+  "rowNames": [
+   "US| NFL NETWORK (N643) LAKE CHARLES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Provider row 'NFL NETWORK (N643) LAKE CHARLES': city/(N-code) suffix is provider EPG noise in 'NFL NET HULU' group; channel is NFL Network (guide NFLNetwork.us@SD, iptv-org NFLNetwork.us). English Wikipedia local SVG File:NFL Network logo.svg downloaded and verified clean (no script/image/foreignObject/external href). Wikidata Q1285806 has no P154, infobox file used."
+  }
+ },
+ {
+  "brandID": "B0846",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N644) ALEXANDRIA",
+  "rowNames": [
+   "US| NFL NETWORK (N644) ALEXANDRIA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Provider row 'NFL NETWORK (N644) ALEXANDRIA': city/(N-code) suffix is provider EPG noise in 'NFL NET HULU' group; channel is NFL Network (guide NFLNetwork.us@SD, iptv-org NFLNetwork.us). English Wikipedia local SVG File:NFL Network logo.svg downloaded and verified clean (no script/image/foreignObject/external href). Wikidata Q1285806 has no P154, infobox file used."
+  }
+ },
+ {
+  "brandID": "B0847",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N673) TUPELO MS",
+  "rowNames": [
+   "US| NFL NETWORK (N673) TUPELO MS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Provider row 'NFL NETWORK (N673) TUPELO MS': city/(N-code) suffix is provider EPG noise in 'NFL NET HULU' group; channel is NFL Network (guide NFLNetwork.us@SD, iptv-org NFLNetwork.us). English Wikipedia local SVG File:NFL Network logo.svg downloaded and verified clean (no script/image/foreignObject/external href). Wikidata Q1285806 has no P154, infobox file used."
+  }
+ },
+ {
+  "brandID": "B0848",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N710) HATTIESBURG",
+  "rowNames": [
+   "US| NFL NETWORK (N710) HATTIESBURG"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Provider row 'NFL NETWORK (N710) HATTIESBURG': city/(N-code) suffix is provider EPG noise in 'NFL NET HULU' group; channel is NFL Network (guide NFLNetwork.us@SD, iptv-org NFLNetwork.us). English Wikipedia local SVG File:NFL Network logo.svg downloaded and verified clean (no script/image/foreignObject/external href). Wikidata Q1285806 has no P154, infobox file used."
+  }
+ },
+ {
+  "brandID": "B0849",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N801) EUGENE OR",
+  "rowNames": [
+   "US| NFL NETWORK (N801) EUGENE OR"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Provider row 'NFL NETWORK (N801) EUGENE OR': city/(N-code) suffix is provider EPG noise in 'NFL NET HULU' group; channel is NFL Network (guide NFLNetwork.us@SD, iptv-org NFLNetwork.us). English Wikipedia local SVG File:NFL Network logo.svg downloaded and verified clean (no script/image/foreignObject/external href). Wikidata Q1285806 has no P154, infobox file used."
+  }
+ },
+ {
+  "brandID": "B0850",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N810) YAKIMA",
+  "rowNames": [
+   "US| NFL NETWORK (N810) YAKIMA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Provider row 'NFL NETWORK (N810) YAKIMA': city/(N-code) suffix is provider EPG noise in 'NFL NET HULU' group; channel is NFL Network (guide NFLNetwork.us@SD, iptv-org NFLNetwork.us). English Wikipedia local SVG File:NFL Network logo.svg downloaded and verified clean (no script/image/foreignObject/external href). Wikidata Q1285806 has no P154, infobox file used."
+  }
+ },
+ {
+  "brandID": "B1011",
+  "country": "US",
+  "kind": "channel",
+  "key": "PRIME MLB",
+  "rowNames": [
+   "US: PRIME MLB ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "MLB Network",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/a/ac/MLBNetworkLogo.svg",
+   "previousNotes": "PRIME MLB feed; no Prime-specific lockup found, using main MLB Network logo from English Wikipedia infobox"
+  }
+ },
+ {
+  "brandID": "B1026",
+  "country": "US",
+  "kind": "channel",
+  "key": "RT NEWS",
+  "rowNames": [
+   "US: RT NEWS HD",
+   "US| RT NEWS HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:US-RT America"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "no transparency",
+   "previousChannel": "RT News",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Russia-today-logo.svg",
+   "previousNotes": "RT main-network logo via Wikidata P154 (Q22868) Commons SVG verified clean; provider hint epg:US-RT America is the RT America feed of RT, no RT America-specific logo on Commons/Wikipedia"
+  }
+ },
+ {
+  "brandID": "B1035",
+  "country": "US",
+  "kind": "channel",
+  "key": "SCREENPIX",
+  "rowNames": [
+   "US: SCREENPIX HD",
+   "US| SCREENPIX HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [
+   "ScreenPix.us",
+   "epg:ScreenPix.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ScreenPix.us",
+    "name": "ScreenPix",
+    "closed": null,
+    "website": "http://epix.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/OCuoHeG.png",
+      "w": 3200,
+      "h": 2400,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "ScreenPix",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/c/c2/ScreenPix_Logo_2019.svg",
+   "previousNotes": "ScreenPix Logo 2019.svg via Commons (listed on MGM+ Wikipedia page), SVG verified clean; parent MGM+ (Q5383759) P154 is MGM+ logo not ScreenPix"
+  }
+ },
+ {
+  "brandID": "B1038",
+  "country": "US",
+  "kind": "channel",
+  "key": "SCREENPIX WESTERNS",
+  "rowNames": [
+   "US| SCREENPIX WESTERNS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [
+   "ScreenPixWesterns.us",
+   "epg:ScreenPixWestern.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ScreenPixWesterns.us",
+    "name": "ScreenPix Westerns",
+    "closed": null,
+    "website": "http://epix.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/q5gMRXw.png",
+      "w": 512,
+      "h": 221,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "ScreenPix Westerns",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/c/c2/ScreenPix_Logo_2019.svg",
+   "previousNotes": "Parent logo: no feed-specific ScreenPix Westerns lockup on Commons/Wikipedia (Commons searches empty); iptv-org own PNG 512x221 fails size gate (width<702 and height<248), so parent ScreenPix Logo 2019.svg returned at low confidence"
+  }
+ }
+]

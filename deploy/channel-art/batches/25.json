@@ -1,0 +1,513 @@
+[
+ {
+  "brandID": "B0500",
+  "country": "US",
+  "kind": "channel",
+  "key": "CONTINUUM",
+  "rowNames": [
+   "US: CONTINUUM 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0501",
+  "country": "US",
+  "kind": "channel",
+  "key": "CORONER",
+  "rowNames": [
+   "US: CORONER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0502",
+  "country": "US",
+  "kind": "channel",
+  "key": "COUGAR TOWN",
+  "rowNames": [
+   "US: COUGAR TOWN 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0503",
+  "country": "US",
+  "kind": "channel",
+  "key": "COURT TV: LEGENDARY TRIALS",
+  "rowNames": [
+   "US: COURT TV: LEGENDARY TRIALS ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "CourtTVLegendaryTrials.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "CourtTVLegendaryTrials.us",
+    "name": "Court TV Legendary Trials",
+    "closed": null,
+    "website": "https://www.courttv.com/",
+    "logos": [
+     {
+      "url": "https://www.courttv.com/wp-content/uploads/2024/10/ea49a1d7-legendary-trials_network-id-1.jpg",
+      "w": 1920,
+      "h": 1080,
+      "fmt": "JPEG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0504",
+  "country": "US",
+  "kind": "channel",
+  "key": "COWBOY CHANNEL",
+  "rowNames": [
+   "US: COWBOY CHANNEL",
+   "US| COWBOY CHANNEL"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "TheCowboyChannel.us",
+   "epg:TheCowboyChannel.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "TheCowboyChannel.us",
+    "name": "The Cowboy Channel",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/0F1c7x4.png",
+      "w": 360,
+      "h": 273,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/1/1f/The_Cowboy_Channel.png",
+      "w": 362,
+      "h": 274,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "TheCowboyChannelCanada.ca",
+    "name": "The Cowboy Channel Canada",
+    "closed": null,
+    "website": "https://thecowboychannelcanada.ca/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/xwntWOP.png",
+      "w": 128,
+      "h": 78,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0505",
+  "country": "US",
+  "kind": "channel",
+  "key": "CRIME & INVESTIGATION",
+  "rowNames": [
+   "US: CRIME & INVESTIGATION HD",
+   "US| CRIME & INVESTIGATION HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:CrimeInvestigation.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "CrimePlusInvestigationCEE.uk@SD",
+    "names": [
+     "Crime and Investigation"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "CrimePlusInvestigation.ca",
+    "name": "Crime + Investigation",
+    "closed": null,
+    "website": "https://www.crimeandinvestigation.ca/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg",
+      "w": 106,
+      "h": 71,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0506",
+  "country": "US",
+  "kind": "channel",
+  "key": "CRIMINAL MINDS",
+  "rowNames": [
+   "US: CRIMINAL MINDS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0507",
+  "country": "US",
+  "kind": "channel",
+  "key": "CSI: CRIME SCENE INVESTIGATION",
+  "rowNames": [
+   "US: CSI: CRIME SCENE INVESTIGATION 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0508",
+  "country": "US",
+  "kind": "channel",
+  "key": "CSI CYBER",
+  "rowNames": [
+   "US: CSI CYBER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0509",
+  "country": "US",
+  "kind": "channel",
+  "key": "CSI MIAMI",
+  "rowNames": [
+   "US: CSI MIAMI 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "CSIMiami.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "CSIMiami.us",
+    "name": "CSI: Miami",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/csi-miami-ptv2/details",
+    "logos": [
+     {
+      "url": "https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0510",
+  "country": "US",
+  "kind": "channel",
+  "key": "CSI: NY",
+  "rowNames": [
+   "US: CSI: NY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "CSINY.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "CSINY.us",
+    "name": "CSI: NY",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/csi-ny/details",
+    "logos": [
+     {
+      "url": "https://images.pluto.tv/channels/62f54c6439183b000769fb8f/colorLogoPNG_1731837277521.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62f54c6439183b000769fb8f/colorLogoSVG_1731835846625.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0511",
+  "country": "US",
+  "kind": "channel",
+  "key": "CSN BAY AREA",
+  "rowNames": [
+   "US: CSN BAY AREA HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0512",
+  "country": "US",
+  "kind": "channel",
+  "key": "CSN BOSTON",
+  "rowNames": [
+   "US: CSN BOSTON HD",
+   "US| CSN BOSTON HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "epg:US-NBC Sports Boston"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0513",
+  "country": "US",
+  "kind": "channel",
+  "key": "CSN CALIFORNIA",
+  "rowNames": [
+   "US: CSN CALIFORNIA HD",
+   "US| CSN CALIFORNIA HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "epg:US-NBC Sports California"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0514",
+  "country": "US",
+  "kind": "channel",
+  "key": "CSN CHICAGO",
+  "rowNames": [
+   "US: CSN CHICAGO HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0515",
+  "country": "US",
+  "kind": "channel",
+  "key": "CSN CHICAGO PLUS",
+  "rowNames": [
+   "US: CSN CHICAGO PLUS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0516",
+  "country": "US",
+  "kind": "channel",
+  "key": "CSN PHILADELPHIA",
+  "rowNames": [
+   "US: CSN PHILADELPHIA HD",
+   "US| CSN PHILADELPHIA HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "epg:US-NBC Sports Philadelphia"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0517",
+  "country": "US",
+  "kind": "channel",
+  "key": "CSN PHILADELPHIA PLUS",
+  "rowNames": [
+   "US: CSN PHILADELPHIA PLUS HD",
+   "US| CSN PHILADELPHIA PLUS HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "epg:us.NBC Sports Philadelphia+"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0518",
+  "country": "US",
+  "kind": "channel",
+  "key": "CSN WASHINGTON",
+  "rowNames": [
+   "US: CSN WASHINGTON HD",
+   "US| CSN WASHINGTON HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0519",
+  "country": "US",
+  "kind": "channel",
+  "key": "CURB YOUR ENTHUSIASM",
+  "rowNames": [
+   "US: CURB YOUR ENTHUSIASM 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

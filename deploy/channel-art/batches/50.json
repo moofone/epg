@@ -1,0 +1,762 @@
+[
+ {
+  "brandID": "B1000",
+  "country": "US",
+  "kind": "channel",
+  "key": "PICKLEBALL (PBTV)",
+  "rowNames": [
+   "US: PICKLEBALL  (PBTV) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1001",
+  "country": "US",
+  "kind": "channel",
+  "key": "PINGU",
+  "rowNames": [
+   "US: PINGU 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1002",
+  "country": "US",
+  "kind": "channel",
+  "key": "PIRATI DEI CARAIBI CHANNEL",
+  "rowNames": [
+   "US: IT| PIRATI DEI CARAIBI CHANNEL 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1003",
+  "country": "US",
+  "kind": "channel",
+  "key": "PITTSBURGH PENGUINS",
+  "rowNames": [
+   "US: PITTSBURGH PENGUINS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1004",
+  "country": "US",
+  "kind": "channel",
+  "key": "PIXL",
+  "rowNames": [
+   "US: PIXL HD",
+   "US| PIXL HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "PixLTV.us",
+   "epg:PixLTV.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "PixLTV.us",
+    "name": "PixL TV",
+    "closed": null,
+    "website": "http://pixltv.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/ysRh3Nl.png",
+      "w": 358,
+      "h": 357,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1005",
+  "country": "US",
+  "kind": "channel",
+  "key": "POKERGO",
+  "rowNames": [
+   "US| POKERGO"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [
+   "PokerGo.us",
+   "epg:PokerGo.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "PokerGo.us@UK",
+    "names": [
+     "PokerGO"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "PokerGo.us@US",
+    "names": [
+     "PokerGO"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "PokerGo.us",
+    "name": "PokerGo",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/pokergo",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/1603HED.png",
+      "w": 472,
+      "h": 127,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1006",
+  "country": "US",
+  "kind": "channel",
+  "key": "POLDARK",
+  "rowNames": [
+   "US: POLDARK 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1007",
+  "country": "US",
+  "kind": "channel",
+  "key": "POWERNATION",
+  "rowNames": [
+   "US| POWERNATION HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "PowerNationTV.us@SD",
+    "names": [
+     "Powernation"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "PowerNationTV.us",
+    "name": "PowerNation TV",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/jguTO8E.png",
+      "w": 211,
+      "h": 87,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1008",
+  "country": "US",
+  "kind": "channel",
+  "key": "PREMIER LEAGUE",
+  "rowNames": [
+   "US: PREMIER LEAGUE ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "CanalPlusPremierLeague.fr@SD",
+    "names": [
+     "CANAL+PREMIER LEAGUE"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "SkySportsPremierLeagueROI.uk@HD",
+    "names": [
+     "Sky Sports Premier League ROI HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "SkySportsPremierLeagueROI.uk@SD",
+    "names": [
+     "Sky Sports Premier League ROI"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1009",
+  "country": "US",
+  "kind": "channel",
+  "key": "PREMIER LEAGUE TV",
+  "rowNames": [
+   "US: PREMIER LEAGUE TV ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1010",
+  "country": "US",
+  "kind": "channel",
+  "key": "PRIME CA MLB NETWORK",
+  "rowNames": [
+   "US: PRIME CA MLB NETWORK ᴴᴰ",
+   "US: PRIME CA MLB NETWORK ᴿᴬᵂ"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1011",
+  "country": "US",
+  "kind": "channel",
+  "key": "PRIME MLB",
+  "rowNames": [
+   "US: PRIME MLB ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1012",
+  "country": "US",
+  "kind": "channel",
+  "key": "PRIME MLB NETWORK",
+  "rowNames": [
+   "US: PRIME MLB NETWORK ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1013",
+  "country": "US",
+  "kind": "channel",
+  "key": "PTVN",
+  "rowNames": [
+   "US| PTVN"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | BIBLICAL | RELIGIOUS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1014",
+  "country": "US",
+  "kind": "channel",
+  "key": "PTVN MUSIC",
+  "rowNames": [
+   "US| PTVN MUSIC"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | BIBLICAL | RELIGIOUS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1015",
+  "country": "US",
+  "kind": "channel",
+  "key": "RALLY TV",
+  "rowNames": [
+   "US: RALLY TV 4K",
+   "US: RALLY TV HD",
+   "US: RALLY TV SD"
+  ],
+  "rows": 3,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "RallyTV.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "RallyTV.us",
+    "name": "Rally TV",
+    "closed": null,
+    "website": "https://www.rally.tv/",
+    "logos": [
+     {
+      "url": "https://i.postimg.cc/WtLq2C7c/logo-Rally-Tv1.png",
+      "w": 194,
+      "h": 61,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1016",
+  "country": "US",
+  "kind": "channel",
+  "key": "REAL AMERICAN VOICE",
+  "rowNames": [
+   "US| REAL AMERICAN VOICE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "AmericasVoiceNews.us",
+   "epg:AmericasVoiceNews.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1017",
+  "country": "US",
+  "kind": "channel",
+  "key": "REALITY",
+  "rowNames": [
+   "US| REALITY"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "AllRealitybyWEtv.us@SD",
+    "names": [
+     "All Reality We TV"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "CBSRealityEMEA.uk@SD",
+    "names": [
+     "CBS Reality"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "PlutoTVReality.us@CA",
+    "names": [
+     "Pluto TV Reality"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "PlutoTVReality.us@LatAm",
+    "names": [
+     "Pluto TV Reality"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "PlutoTVReality.us@US",
+    "names": [
+     "Pluto TV Reality"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "RealityKingsTV.us@SD",
+    "names": [
+     "Reality Kings HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "UniversalReality.us@SD",
+    "names": [
+     "Canal Universal Reality"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "AbsoluteRealitybyWETV.us",
+    "name": "Absolute Reality by WE TV",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Gtwk8ic.png",
+      "w": 512,
+      "h": 126,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "AllRealitybyWEtv.us",
+    "name": "All Reality by WE tv",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/all-reality-by-we-tv",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/hbJAs8h.png",
+      "w": 1500,
+      "h": 1000,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/HZTz5HJ.png",
+      "w": 488,
+      "h": 162,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "MTVReality.us",
+    "name": "MTV Reality",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/mtv-reality/details",
+    "logos": [
+     {
+      "url": "https://images.pluto.tv/channels/6493f4f566e485000853d640/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/6493f4f566e485000853d640/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "PenthouseRealityTV.us",
+    "name": "Penthouse Reality TV",
+    "closed": null,
+    "website": "https://www.penthousetv.com/channelPHReality.php",
+    "logos": [
+     {
+      "url": "https://www.penthousetv.com/images/phRealityTV_TEMP.jpg",
+      "w": 435,
+      "h": 95,
+      "fmt": "JPEG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "PlutoTVReality.us",
+    "name": "Pluto TV Reality",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-reality",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/OvN7FCv.png",
+      "w": 412,
+      "h": 103,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/67922858b83355184c699699/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/67922858b83355184c699699/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "PlutoTVVH1ILoveReality.us",
+    "name": "Pluto TV VH1 I Love Reality",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/vh1-i-love-reality",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/0vSFVw6.png",
+      "w": 512,
+      "h": 42,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "RealityKingsHD.us",
+    "name": "Reality Kings HD",
+    "closed": null,
+    "website": "https://www.realitykings.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/B1ajPsR.png",
+      "w": 496,
+      "h": 62,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "RealityKingsTV.us",
+    "name": "Reality Kings TV",
+    "closed": null,
+    "website": "https://www.realitykings.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/HaR7ODC.png",
+      "w": 512,
+      "h": 181,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "STIRRRealityTV.us",
+    "name": "STIRR Reality TV",
+    "closed": null,
+    "website": "https://stirr.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/1e4vXVz.png",
+      "w": 406,
+      "h": 160,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "UniversalReality.us",
+    "name": "Universal Reality",
+    "closed": null,
+    "website": "https://www.universalplus.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/mqfUD1R.png",
+      "w": 512,
+      "h": 279,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "VH1QueensofReality.us",
+    "name": "VH1 Queens of Reality",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/vh1-queens-of-reality/details",
+    "logos": [
+     {
+      "url": "https://images.pluto.tv/channels/66abefe5d2d50d00082c7d12/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/66abefe5d2d50d00082c7d12/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1018",
+  "country": "US",
+  "kind": "channel",
+  "key": "REELZ FAMUS",
+  "rowNames": [
+   "US: REELZ FAMUS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1019",
+  "country": "US",
+  "kind": "channel",
+  "key": "RETRO TV",
+  "rowNames": [
+   "US: RETRO TV",
+   "US| RETRO TV"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "RetroTV.us",
+   "epg:RetroTV.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "RetroTV.us",
+    "name": "Retro TV",
+    "closed": null,
+    "website": "https://www.getafteritmedia.com/retrotv",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/iUTL0pm.png",
+      "w": 512,
+      "h": 148,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/ofairB5.png",
+      "w": 1125,
+      "h": 315,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ }
+]

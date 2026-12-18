@@ -1,0 +1,671 @@
+[
+ {
+  "brandID": "B0080",
+  "country": "CA",
+  "kind": "channel",
+  "key": "COLORADO EAGLES",
+  "rowNames": [
+   "CA: COLORADO EAGLES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0081",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CRIME & INVESTIGATION",
+  "rowNames": [
+   "CA: CRIME & INVESTIGATION",
+   "CA| CRIME & INVESTIGATION HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "CrimePlusInvestigation.ca",
+   "epg:CrimeInvestigation.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "CrimePlusInvestigationCEE.uk@SD",
+    "names": [
+     "Crime and Investigation"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "CrimePlusInvestigation.ca",
+    "name": "Crime + Investigation",
+    "closed": null,
+    "website": "https://www.crimeandinvestigation.ca/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg",
+      "w": 106,
+      "h": 71,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0082",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CTV SYDNEY",
+  "rowNames": [
+   "CA| CTV SYDNEY HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | LOCALS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0083",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CTV WILD",
+  "rowNames": [
+   "CA EN: CTV WILD HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "CTVWildChannel.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "AnimalPlanet.ca@HD",
+    "names": [
+     "CTV Wild Canada HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "AnimalPlanet.ca@SD",
+    "names": [
+     "CTV Wild Canada"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "CTVWildChannel.ca",
+    "name": "CTV Wild Channel",
+    "closed": null,
+    "website": "https://www.ctv.ca/wild",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/CTV_Wild_Channel_Logo.png",
+      "w": 300,
+      "h": 300,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0084",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CW 11",
+  "rowNames": [
+   "CA: CW 11"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0085",
+  "country": "CA",
+  "kind": "channel",
+  "key": "DAYSTAR TV",
+  "rowNames": [
+   "CA: DAYSTAR TV",
+   "CA| DAYSTAR TV HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "DaystarTVCanada.ca",
+   "epg:Daystar.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "DayStarTV.us@HD",
+    "names": [
+     "DayStar TV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "DaystarTV.us",
+    "name": "Daystar TV",
+    "closed": null,
+    "website": "https://www.daystar.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/IjzCv8f.png",
+      "w": 512,
+      "h": 131,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/uVdKHMG.png",
+      "w": 512,
+      "h": 132,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Daystar_(2008%E2%80%93present)_unmodified_logo.svg/960px-Daystar_(2008%E2%80%93present)_unmodified_logo.svg.png",
+      "w": 960,
+      "h": 289,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://play-lh.googleusercontent.com/ZfMgDW1EUuoYDubLcDbXJ3LH3nfGZ4C5TRwL3bF4ueUaujrTZdYpJCclbr-ghgyVohk",
+      "w": 512,
+      "h": 512,
+      "fmt": "PNG",
+      "feed": "WTSF"
+     }
+    ]
+   },
+   {
+    "id": "DaystarTVCanada.ca",
+    "name": "Daystar TV Canada",
+    "closed": null,
+    "website": "https://canada.daystar.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/oyQ6AaJ.png",
+      "w": 512,
+      "h": 131,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0086",
+  "country": "CA",
+  "kind": "channel",
+  "key": "DISCOVERY CANADA",
+  "rowNames": [
+   "CA: DISCOVERY CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "DiscoveryChannel.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "DiscoveryChannel.ca",
+    "name": "Discovery Channel",
+    "closed": null,
+    "website": "https://citytvplus.ca/brands/discovery",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+      "w": 960,
+      "h": 199,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0087",
+  "country": "CA",
+  "kind": "channel",
+  "key": "DISNEY JUNIOR FRANCE",
+  "rowNames": [
+   "CA: DISNEY JUNIOR FRANCE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0088",
+  "country": "CA",
+  "kind": "channel",
+  "key": "DIY",
+  "rowNames": [
+   "CA: DIY"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "MagnoliaNetwork.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MagnoliaNetwork.ca",
+    "name": "Magnolia Network",
+    "closed": null,
+    "website": "https://citytvplus.ca/brands/magnolia-network",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Magnolia_Network.svg/960px-Magnolia_Network.svg.png",
+      "w": 960,
+      "h": 549,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0089",
+  "country": "CA",
+  "kind": "channel",
+  "key": "DOCUMENTARY",
+  "rowNames": [
+   "CA: DOCUMENTARY",
+   "CA| DOCUMENTARY HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "DocumentaryChannel.ca",
+   "epg:DocumentaryChannel.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "DocumentaryChannel.ca@SD",
+    "names": [
+     "Documentary Channel (Canada)"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "DocumentaryPlus.us@International",
+    "names": [
+     "Documentary+"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "DocumentaryPlus.us@US",
+    "names": [
+     "Documentary+"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "DocumentaryChannel.ca",
+    "name": "Documentary Channel",
+    "closed": null,
+    "website": "http://www.cbc.ca/documentarychannel/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/4YyMaxh.png",
+      "w": 576,
+      "h": 192,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "DocumentaryPlus.us",
+    "name": "Documentary+",
+    "closed": null,
+    "website": "https://docplus.com/live-channels",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/x57klfS.png",
+      "w": 512,
+      "h": 47,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0090",
+  "country": "CA",
+  "kind": "channel",
+  "key": "E! ENTERTAINMENT",
+  "rowNames": [
+   "CA: E! ENTERTAINMENT",
+   "CA| E! ENTERTAINMENT HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "E.ca",
+   "epg:EEntertainment.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "AELatinAmerica.us@South",
+    "names": [
+     "E! Entertainment"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "EAfrica.us@SD",
+    "names": [
+     "E! Entertainment"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "E.ca",
+    "name": "E!",
+    "closed": null,
+    "website": "http://eonline.com/ca",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/TWFDkap.png",
+      "w": 159,
+      "h": 512,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0091",
+  "country": "CA",
+  "kind": "channel",
+  "key": "EMCI TV (FR)",
+  "rowNames": [
+   "CA FR: EMCI TV (FR)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "EMCITVAmerica.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0092",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ENGLISH CLUB TV",
+  "rowNames": [
+   "CA FR: ENGLISH CLUB TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "EnglishClubTV.uk@SD",
+    "names": [
+     "English Club TV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0093",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ES1 CANADA",
+  "rowNames": [
+   "CA FR: ES1 CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0094",
+  "country": "CA",
+  "kind": "channel",
+  "key": "EUREKA: UNIVISION 35 KEUV-LD",
+  "rowNames": [
+   "CA: EUREKA: UNIVISION 35 KEUV-LD ᴿᴬᵂ",
+   "CA| EUREKA| UNIVISION 35 KEUV-LD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | LATIN UNIVISION"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0095",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FAITH TV",
+  "rowNames": [
+   "CA| FAITH TV HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "CIITDT.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FaithTV.us",
+    "name": "Faith TV",
+    "closed": null,
+    "website": "https://myfaith.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/lUBnKK1.png",
+      "w": 488,
+      "h": 215,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/RNaYOyW.png",
+      "w": 374,
+      "h": 119,
+      "fmt": "PNG",
+      "feed": "WRZBLD"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0096",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FAMILY JUNIOR",
+  "rowNames": [
+   "CA| FAMILY JUNIOR HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | KIDS"
+  ],
+  "providerHints": [
+   "FamilyJr.ca",
+   "epg:FamilyJr.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0097",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FASHION TELEVISION CHANNEL",
+  "rowNames": [
+   "CA| FASHION TELEVISION CHANNEL"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0098",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FRISSON",
+  "rowNames": [
+   "CA: FRISSON",
+   "CA FR: FRISSON HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "FrissonsTV.ca@SD",
+    "names": [
+     "Frissons TV SD",
+     "Frisson"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0099",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FTV CANADA",
+  "rowNames": [
+   "CA| FTV CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

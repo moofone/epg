@@ -1,0 +1,637 @@
+[
+ {
+  "brandID": "B0120",
+  "country": "CA",
+  "kind": "channel",
+  "key": "HERSHEY BEARS",
+  "rowNames": [
+   "CA: HERSHEY BEARS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0121",
+  "country": "CA",
+  "kind": "channel",
+  "key": "HLN",
+  "rowNames": [
+   "CA: HLN",
+   "CA| HLN HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:HLN.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "HLN.us@SD",
+    "names": [
+     "HLN HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "HLN.us",
+    "name": "HLN",
+    "closed": null,
+    "website": "http://edition.cnn.com/HLN/",
+    "logos": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/HLN_2023.webp/960px-HLN_2023.webp",
+      "w": 960,
+      "h": 368,
+      "fmt": "WebP",
+      "feed": null
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/HLN_%28TV_network%29_2017_logo.svg/960px-HLN_%28TV_network%29_2017_logo.svg.png",
+      "w": 960,
+      "h": 960,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0122",
+  "country": "CA",
+  "kind": "channel",
+  "key": "IOWA WILD",
+  "rowNames": [
+   "CA: IOWA WILD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0123",
+  "country": "CA",
+  "kind": "channel",
+  "key": "JOYTV (BC)",
+  "rowNames": [
+   "CA| JOYTV (BC) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0124",
+  "country": "CA",
+  "kind": "channel",
+  "key": "KTLA",
+  "rowNames": [
+   "CA| KTLA HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "KTLAHD.us@SD",
+    "names": [
+     "KTLA HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0125",
+  "country": "CA",
+  "kind": "channel",
+  "key": "KTO",
+  "rowNames": [
+   "CA FR: KTO"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "KTO.fr@SD",
+    "names": [
+     "KTO"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0126",
+  "country": "CA",
+  "kind": "channel",
+  "key": "LA CHAINE",
+  "rowNames": [
+   "CA FR: LA CHAINE HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "Automotolachaine.fr@SD",
+    "names": [
+     "AUTOMOTO LA CHAINE"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "LaChaineMeteo.fr@SD",
+    "names": [
+     "LA CHAINE METEO"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "LaChaineDisney.ca",
+    "name": "La Chaine Disney",
+    "closed": "2025-09-01",
+    "website": "http://www.disneylachaine.ca/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/DisneyLaChaine.svg/960px-DisneyLaChaine.svg.png",
+      "w": 960,
+      "h": 420,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0127",
+  "country": "CA",
+  "kind": "channel",
+  "key": "LAVAL ROCKET",
+  "rowNames": [
+   "CA: LAVAL ROCKET"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0128",
+  "country": "CA",
+  "kind": "channel",
+  "key": "LEHIGH VALLEY PHANTOMS",
+  "rowNames": [
+   "CA: LEHIGH VALLEY PHANTOMS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0129",
+  "country": "CA",
+  "kind": "channel",
+  "key": "LUDIKIDS",
+  "rowNames": [
+   "CA FR: LUDIKIDS",
+   "CA EN: LUDIKIDS"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0130",
+  "country": "CA",
+  "kind": "channel",
+  "key": "MANITOBA MOOSE",
+  "rowNames": [
+   "CA: MANITOBA MOOSE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0131",
+  "country": "CA",
+  "kind": "channel",
+  "key": "MEDIASET ITALIA CANADA",
+  "rowNames": [
+   "CA| MEDIASET ITALIA CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0132",
+  "country": "CA",
+  "kind": "channel",
+  "key": "MEDIASET TGCOM 24",
+  "rowNames": [
+   "CA| MEDIASET TGCOM 24"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0133",
+  "country": "CA",
+  "kind": "channel",
+  "key": "MEGA COSMOS",
+  "rowNames": [
+   "CA| MEGA COSMOS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "MegaCosmos.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MegaCosmos.ca",
+    "name": "Mega Cosmos",
+    "closed": null,
+    "website": null,
+    "logos": []
+   }
+  ]
+ },
+ {
+  "brandID": "B0134",
+  "country": "CA",
+  "kind": "channel",
+  "key": "MILWAUKEE ADMIRALS",
+  "rowNames": [
+   "CA: MILWAUKEE ADMIRALS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0135",
+  "country": "CA",
+  "kind": "channel",
+  "key": "MOI SPORT",
+  "rowNames": [
+   "CA FR: MOI SPORT HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0136",
+  "country": "CA",
+  "kind": "channel",
+  "key": "NASA",
+  "rowNames": [
+   "CA| NASA HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "NASATVPublic.us@SD",
+    "names": [
+     "NASA TV"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "NASATVUHD.us@SD",
+    "names": [
+     "NASA TV UHD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "NASATV.us",
+    "name": "NASA TV",
+    "closed": "2024-08-28",
+    "website": "http://www.nasa.gov/multimedia/nasatv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/ywQRvDc.png",
+      "w": 488,
+      "h": 295,
+      "fmt": "PNG",
+      "feed": "K13AVD"
+     },
+     {
+      "url": "https://i.imgur.com/ECPgLf6.png",
+      "w": 512,
+      "h": 419,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "NASATVISSViews.us",
+    "name": "NASA TV ISS Views",
+    "closed": "2024-08-28",
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/ECPgLf6.png",
+      "w": 512,
+      "h": 419,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "NASATVMedia.us",
+    "name": "NASA TV Media",
+    "closed": "2024-08-28",
+    "website": "https://www.nasa.gov/multimedia/nasatv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/ECPgLf6.png",
+      "w": 512,
+      "h": 419,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "NASATVPublic.us",
+    "name": "NASA TV Public",
+    "closed": "2024-08-28",
+    "website": "https://www.nasa.gov/multimedia/nasatv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/ECPgLf6.png",
+      "w": 512,
+      "h": 419,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "NASATVUHD.us",
+    "name": "NASA TV UHD",
+    "closed": "2024-08-28",
+    "website": "https://www.nasa.gov/multimedia/nasatv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/3R6ejrG.png",
+      "w": 640,
+      "h": 320,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0137",
+  "country": "CA",
+  "kind": "channel",
+  "key": "NAT GEO",
+  "rowNames": [
+   "CA: NAT GEO",
+   "CA| NAT GEO HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "NationalGeographic.ca",
+   "epg:NatGeo.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "NationalGeographic.uk@HD",
+    "names": [
+     "Nat Geo HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "NationalGeographic.uk@SD",
+    "names": [
+     "Nat Geo"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "NationalGeographic.ca",
+    "name": "National Geographic",
+    "closed": null,
+    "website": "http://natgeotv.com/ca",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "w": 960,
+      "h": 283,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0138",
+  "country": "CA",
+  "kind": "channel",
+  "key": "NAT GEO WILD",
+  "rowNames": [
+   "CA| NAT GEO WILD HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "NationalGeographicWild.ca",
+   "epg:NatGeoWild.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "NationalGeographicWild.fr@SD",
+    "names": [
+     "Nat Geo Wild"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "NationalGeographicWild.uk@SD",
+    "names": [
+     "Nat Geo Wild"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "NationalGeographicWild.ca",
+    "name": "National Geographic Wild",
+    "closed": null,
+    "website": "http://www.natgeotv.com/ca/wild",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+      "w": 960,
+      "h": 538,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0139",
+  "country": "CA",
+  "kind": "channel",
+  "key": "NDTV 24X7 CANADA",
+  "rowNames": [
+   "CA| NDTV 24X7 CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "epg:NDTV24x7.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

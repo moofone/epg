@@ -1,0 +1,408 @@
+[
+ {
+  "brandID": "B0840",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N576) SALISBURY MD",
+  "rowNames": [
+   "US| NFL NETWORK (N576) SALISBURY MD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0841",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N577) SCRANTON PA",
+  "rowNames": [
+   "US| NFL NETWORK (N577) SCRANTON PA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0842",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N582) LAFAYETTE IN",
+  "rowNames": [
+   "US| NFL NETWORK (N582) LAFAYETTE IN"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0843",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N606) DOTHAN AL",
+  "rowNames": [
+   "US| NFL NETWORK (N606) DOTHAN AL"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0844",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N612) TEXARCANA",
+  "rowNames": [
+   "US| NFL NETWORK (N612) TEXARCANA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0845",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N643) LAKE CHARLES",
+  "rowNames": [
+   "US| NFL NETWORK (N643) LAKE CHARLES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0846",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N644) ALEXANDRIA",
+  "rowNames": [
+   "US| NFL NETWORK (N644) ALEXANDRIA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0847",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N673) TUPELO MS",
+  "rowNames": [
+   "US| NFL NETWORK (N673) TUPELO MS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0848",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N710) HATTIESBURG",
+  "rowNames": [
+   "US| NFL NETWORK (N710) HATTIESBURG"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0849",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N801) EUGENE OR",
+  "rowNames": [
+   "US| NFL NETWORK (N801) EUGENE OR"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0850",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N810) YAKIMA",
+  "rowNames": [
+   "US| NFL NETWORK (N810) YAKIMA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0851",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N813) MEDFORD OR",
+  "rowNames": [
+   "US| NFL NETWORK (N813) MEDFORD OR"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0852",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N868) REDDING CA",
+  "rowNames": [
+   "US| NFL NETWORK (N868) REDDING CA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0853",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL REDZONE",
+  "rowNames": [
+   "US: NFL REDZONE ᴴᴰ",
+   "US| NFL REDZONE HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL"
+  ],
+  "providerHints": [
+   "NFLRedZone.us",
+   "epg:US-NFL Red Zone"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "NFLRedZone.us@SD",
+    "names": [
+     "NFL RedZone HDTV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "NFLRedZone.us",
+    "name": "NFL RedZone",
+    "closed": null,
+    "website": "https://www.dazn.com/en-CA/welcome",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/5lPqQj5.png",
+      "w": 486,
+      "h": 207,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0854",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL REDZONE (LOWER) (F)",
+  "rowNames": [
+   "US| NFL REDZONE (LOWER) (F)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL"
+  ],
+  "providerHints": [
+   "NFLRedZone.us",
+   "epg:NFLRedZone.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0855",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL REPLAY HIGHLIGHTS",
+  "rowNames": [
+   "US: NFL REPLAY HIGHLIGHTS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0856",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL REPLAY INFO",
+  "rowNames": [
+   "US: NFL REPLAY INFO HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0857",
+  "country": "US",
+  "kind": "channel",
+  "key": "NHL ALTERNATE",
+  "rowNames": [
+   "US: NHL ALTERNATE",
+   "US| NHL ALTERNATE"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0858",
+  "country": "US",
+  "kind": "channel",
+  "key": "NHL REPLAY HIGHLIGHTS",
+  "rowNames": [
+   "US: NHL REPLAY HIGHLIGHTS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0859",
+  "country": "US",
+  "kind": "channel",
+  "key": "NHL REPLAY INFO",
+  "rowNames": [
+   "US: NHL REPLAY INFO HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

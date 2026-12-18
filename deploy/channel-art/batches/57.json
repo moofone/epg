@@ -1,0 +1,504 @@
+[
+ {
+  "brandID": "B1140",
+  "country": "US",
+  "kind": "channel",
+  "key": "TIMELESS",
+  "rowNames": [
+   "US: TIMELESS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "TimelessTV.us",
+    "name": "Timeless TV",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/bjcpeVH.png",
+      "w": 510,
+      "h": 346,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "TimelessTelevision.us",
+    "name": "Timeless Television",
+    "closed": null,
+    "website": "https://thetimeless.network/",
+    "logos": [
+     {
+      "url": "https://thetimeless.network/assets/img/work-timeless-tv.png",
+      "w": 290,
+      "h": 218,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1141",
+  "country": "US",
+  "kind": "channel",
+  "key": "TNT SPORTS BOX OFFICE",
+  "rowNames": [
+   "US: TNT SPORTS BOX OFFICE HD",
+   "US: TNT SPORTS BOX OFFICE SD",
+   "US: TNT SPORTS BOX OFFICE HEVC",
+   "US: TNT SPORTS BOX OFFICE 4K"
+  ],
+  "rows": 4,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1142",
+  "country": "US",
+  "kind": "channel",
+  "key": "TODAY ALL DAY",
+  "rowNames": [
+   "US: TODAY ALL DAY ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "TODAYAllDay.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "TODAYAllDay.us@SD",
+    "names": [
+     "TODAY All Day"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "TODAYAllDay.us",
+    "name": "TODAY All Day",
+    "closed": null,
+    "website": "https://www.today.com/allday",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/LhbQ8Mr.png",
+      "w": 495,
+      "h": 512,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1143",
+  "country": "US",
+  "kind": "channel",
+  "key": "TOM AND JERRY CLASSIC",
+  "rowNames": [
+   "US: TOM AND JERRY CLASSIC 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1144",
+  "country": "US",
+  "kind": "channel",
+  "key": "TOP GEAR",
+  "rowNames": [
+   "US: TOP GEAR ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "TopGear.uk@SD",
+    "names": [
+     "Top Gear"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "TopGearenEspanol.us",
+    "name": "Top Gear en Espanol",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/top-gear-en-espanol",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/XGAAyjy.png",
+      "w": 442,
+      "h": 168,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1145",
+  "country": "US",
+  "kind": "channel",
+  "key": "TORONTO MAPLE LEAFS",
+  "rowNames": [
+   "US: TORONTO MAPLE LEAFS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1146",
+  "country": "US",
+  "kind": "channel",
+  "key": "TOSH.0",
+  "rowNames": [
+   "US: TOSH.0 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Tosh0.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "Tosh0.us@SD",
+    "names": [
+     "Tosh.0"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "Tosh0.us",
+    "name": "Tosh.0",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/tosh-1",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/sXkluxg.png",
+      "w": 474,
+      "h": 126,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1147",
+  "country": "US",
+  "kind": "channel",
+  "key": "TRAILER PARK BOYS",
+  "rowNames": [
+   "US: TRAILER PARK BOYS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "TrailerParkBoysTheSwearNetShow.us@SD",
+    "names": [
+     "Trailer Park Boys: The SwearNet Show"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "TrailerParkBoysTheSwearNetShow.us",
+    "name": "Trailer Park Boys: The SwearNet Show",
+    "closed": null,
+    "website": "https://watch.plex.tv/live-tv/channel/trailer-park-boys-the-swearnet-show",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/xy4PGaC.png",
+      "w": 512,
+      "h": 267,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1148",
+  "country": "US",
+  "kind": "channel",
+  "key": "TRAVEL MAN 48 HOUR IN",
+  "rowNames": [
+   "US: TRAVEL MAN 48 HOUR IN 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1149",
+  "country": "US",
+  "kind": "channel",
+  "key": "TRINITY TV",
+  "rowNames": [
+   "US| TRINITY TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | BIBLICAL | RELIGIOUS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1150",
+  "country": "US",
+  "kind": "channel",
+  "key": "TRT WORLD",
+  "rowNames": [
+   "US: TRT WORLD HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1151",
+  "country": "US",
+  "kind": "channel",
+  "key": "TUBI MLB",
+  "rowNames": [
+   "US: TUBI MLB ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1152",
+  "country": "US",
+  "kind": "channel",
+  "key": "TWO AND A HALF MEN",
+  "rowNames": [
+   "US: TWO AND A HALF MEN 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1153",
+  "country": "US",
+  "kind": "channel",
+  "key": "TXA21 KTXA DALLAS",
+  "rowNames": [
+   "US| TXA21 KTXA DALLAS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1154",
+  "country": "US",
+  "kind": "channel",
+  "key": "UFC",
+  "rowNames": [
+   "US: UFC HD",
+   "US| UFC HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1155",
+  "country": "US",
+  "kind": "channel",
+  "key": "UNFORGOTTEN",
+  "rowNames": [
+   "US: UNFORGOTTEN 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1156",
+  "country": "US",
+  "kind": "channel",
+  "key": "Univision23 (WLTV) Miami (A) HS",
+  "rowNames": [
+   "US: Univision23 (WLTV) Miami (A) HS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1157",
+  "country": "US",
+  "kind": "channel",
+  "key": "VANCOUVER CANUCKS",
+  "rowNames": [
+   "US: VANCOUVER CANUCKS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1158",
+  "country": "US",
+  "kind": "channel",
+  "key": "VEGAS GOLDEN KNIGHTS",
+  "rowNames": [
+   "US: VEGAS GOLDEN KNIGHTS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1159",
+  "country": "US",
+  "kind": "channel",
+  "key": "VICTORY CHANNEL",
+  "rowNames": [
+   "US| VICTORY CHANNEL"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | BIBLICAL | RELIGIOUS"
+  ],
+  "providerHints": [
+   "VictoryChannel.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "VictoryChannel.us",
+    "name": "Victory Channel",
+    "closed": null,
+    "website": "https://www.govictory.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/JvH5EdV.png",
+      "w": 132,
+      "h": 34,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ }
+]

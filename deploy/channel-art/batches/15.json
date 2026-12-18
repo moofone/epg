@@ -1,0 +1,550 @@
+[
+ {
+  "brandID": "B0300",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS INDIANA PLUS",
+  "rowNames": [
+   "US: BALLY SPORTS INDIANA PLUS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkIndianaPlus.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkIndianaPlus.us",
+    "name": "FanDuel Sports Network Indiana Plus",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/indiana/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/35Y585h.png",
+      "w": 512,
+      "h": 458,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0301",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS KANSAS CITY",
+  "rowNames": [
+   "US: BALLY SPORTS KANSAS CITY HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkKansasCity.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkKansasCity.us",
+    "name": "FanDuel Sports Network Kansas City",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/kansas-city/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/RKM4iKv.png",
+      "w": 512,
+      "h": 363,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0302",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS KANSAS CITY PLUS",
+  "rowNames": [
+   "US: BALLY SPORTS KANSAS CITY PLUS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkKansasCityPlus.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkKansasCityPlus.us",
+    "name": "FanDuel Sports Network Kansas City Plus",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/kansas-city/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/BjxESsw.png",
+      "w": 512,
+      "h": 454,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0303",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS MIDWEST (MISSOURI)",
+  "rowNames": [
+   "US: BALLY SPORTS MIDWEST (MISSOURI) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0304",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS MIDWEST PLUS (MISSOURI)",
+  "rowNames": [
+   "US: BALLY SPORTS MIDWEST PLUS (MISSOURI) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0305",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS NEW ORLEANS",
+  "rowNames": [
+   "US: BALLY SPORTS NEW ORLEANS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "BallySportsNewOrleans.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BallySportsNewOrleans.us",
+    "name": "Bally Sports New Orleans",
+    "closed": "2024-10-21",
+    "website": "https://www.ballysports.com/southwest/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/3qxKrIf.png",
+      "w": 512,
+      "h": 354,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0306",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS NEW ORLEANS PLUS",
+  "rowNames": [
+   "US: BALLY SPORTS NEW ORLEANS PLUS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "BallySportsNewOrleansPlus.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BallySportsNewOrleansPlus.us",
+    "name": "Bally Sports New Orleans Plus",
+    "closed": "2024-10-21",
+    "website": "https://www.ballysports.com/southwest/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/jh3RFwp.png",
+      "w": 512,
+      "h": 443,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0307",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS NORTH (MINNESOTA)",
+  "rowNames": [
+   "US: BALLY SPORTS NORTH (MINNESOTA) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0308",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS NORTH PLUS (MINNESOTA)",
+  "rowNames": [
+   "US: BALLY SPORTS NORTH PLUS (MINNESOTA) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0309",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS OHIO",
+  "rowNames": [
+   "US: BALLY SPORTS OHIO HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkOhio.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkOhio.us",
+    "name": "FanDuel Sports Network Ohio",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/ohio-greatlakes",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/dcNrFyg.png",
+      "w": 512,
+      "h": 367,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0310",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS OHIO PLUS",
+  "rowNames": [
+   "US: BALLY SPORTS OHIO PLUS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkOhioPlus.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkOhioPlus.us",
+    "name": "FanDuel Sports Network Ohio Plus",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/ohio-greatlakes",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/sxh7uFD.png",
+      "w": 503,
+      "h": 450,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0311",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS OKLAHOMA",
+  "rowNames": [
+   "US: BALLY SPORTS OKLAHOMA HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkOklahoma.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkOklahoma.us",
+    "name": "FanDuel Sports Network Oklahoma",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/southwest/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/iUZ7jIx.png",
+      "w": 512,
+      "h": 369,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0312",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS OKLAHOMA PLUS",
+  "rowNames": [
+   "US: BALLY SPORTS OKLAHOMA PLUS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkOklahomaPlus.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkOklahomaPlus.us",
+    "name": "FanDuel Sports Network Oklahoma Plus",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/southwest/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/MUfCsVE.png",
+      "w": 512,
+      "h": 458,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0313",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS PRIME TICKET",
+  "rowNames": [
+   "US: BALLY SPORTS PRIME TICKET HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0314",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SAN DIEGO PLUS",
+  "rowNames": [
+   "US: BALLY SPORTS SAN DIEGO PLUS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "BallySportsSanDiegoPlus.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BallySportsSanDiegoPlus.us",
+    "name": "Bally Sports San Diego Plus",
+    "closed": "2024-04-01",
+    "website": "https://www.ballysports.com/san-diego/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/EGXaoel.png",
+      "w": 512,
+      "h": 458,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0315",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SOCAL",
+  "rowNames": [
+   "US: BALLY SPORTS SOCAL HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkSoCal.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkSoCal.us",
+    "name": "FanDuel Sports Network SoCal",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/west-socal/",
+    "logos": []
+   }
+  ]
+ },
+ {
+  "brandID": "B0316",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SOUTH (NORTH CAROLINA)",
+  "rowNames": [
+   "US: BALLY SPORTS SOUTH (NORTH CAROLINA) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0317",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SOUTH (NORTH CAROLINA 2)",
+  "rowNames": [
+   "US: BALLY SPORTS SOUTH (NORTH CAROLINA 2) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0318",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SOUTH PLUS (TENNESSEE)",
+  "rowNames": [
+   "US: BALLY SPORTS SOUTH PLUS (TENNESSEE) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0319",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SOUTH (TENNESSEE)",
+  "rowNames": [
+   "US: BALLY SPORTS SOUTH (TENNESSEE) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkSouthTennessee.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkSouthTennessee.us",
+    "name": "FanDuel Sports Network South Tennessee",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/south/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/HE0h13u.png",
+      "w": 800,
+      "h": 450,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ }
+]

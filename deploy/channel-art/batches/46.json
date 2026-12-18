@@ -1,0 +1,342 @@
+[
+ {
+  "brandID": "B0920",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY COMEDY",
+  "rowNames": [
+   "US: ONEPLAY COMEDY ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0921",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY CupHeadShow",
+  "rowNames": [
+   "US: ONEPLAY CupHeadShow ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0922",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY CuriousGeorge",
+  "rowNames": [
+   "US: ONEPLAY CuriousGeorge ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0923",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Diana Show",
+  "rowNames": [
+   "US: ONEPLAY Diana Show ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0924",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY DISNEY+",
+  "rowNames": [
+   "US: ONEPLAY DISNEY+ ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0925",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY EXTRA",
+  "rowNames": [
+   "US: ONEPLAY EXTRA ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0926",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY FAMILY",
+  "rowNames": [
+   "US: ONEPLAY FAMILY ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0927",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY FANTASY",
+  "rowNames": [
+   "US: ONEPLAY FANTASY ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0928",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - Fast&Furious",
+  "rowNames": [
+   "US: ONEPLAY - Fast&Furious ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0929",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - FinalDestination",
+  "rowNames": [
+   "US: ONEPLAY - FinalDestination ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0930",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Fireman Sam",
+  "rowNames": [
+   "US: ONEPLAY Fireman Sam ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0931",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Garfield Show",
+  "rowNames": [
+   "US: ONEPLAY Garfield Show ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0932",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Gecko's Garage",
+  "rowNames": [
+   "US: ONEPLAY Gecko's Garage ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0933",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY GoDogGo",
+  "rowNames": [
+   "US: ONEPLAY GoDogGo ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0934",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Grizzy",
+  "rowNames": [
+   "US: ONEPLAY Grizzy ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0935",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - HarryPotter",
+  "rowNames": [
+   "US: ONEPLAY - HarryPotter ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0936",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY HORROR",
+  "rowNames": [
+   "US: ONEPLAY HORROR ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0937",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Larva",
+  "rowNames": [
+   "US: ONEPLAY Larva ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0938",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Little Pony",
+  "rowNames": [
+   "US: ONEPLAY Little Pony ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0939",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY MARVEL 1",
+  "rowNames": [
+   "US: ONEPLAY MARVEL 1 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

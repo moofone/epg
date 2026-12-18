@@ -1,0 +1,514 @@
+[
+ {
+  "brandID": "B0800",
+  "country": "US",
+  "kind": "channel",
+  "key": "NBC WPTV (A)",
+  "rowNames": [
+   "US: NBC WPTV (A) ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0801",
+  "country": "US",
+  "kind": "channel",
+  "key": "NBT",
+  "rowNames": [
+   "US| NBT HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "NationalBlackTV.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "NationalBlackTV.us",
+    "name": "National Black TV",
+    "closed": null,
+    "website": "https://nationalblacktelevisionmedia.vhx.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/oLvTOqQ.jpeg",
+      "w": 3840,
+      "h": 2160,
+      "fmt": "JPEG",
+      "feed": null
+     },
+     {
+      "url": "https://image.roku.com/developer_channels/prod/b8d4fb6aa4f83317e832a651117859443ba7b4b1280a1ed54c671c2a2f6d6c2d.png",
+      "w": 290,
+      "h": 218,
+      "fmt": "PNG",
+      "feed": "WUMNLD"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0802",
+  "country": "US",
+  "kind": "channel",
+  "key": "NCIS:",
+  "rowNames": [
+   "US: NCIS: 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "NCIS.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "NCIS.us",
+    "name": "NCIS",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/ncis-ptv1/details",
+    "logos": [
+     {
+      "url": "https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0803",
+  "country": "US",
+  "kind": "channel",
+  "key": "NCIS: LOS ANGELES",
+  "rowNames": [
+   "US: NCIS: LOS ANGELES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "NCISLosAngeles.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "NCISLosAngeles.us",
+    "name": "NCIS: Los Angeles",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/ncis-los-angeles-ca/details",
+    "logos": [
+     {
+      "url": "https://images.pluto.tv/channels/66a106c8a79dea0008aa5ef3/colorLogoPNG.png",
+      "w": 2400,
+      "h": 1200,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/66a106c8a79dea0008aa5ef3/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0804",
+  "country": "US",
+  "kind": "channel",
+  "key": "NCIS: NEW ORLEANS",
+  "rowNames": [
+   "US: NCIS: NEW ORLEANS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0805",
+  "country": "US",
+  "kind": "channel",
+  "key": "NECN",
+  "rowNames": [
+   "US: NECN HD",
+   "US| NECN HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "NECN.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "NECN.us",
+    "name": "NECN",
+    "closed": null,
+    "website": "https://www.necn.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/AxLdn9b.png",
+      "w": 512,
+      "h": 111,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0806",
+  "country": "US",
+  "kind": "channel",
+  "key": "NESN",
+  "rowNames": [
+   "US: NESN",
+   "US| NESN HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "NESN.us",
+   "epg:US-New England Sports Network"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "NESN.us",
+    "name": "NESN",
+    "closed": null,
+    "website": "http://nesn.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Lv1bUG5.png",
+      "w": 224,
+      "h": 174,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0807",
+  "country": "US",
+  "kind": "channel",
+  "key": "NESN 3840P",
+  "rowNames": [
+   "US: NESN ᵁᴴᴰ 3840P"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "NESN.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0808",
+  "country": "US",
+  "kind": "channel",
+  "key": "NESN BOSTON",
+  "rowNames": [
+   "US: NESN BOSTON HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0809",
+  "country": "US",
+  "kind": "channel",
+  "key": "NESN Plus",
+  "rowNames": [
+   "US: NESN Plus HD",
+   "US| NESN PLUS HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "NESNPlus.us",
+   "epg:US-New England Sports Network Plus"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "NESNPlus.us",
+    "name": "NESN Plus",
+    "closed": null,
+    "website": "http://nesn.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/j74nFmh.png",
+      "w": 100,
+      "h": 15,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0810",
+  "country": "US",
+  "kind": "channel",
+  "key": "NET MOVIES",
+  "rowNames": [
+   "US: HD NET MOVIES HD",
+   "US| HD NET MOVIES HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "HDNetMovies.us",
+   "epg:US-HDNet Movies"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0811",
+  "country": "US",
+  "kind": "channel",
+  "key": "NETFLIX PPV 1 EVENT ONLY",
+  "rowNames": [
+   "US| NETFLIX PPV 1 EVENT ONLY FHD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NETFLIX PPV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0812",
+  "country": "US",
+  "kind": "channel",
+  "key": "NETFLIX PPV 1 - | EXCLUSIVE",
+  "rowNames": [
+   "US: NETFLIX PPV 1 - | 8K EXCLUSIVE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NETFLIX PPV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0813",
+  "country": "US",
+  "kind": "channel",
+  "key": "NETFLIX PPV 10 - | EXCLUSIVE",
+  "rowNames": [
+   "US: NETFLIX PPV 10 - | 8K EXCLUSIVE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NETFLIX PPV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0814",
+  "country": "US",
+  "kind": "channel",
+  "key": "NETFLIX PPV 2 EVENT ONLY",
+  "rowNames": [
+   "US| NETFLIX PPV 2 EVENT ONLY FHD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NETFLIX PPV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0815",
+  "country": "US",
+  "kind": "channel",
+  "key": "NETFLIX PPV 2 - | EXCLUSIVE",
+  "rowNames": [
+   "US: NETFLIX PPV 2 - | 8K EXCLUSIVE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NETFLIX PPV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0816",
+  "country": "US",
+  "kind": "channel",
+  "key": "NETFLIX PPV 3 - | EXCLUSIVE",
+  "rowNames": [
+   "US: NETFLIX PPV 3 - | 8K EXCLUSIVE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NETFLIX PPV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0817",
+  "country": "US",
+  "kind": "channel",
+  "key": "NETFLIX PPV 4 - | EXCLUSIVE",
+  "rowNames": [
+   "US: NETFLIX PPV 4 - | 8K EXCLUSIVE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NETFLIX PPV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0818",
+  "country": "US",
+  "kind": "channel",
+  "key": "NETFLIX PPV 5 - | EXCLUSIVE",
+  "rowNames": [
+   "US: NETFLIX PPV 5 - | 8K EXCLUSIVE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NETFLIX PPV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0819",
+  "country": "US",
+  "kind": "channel",
+  "key": "NETFLIX PPV 6 - | EXCLUSIVE",
+  "rowNames": [
+   "US: NETFLIX PPV 6 - | 8K EXCLUSIVE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NETFLIX PPV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]
