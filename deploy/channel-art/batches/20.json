@@ -1,0 +1,367 @@
+[
+ {
+  "brandID": "B0400",
+  "country": "US",
+  "kind": "channel",
+  "key": "CHICAGO FIRE",
+  "rowNames": [
+   "US: CHICAGO FIRE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0401",
+  "country": "US",
+  "kind": "channel",
+  "key": "CHICAGO MED",
+  "rowNames": [
+   "US: CHICAGO MED 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0402",
+  "country": "US",
+  "kind": "channel",
+  "key": "CHICAGO P.D.",
+  "rowNames": [
+   "US: CHICAGO P.D. 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0403",
+  "country": "US",
+  "kind": "channel",
+  "key": "CHICAGO SPORTS NETWORK",
+  "rowNames": [
+   "US: CHICAGO SPORTS NETWORK 4K",
+   "US| CHICAGO SPORTS NETWORK HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "ChicagoSportsNetwork.us",
+   "epg:US-NBC Sports Chicago"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ChicagoSportsNetwork.us",
+    "name": "Chicago Sports Network",
+    "closed": null,
+    "website": "https://www.chsn.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Chicago_Sports_Network_Logo.png",
+      "w": 213,
+      "h": 252,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0404",
+  "country": "US",
+  "kind": "channel",
+  "key": "CHICAGO SPORTS NETWORK (EVENT ONLY)",
+  "rowNames": [
+   "US| CHICAGO SPORTS NETWORK UHD/4K (EVENT ONLY)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0405",
+  "country": "US",
+  "kind": "channel",
+  "key": "CHIP 'N DALE: RESCUE RANGERS",
+  "rowNames": [
+   "US: CHIP 'N DALE: RESCUE RANGERS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0406",
+  "country": "US",
+  "kind": "channel",
+  "key": "CHIPS",
+  "rowNames": [
+   "US: CHIPS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0407",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINE CLUB",
+  "rowNames": [
+   "US: CINE CLUB"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0408",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINE PRO BET+",
+  "rowNames": [
+   "US: CINE PRO BET+"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0409",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMA DINAMITA",
+  "rowNames": [
+   "US: CINEMA DINAMITA 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0410",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 1",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 1 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0411",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 10",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 10 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0412",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 11",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 11 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0413",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 12",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 12 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0414",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 13",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 13 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0415",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 14",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 14 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0416",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 15",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 15 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0417",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 16",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 16 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0418",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 17",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 17 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0419",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 18",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 18 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

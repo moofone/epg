@@ -1,0 +1,510 @@
+[
+ {
+  "brandID": "B0350",
+  "country": "US",
+  "kind": "channel",
+  "key": "BILLIARD TV",
+  "rowNames": [
+   "US: BILLIARD TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "BilliardTV.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "BilliardTV.us@SD",
+    "names": [
+     "Billiard TV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BilliardTV.us",
+    "name": "Billiard TV",
+    "closed": null,
+    "website": "https://streamstak.com/billiardtv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/BZijfKh.png",
+      "w": 297,
+      "h": 48,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "not crisp 297x48",
+   "previousChannel": "Billiard TV",
+   "previousLogoURL": "https://i.imgur.com/BZijfKh.png",
+   "previousNotes": "Real Billiard TV channel; guide BilliardTV.us@SD exact; no Wikidata/Wikipedia logo found (wbsearch empty), iptv-org PNG 297x48 RGBA verified hasAlpha yes (below 512, best available)"
+  }
+ },
+ {
+  "brandID": "B0353",
+  "country": "US",
+  "kind": "channel",
+  "key": "BLACK CINEMA",
+  "rowNames": [
+   "US| BLACK CINEMA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [
+   "BlackCinema.us",
+   "epg:BlackCinema.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "MaverickBlackCinema.us@SD",
+    "names": [
+     "Maverick Black Cinema"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BlackCinema.us",
+    "name": "Black Cinema",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/black-cinema",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/FKBp987.png",
+      "w": 428,
+      "h": 192,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "not crisp 428x192",
+   "previousChannel": "Black Cinema",
+   "previousLogoURL": "https://i.imgur.com/FKBp987.png",
+   "previousNotes": "Pluto TV Black Cinema linear channel (provider B Pluto group, hint BlackCinema.us); distinct from guide MaverickBlackCinema.us@SD so guide null; iptv PNG 428x192 RGBA verified hasAlpha yes; no Wikidata entry for Pluto feed"
+  }
+ },
+ {
+  "brandID": "B0358",
+  "country": "US",
+  "kind": "channel",
+  "key": "BLAZE TV",
+  "rowNames": [
+   "US: BLAZE TV",
+   "US| BLAZE TV HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "BlazeTV.us",
+   "epg:BlazeTV.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BlazeTV.us",
+    "name": "Blaze TV",
+    "closed": null,
+    "website": "https://www.blazetv.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/xaLmmRV.png",
+      "w": 479,
+      "h": 129,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "not crisp 479x129",
+   "previousChannel": "Blaze TV",
+   "previousLogoURL": "https://i.imgur.com/xaLmmRV.png",
+   "previousNotes": "US BlazeTV (blazetv.com, hint BlazeTV.us), not UK Blaze channel; no Commons US BlazeTV logo (enwiki TheBlaze2019.png only 401x114), iptv-org PNG 479x129 RGBA verified hasAlpha yes"
+  }
+ },
+ {
+  "brandID": "B0359",
+  "country": "US",
+  "kind": "channel",
+  "key": "BLOOMBERG QUICKTAKE",
+  "rowNames": [
+   "US| BLOOMBERG QUICKTAKE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "BloombergQuicktake.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BloombergQuicktake.us",
+    "name": "Bloomberg Quicktake",
+    "closed": null,
+    "website": "https://www.bloomberg.com/qt",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/T4HwPUn.png",
+      "w": 512,
+      "h": 170,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "not crisp 512x170",
+   "previousChannel": "Bloomberg Quicktake",
+   "previousLogoURL": "https://i.imgur.com/T4HwPUn.png",
+   "previousNotes": "Bloomberg Quicktake (Wikidata Q86536513 has no P154 logo); iptv-org PNG 512x170 RGBA verified hasAlpha yes; guide BloombergQuicktake.us@SD now named Bloomberg Originals so not exact, guide null; Bloomberg Television logo not used (different channel)"
+  }
+ },
+ {
+  "brandID": "B0462",
+  "country": "US",
+  "kind": "channel",
+  "key": "CLEO TV",
+  "rowNames": [
+   "US: CLEO TV 4K",
+   "US| CLEO TV HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "CleoTV.us",
+   "epg:CleoTV.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "CleoTV.us",
+    "name": "Cleo TV",
+    "closed": null,
+    "website": "https://mycleo.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/US0T6DC.png",
+      "w": 510,
+      "h": 147,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "not crisp 523x150",
+   "previousChannel": "Cleo TV",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/a/ae/CLEO_TV.png",
+   "previousNotes": "Wikidata Q60788044 P154 logo CLEO TV.png on Commons (523x150, >=512 max); downloaded original and verified RGBA/transparent; iptv hint CleoTV.us"
+  }
+ },
+ {
+  "brandID": "B0540",
+  "country": "US",
+  "kind": "channel",
+  "key": "DISNEY JR",
+  "rowNames": [
+   "US: DISNEY JR HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "DisneyJr.uk@HD",
+    "names": [
+     "Disney Jr HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "Disney Jr.",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+   "previousNotes": "US Disney Jr. (Q313621) Wikidata P154 2024 Disney Jr. Logo.svg on Commons, verified clean SVG; guide candidate DisneyJr.uk@HD is UK feed not this US channel so guideStationID null; iptv DisneyJunior.us feeds East(main)/West"
+  }
+ },
+ {
+  "brandID": "B0595",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTS COLLEGE ATLANTIC",
+  "rowNames": [
+   "US: FOX SPORTS COLLEGE ATLANTIC HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "Fox Sports College Atlantic",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Fox_Sports_wordmark_logo.svg",
+   "previousNotes": "Parent logo: Fox College Sports Atlantic feed (formerly FCS Atlantic, now Stadium College Sports Atlantic, shut down 2023 but still listed by provider). Feed-specific Fox Sports College logo on enwiki is 532x195 and fails size gate, no Commons feed lockup found; used current FOX Sports wordmark SVG with low confidence."
+  }
+ },
+ {
+  "brandID": "B0605",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTS YES",
+  "rowNames": [
+   "US: FOX SPORTS YES HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "YES Network",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/b/be/YES_Network_logo.svg",
+   "previousNotes": "Wikidata P154 YES Network logo, Commons SVG verified clean; guide YesNetwork.us@SD exact."
+  }
+ },
+ {
+  "brandID": "B0606",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTS YES NETWORK",
+  "rowNames": [
+   "US: FOX SPORTS YES NETWORK HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "YES Network",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/b/be/YES_Network_logo.svg",
+   "previousNotes": "Same channel as B0605 (YES NETWORK suffix variant); Wikidata P154 Commons SVG verified clean; guide YesNetwork.us@SD exact."
+  }
+ },
+ {
+  "brandID": "B0645",
+  "country": "US",
+  "kind": "channel",
+  "key": "(GT) MSGSN (Zone1)",
+  "rowNames": [
+   "US: (GT) MSGSN (Zone1) ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "MSGSN Zone 1",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Msg-sportsnet.png",
+   "previousNotes": "(GT) MSGSN Zone1 overflow feed; no zone-specific lockup found in Commons/guide/iptv-org, parent logo MSG Sportsnet transparent PNG via Commons"
+  }
+ },
+ {
+  "brandID": "B0675",
+  "country": "US",
+  "kind": "channel",
+  "key": "ID",
+  "rowNames": [
+   "US| ID HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "InvestigationDiscovery.us",
+   "epg:InvestigationDiscovery.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "InvestigationDiscovery.uk@SD",
+    "names": [
+     "ID"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "InvestigationDiscoveryEurope.us@SD",
+    "names": [
+     "ID HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "Investigation Discovery",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/3/35/InvestigationDiscoveryLogo2020.svg",
+   "previousNotes": "Wikidata Q668203 P154 Commons SVG InvestigationDiscoveryLogo2020.svg verified clean; guide candidates are UK/Europe feeds, not the US feed, so guideStationID null"
+  }
+ },
+ {
+  "brandID": "B0762",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 13 LOS ANGELES (KCOP)",
+  "rowNames": [
+   "US| MY 13 LOS ANGELES (KCOP)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "KCOP-TV",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/8/8f/KCOP_Fox_LA_Plus_%282026%29.svg",
+   "previousNotes": "Station infobox logo (Commons); KCOP now branded Fox Los Angeles Plus, row name My13 is former branding; guide KCOPTV51.us@HD exact (MNT KCOP Los Angeles)"
+  }
+ },
+ {
+  "brandID": "B0766",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 28 DURHAM NC (WRDC)",
+  "rowNames": [
+   "US| MY 28 DURHAM NC (WRDC)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (WRDC) Raleigh, NC"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "WRDC",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/4/4f/WRDC_logo.svg",
+   "previousNotes": "Station infobox logo MyRDC28 (Commons); guide WRDC401.us@HD exact"
+  }
+ },
+ {
+  "brandID": "B0770",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 38 BOSTON MA (WSBK)",
+  "rowNames": [
+   "US| MY 38 BOSTON MA (WSBK)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.WSBK (TV-38) Boston"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "unsafe svg",
+   "previousChannel": "WSBK-TV",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/0/04/WSBK-TV_logo.svg",
+   "previousNotes": "Station infobox logo TV38 (Commons SVG); guide WSBKTV381.us@HD and iptv-org WSBKTV381.us exact; station now independent, former MyNetworkTV 2011-2022"
+  }
+ },
+ {
+  "brandID": "B0775",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 53 WILLIAMSPORT PA (WQMY)",
+  "rowNames": [
+   "US| MY 53 WILLIAMSPORT PA (WQMY)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (WQMY) Williamsport, PA"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "WQMY",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/4/44/LOGO_WQMY_mytv_solid_legal_blk.png",
+   "previousNotes": "Station MyTV logo PNG version (Commons RGBA, sips hasAlpha yes) of infobox WQMY mytv.webp logo; guide WQMY531.us@SD exact"
+  }
+ }
+]

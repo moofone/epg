@@ -1,0 +1,342 @@
+[
+ {
+  "brandID": "B0420",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 19",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 19 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0421",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 2",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 2 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0422",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 20",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 20 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0423",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 21",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 21 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0424",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 22",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 22 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0425",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 23",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 23 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0426",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 24",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 24 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0427",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 25",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 25 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0428",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 26",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 26 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0429",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 27",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 27 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0430",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 28",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 28 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0431",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 29",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 29 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0432",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 3",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 3 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0433",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 30",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 30 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0434",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 31",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 31 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0435",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 32",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 32 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0436",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 33",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 33 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0437",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 34",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 34 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0438",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 35",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 35 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0439",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMANIA HOLLYWOOD 36",
+  "rowNames": [
+   "US: CINEMANIA HOLLYWOOD 36 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

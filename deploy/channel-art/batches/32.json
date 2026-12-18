@@ -1,0 +1,513 @@
+[
+ {
+  "brandID": "B0640",
+  "country": "US",
+  "kind": "channel",
+  "key": "GOOSEBUMPS",
+  "rowNames": [
+   "US: GOOSEBUMPS 4K",
+   "US: GOOSEBUMPS ᴿᴬᵂ",
+   "US| GOOSEBUMPS ᴿᴬᵂ"
+  ],
+  "rows": 3,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "24/7 DISNEY+",
+   "ENGLISH US | 24/7 DISNEY+ RAW 60Fps"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0641",
+  "country": "US",
+  "kind": "channel",
+  "key": "GOTHAM",
+  "rowNames": [
+   "US: GOTHAM 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0642",
+  "country": "US",
+  "kind": "channel",
+  "key": "GREAT AMERICAN FAITH & LIVING",
+  "rowNames": [
+   "US: GREAT AMERICAN FAITH & LIVING"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "GreatAmericanFaithLiving.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "GreatAmericanFaithLiving.us",
+    "name": "Great American Faith & Living",
+    "closed": null,
+    "website": "https://www.greatamericanliving.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/ccBJuRA.png",
+      "w": 512,
+      "h": 182,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Great_American_Faith_%26_Living_2023.svg/1920px-Great_American_Faith_%26_Living_2023.svg.png",
+      "w": 1920,
+      "h": 583,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0643",
+  "country": "US",
+  "kind": "channel",
+  "key": "GROWING PAINS",
+  "rowNames": [
+   "US: GROWING PAINS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0644",
+  "country": "US",
+  "kind": "channel",
+  "key": "GSN",
+  "rowNames": [
+   "US: GSN HD",
+   "US| GSN HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "GameShowNetwork.us",
+   "epg:GameShowNetwork.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "GSNCanada.ca@SD",
+    "names": [
+     "GSN (Canada)"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "GSN7.us",
+    "name": "GSN 7",
+    "closed": null,
+    "website": "https://gsn7.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/9FHbuVg.png",
+      "w": 512,
+      "h": 362,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0645",
+  "country": "US",
+  "kind": "channel",
+  "key": "(GT) MSGSN (Zone1)",
+  "rowNames": [
+   "US: (GT) MSGSN (Zone1) ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0646",
+  "country": "US",
+  "kind": "channel",
+  "key": "(GT) MSGSN (Zone2)",
+  "rowNames": [
+   "US: (GT) MSGSN (Zone2) ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0647",
+  "country": "US",
+  "kind": "channel",
+  "key": "(GT) MSGSN (Zone3)",
+  "rowNames": [
+   "US: (GT) MSGSN (Zone3) ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0648",
+  "country": "US",
+  "kind": "channel",
+  "key": "(GT) Yes Network Latin",
+  "rowNames": [
+   "US: (GT) Yes Network Latin ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0649",
+  "country": "US",
+  "kind": "channel",
+  "key": "(GT) Yes Network Overflow",
+  "rowNames": [
+   "US: (GT) Yes Network Overflow ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0650",
+  "country": "US",
+  "kind": "channel",
+  "key": "GUNSMOKE",
+  "rowNames": [
+   "US: GUNSMOKE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Gunsmoke.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "Gunsmoke.us@SD",
+    "names": [
+     "Gunsmoke"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "Gunsmoke.us",
+    "name": "Gunsmoke",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/gunsmoke",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/OxUS1Hq.png",
+      "w": 434,
+      "h": 114,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62e916affb29c60007211c8a/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62e916affb29c60007211c8a/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0651",
+  "country": "US",
+  "kind": "channel",
+  "key": "HALLMARK M & M",
+  "rowNames": [
+   "US: HALLMARK M & M HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0652",
+  "country": "US",
+  "kind": "channel",
+  "key": "HALLMARK MOVIES MYSTERIES",
+  "rowNames": [
+   "US: HALLMARK MOVIES/MYSTERIES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0653",
+  "country": "US",
+  "kind": "channel",
+  "key": "HALLMARK MYSTERY",
+  "rowNames": [
+   "US| HALLMARK MYSTERY HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "HallmarkMoviesMysteries.us",
+   "epg:HallmarkMoviesMysteries.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "HallmarkMoviesMysteries.us@East",
+    "names": [
+     "Hallmark Mystery"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "HallmarkMystery.us",
+    "name": "Hallmark Mystery",
+    "closed": null,
+    "website": "https://www.hallmarkmystery.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Hallmark_Mystery_2024.svg",
+      "w": 500,
+      "h": 178,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0654",
+  "country": "US",
+  "kind": "channel",
+  "key": "HAPPY DAYS",
+  "rowNames": [
+   "US: HAPPY DAYS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "HappyDays.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "HappyDays.us@SD",
+    "names": [
+     "Happy Days"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "HappyDays.us",
+    "name": "Happy Days",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/happy-days-ptv1",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/LPjoORg.png",
+      "w": 382,
+      "h": 246,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62e917b5e354cf0007b97a67/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62e917b5e354cf0007b97a67/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0655",
+  "country": "US",
+  "kind": "channel",
+  "key": "HAPPY ENDINGS",
+  "rowNames": [
+   "US: HAPPY ENDINGS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0656",
+  "country": "US",
+  "kind": "channel",
+  "key": "HARDCORE PAWN",
+  "rowNames": [
+   "US: HARDCORE PAWN 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0657",
+  "country": "US",
+  "kind": "channel",
+  "key": "HAWAII FIVE-O",
+  "rowNames": [
+   "US: HAWAII FIVE-O 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0658",
+  "country": "US",
+  "kind": "channel",
+  "key": "HE-MAN AND THE MASTERS OF THE UNIVERSE",
+  "rowNames": [
+   "US: HE-MAN AND THE MASTERS OF THE UNIVERSE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0659",
+  "country": "US",
+  "kind": "channel",
+  "key": "HE-MAN AND THE MASTERS OF THE UNIVERSE 2002",
+  "rowNames": [
+   "US: HE-MAN AND THE MASTERS OF THE UNIVERSE 2002 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

@@ -1,0 +1,642 @@
+[
+ {
+  "brandID": "B1160",
+  "country": "US",
+  "kind": "channel",
+  "key": "VSIN",
+  "rowNames": [
+   "US| VSIN"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "VSiN.us",
+   "epg:us.VSIN"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "VSiN.us",
+    "name": "VSiN",
+    "closed": null,
+    "website": "https://www.vsin.com/livestream/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/C4wIRxg.png",
+      "w": 315,
+      "h": 160,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1161",
+  "country": "US",
+  "kind": "channel",
+  "key": "WASHINGTON CAPITALS",
+  "rowNames": [
+   "US: WASHINGTON CAPITALS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1162",
+  "country": "US",
+  "kind": "channel",
+  "key": "WELCOME BACK KOTTER",
+  "rowNames": [
+   "US: WELCOME BACK KOTTER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1163",
+  "country": "US",
+  "kind": "channel",
+  "key": "WELCOME TO DEMON-SCHOOL IRUMA-KUN",
+  "rowNames": [
+   "US: WELCOME TO DEMON-SCHOOL IRUMA-KUN 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1164",
+  "country": "US",
+  "kind": "channel",
+  "key": "WESTERN TV",
+  "rowNames": [
+   "US| WESTERN TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [
+   "WesternTV.us",
+   "epg:WesternTV.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "WesternTV.us@SD",
+    "names": [
+     "Western TV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "WesternTV.us",
+    "name": "Western TV",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/western-tv",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/nNy9oTx.png",
+      "w": 304,
+      "h": 236,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1165",
+  "country": "US",
+  "kind": "channel",
+  "key": "WESTERNS",
+  "rowNames": [
+   "US| WESTERNS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "CinevaultWesterns.us@SD",
+    "names": [
+     "CINEVAULT Westerns"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "PlutoTVWesterns.us@CA",
+    "names": [
+     "Pluto TV Westerns"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "PlutoTVWesterns.us@US",
+    "names": [
+     "Pluto TV Westerns"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "StarzEncoreWesterns.us@East",
+    "names": [
+     "Starz Encore Westerns - Eastern"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "StarzEncoreWesterns.us@West",
+    "names": [
+     "Starz Encore Westerns - Pacific"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "XumoFreeWesterns.us@SD",
+    "names": [
+     "Xumo Free Westerns"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "CinevaultWesterns.us",
+    "name": "Cinevault Westerns",
+    "closed": null,
+    "website": "https://www.cinevaulttv.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/K1W137J.png",
+      "w": 512,
+      "h": 298,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ClassicMovieWesterns.us",
+    "name": "Classic Movie Westerns",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/classic-movie-westerns-ptv1/details",
+    "logos": [
+     {
+      "url": "https://images.pluto.tv/channels/61f33318210549000806a530/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/61f33318210549000806a530/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "PlutoClassicMovieWesterns.us",
+    "name": "Pluto Classic Movie Westerns",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/pluto-classic-movie-westerns-ca/details",
+    "logos": [
+     {
+      "url": "https://images.pluto.tv/channels/66dad50215d2c60008d7afbd/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/66dad50215d2c60008d7afbd/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "PlutoTVCMTWesterns.us",
+    "name": "Pluto TV CMT Westerns",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/qB9s4Y6.png",
+      "w": 468,
+      "h": 124,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "PlutoTVWesterns.us",
+    "name": "Pluto TV Westerns",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-westerns-ptv1",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/biepi4A.png",
+      "w": 304,
+      "h": 236,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62bdacc96a3751000811842d/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62bdacc96a3751000811842d/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "STIRRWesterns.us",
+    "name": "STIRR Westerns",
+    "closed": null,
+    "website": "https://stirr.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/8Tw6EL2.png",
+      "w": 413,
+      "h": 113,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ScreenPixWesterns.us",
+    "name": "ScreenPix Westerns",
+    "closed": null,
+    "website": "http://epix.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/q5gMRXw.png",
+      "w": 512,
+      "h": 221,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "StarzEncoreWesterns.us",
+    "name": "Starz Encore Westerns",
+    "closed": null,
+    "website": "https://www.starz.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Eo6yLpN.png",
+      "w": 248,
+      "h": 53,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Starz_Encore_Westerns_Logo_2022.svg/960px-Starz_Encore_Westerns_Logo_2022.svg.png",
+      "w": 960,
+      "h": 169,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "Westerns4U.us",
+    "name": "Westerns 4U",
+    "closed": null,
+    "website": null,
+    "logos": []
+   },
+   {
+    "id": "XumoFreeWesterns.us",
+    "name": "Xumo Free Westerns",
+    "closed": null,
+    "website": "https://www.xumo.tv/networks/free-westerns/99991397",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/e2byk6g.png",
+      "w": 600,
+      "h": 337,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1166",
+  "country": "US",
+  "kind": "channel",
+  "key": "WGN9",
+  "rowNames": [
+   "US: WGN9",
+   "US| WGN9"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:WGN9Chicago.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "WGNHD.us@SD",
+    "names": [
+     "WGN9 HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1167",
+  "country": "US",
+  "kind": "channel",
+  "key": "WHERE ARE YOU",
+  "rowNames": [
+   "US: WHERE ARE YOU 4K"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1168",
+  "country": "US",
+  "kind": "channel",
+  "key": "WHOS THE BOSS",
+  "rowNames": [
+   "US: WHOS THE BOSS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1169",
+  "country": "US",
+  "kind": "channel",
+  "key": "WHOSE LINE IS IT ANYWAY",
+  "rowNames": [
+   "US: WHOSE LINE IS IT ANYWAY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1170",
+  "country": "US",
+  "kind": "channel",
+  "key": "WILL & GRACE",
+  "rowNames": [
+   "US: WILL & GRACE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1171",
+  "country": "US",
+  "kind": "channel",
+  "key": "WILLOW CRICKET EXTRA",
+  "rowNames": [
+   "US: WILLOW CRICKET EXTRA HD",
+   "US: WILLOW CRICKET EXTRA",
+   "US| WILLOW CRICKET EXTRA"
+  ],
+  "rows": 3,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1172",
+  "country": "US",
+  "kind": "channel",
+  "key": "WINNIPEG JETS",
+  "rowNames": [
+   "US: WINNIPEG JETS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1173",
+  "country": "US",
+  "kind": "channel",
+  "key": "WIRED2FISH",
+  "rowNames": [
+   "US: WIRED2FISH"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "Wired2FishTV.us@SD",
+    "names": [
+     "Wired2Fish"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1174",
+  "country": "US",
+  "kind": "channel",
+  "key": "WKRP",
+  "rowNames": [
+   "US: WKRP 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1175",
+  "country": "US",
+  "kind": "channel",
+  "key": "WNBA ATLANTA DREAM",
+  "rowNames": [
+   "US: WNBA ATLANTA DREAM"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1176",
+  "country": "US",
+  "kind": "channel",
+  "key": "WNBA CHICAGO SKY",
+  "rowNames": [
+   "US: WNBA CHICAGO SKY"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1177",
+  "country": "US",
+  "kind": "channel",
+  "key": "WNBA CONNECTICUT SUN",
+  "rowNames": [
+   "US: WNBA CONNECTICUT SUN"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1178",
+  "country": "US",
+  "kind": "channel",
+  "key": "WNBA DALLAS WINGS",
+  "rowNames": [
+   "US: WNBA DALLAS WINGS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1179",
+  "country": "US",
+  "kind": "channel",
+  "key": "WNBA GOLDEN STATE VALKYRIES",
+  "rowNames": [
+   "US: WNBA GOLDEN STATE VALKYRIES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

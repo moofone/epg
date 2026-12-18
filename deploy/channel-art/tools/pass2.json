@@ -1,0 +1,3335 @@
+{
+ "B0018": {
+  "q": "ATN Cricket Plus",
+  "row": "CA| ATN CRICKET PLUS",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "List of Canadian television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fc/Maple_Leaf_%28from_roundel%29.svg",
+    305,
+    343
+   ]
+  ]
+ },
+ "B0023": {
+  "q": "ATN Gujarati",
+  "row": "CA| ATN GUJARATI",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "List of Canadian television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fc/Maple_Leaf_%28from_roundel%29.svg",
+    305,
+    343
+   ]
+  ]
+ },
+ "B0026": {
+  "q": "ATN Life",
+  "row": "CA| ATN LIFE",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "ATN",
+    "https://upload.wikimedia.org/wikipedia/commons/5/55/Seven_Network_logo.svg",
+    512,
+    535
+   ],
+   [
+    "List of Canadian television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fc/Maple_Leaf_%28from_roundel%29.svg",
+    305,
+    343
+   ]
+  ]
+ },
+ "B0027": {
+  "q": "ATN Movies",
+  "row": "CA| ATN MOVIES",
+  "verdict": "no_logo_found",
+  "cands": []
+ },
+ "B0030": {
+  "q": "ATN Punjabi",
+  "row": "CA| ATN PUNJABI",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "List of Canadian television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fc/Maple_Leaf_%28from_roundel%29.svg",
+    305,
+    343
+   ]
+  ]
+ },
+ "B0031": {
+  "q": "ATN Punjabi TV",
+  "row": "CA| ATN PUNJABI TV",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "List of Canadian television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fc/Maple_Leaf_%28from_roundel%29.svg",
+    305,
+    343
+   ]
+  ]
+ },
+ "B0034": {
+  "q": "ATN Sports",
+  "row": "CA: ATN SPORTS",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "ATN Bangla",
+    "https://upload.wikimedia.org/wikipedia/commons/9/95/ATN_Bangla_Logo_without_slogan.svg",
+    181,
+    117
+   ]
+  ]
+ },
+ "B0048": {
+  "q": "Book TV",
+  "row": "CA| BOOK TV",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Nicktoons (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg",
+    1624,
+    1375
+   ],
+   [
+    "Nicktoons (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/d/da/Animation_disc.svg",
+    30,
+    28
+   ],
+   [
+    "Nicktoons (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/8/87/Gnome-mime-sound-openclipart.svg",
+    160,
+    160
+   ],
+   [
+    "Nicktoons (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/a/ae/Mad_scientist.svg",
+    684,
+    640
+   ],
+   [
+    "Nicktoons (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/4/43/NickSpongeBob_2024_Logo.png",
+    800,
+    566
+   ],
+   [
+    "TBS (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2c/TBS_2020.svg",
+    1000,
+    571
+   ]
+  ]
+ },
+ "B0057": {
+  "q": "CBN",
+  "row": "CA| CBN",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "ABS-CBN",
+    "https://upload.wikimedia.org/wikipedia/en/3/3f/ABS-CBN_%282013%29_logo.svg",
+    1000,
+    1167
+   ],
+   [
+    "ABS-CBN",
+    "https://upload.wikimedia.org/wikipedia/en/b/b5/ABS-CBN_Studios_logo_%282024%29.svg",
+    1000,
+    246
+   ],
+   [
+    "ABS-CBN",
+    "https://upload.wikimedia.org/wikipedia/en/f/f0/ABS-CBN_logo_%281999%29.svg",
+    1000,
+    1153
+   ],
+   [
+    "ABS-CBN",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6e/ABS_logo_1953.svg",
+    512,
+    204
+   ],
+   [
+    "History of Freeform",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4d/ABC_Family_2001.svg",
+    1096,
+    298
+   ],
+   [
+    "History of Freeform",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6b/ABC_Family_logo.svg",
+    178,
+    50
+   ]
+  ]
+ },
+ "B0058": {
+  "q": "CCTV Entertainment",
+  "row": "CA| CCTV ENTERTAINMENT",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "CCTV-1",
+    "https://upload.wikimedia.org/wikipedia/commons/f/f6/CCTV-1_Logo.svg",
+    1132,
+    478
+   ],
+   [
+    "CCTV-1",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0c/CCTV-1_Logo_1988-1992.svg",
+    339,
+    152
+   ],
+   [
+    "CCTV-1",
+    "https://upload.wikimedia.org/wikipedia/commons/5/58/CCTV1_1998.svg",
+    1537,
+    396
+   ],
+   [
+    "CCTV-1",
+    "https://upload.wikimedia.org/wikipedia/commons/7/72/CCTV1_2-1992_onscreen_logo.svg",
+    643,
+    416
+   ],
+   [
+    "List of television channels in Thailand",
+    "https://upload.wikimedia.org/wikipedia/commons/3/33/%26TV_2025.svg",
+    512,
+    246
+   ],
+   [
+    "List of television channels in Thailand",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a7/1%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB-5.svg",
+    512,
+    512
+   ]
+  ]
+ },
+ "B0060": {
+  "q": "CF JC",
+  "row": "CA| CF JC HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Orthogonal frequency-division multiplexing",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ed/Raised-cosine-ISI.svg",
+    590,
+    328
+   ],
+   [
+    "Orthogonal frequency-division multiplexing",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e7/Modulation_categorization.svg",
+    1565,
+    374
+   ],
+   [
+    "Orthogonal frequency-division multiplexing",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a9/Noun-technology.svg",
+    90,
+    88
+   ],
+   [
+    "Orthogonal frequency-division multiplexing",
+    "https://upload.wikimedia.org/wikipedia/commons/a/aa/OFDMCyclicPrefixInsertion.svg",
+    1103,
+    256
+   ]
+  ]
+ },
+ "B0065": {
+  "q": "Channel Punjabi",
+  "row": "CA| CHANNEL PUNJABI",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "List of Canadian television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fc/Maple_Leaf_%28from_roundel%29.svg",
+    305,
+    343
+   ],
+   [
+    "Lists of television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8c/DAB_list_gray.svg",
+    220,
+    168
+   ]
+  ]
+ },
+ "B0093": {
+  "q": "ES1 Canada (MGG TV)",
+  "row": "CA FR: ES1 CANADA",
+  "verdict": "no_logo_found",
+  "cands": []
+ },
+ "B0098": {
+  "q": "Frissons TV",
+  "row": "CA: FRISSON",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "List of Canadian television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fc/Maple_Leaf_%28from_roundel%29.svg",
+    305,
+    343
+   ],
+   [
+    "List of television channels in Mauritius",
+    "https://upload.wikimedia.org/wikipedia/commons/8/86/Africa_%28orthographic_projection%29.svg",
+    600,
+    600
+   ],
+   [
+    "List of television channels in Mauritius",
+    "https://upload.wikimedia.org/wikipedia/commons/2/20/Text-x-generic.svg",
+    48,
+    48
+   ]
+  ]
+ },
+ "B0125": {
+  "q": "KTO",
+  "row": "CA FR: KTO",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "KTO (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/8/81/Emblem_of_the_Papacy_SE.svg",
+    815,
+    1105
+   ],
+   [
+    "KTO (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c7/HD_Television.svg",
+    128,
+    128
+   ],
+   [
+    "EWTN",
+    "https://upload.wikimedia.org/wikipedia/en/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg",
+    601,
+    166
+   ],
+   [
+    "EWTN",
+    "https://upload.wikimedia.org/wikipedia/commons/7/79/P_christianity.svg",
+    400,
+    360
+   ],
+   [
+    "List of television channels in Mauritius",
+    "https://upload.wikimedia.org/wikipedia/commons/8/86/Africa_%28orthographic_projection%29.svg",
+    600,
+    600
+   ],
+   [
+    "List of television channels in Mauritius",
+    "https://upload.wikimedia.org/wikipedia/commons/2/20/Text-x-generic.svg",
+    48,
+    48
+   ]
+  ]
+ },
+ "B0126": {
+  "q": "La Chaine",
+  "row": "CA FR: LA CHAINE HD",
+  "verdict": "unidentifiable",
+  "cands": [
+   [
+    "La Chaîne Disney",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0a/DisneyLaChaine.svg",
+    307,
+    134
+   ],
+   [
+    "La Chaîne Disney",
+    "https://upload.wikimedia.org/wikipedia/commons/d/de/Globe_of_letters.svg",
+    128,
+    128
+   ],
+   [
+    "La Chaîne Disney",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fc/Maple_Leaf_%28from_roundel%29.svg",
+    305,
+    343
+   ],
+   [
+    "La Chaîne Disney",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fe/Mickey_Mouse_colored_%28head%29.svg",
+    275,
+    257
+   ],
+   [
+    "Nickelodeon (Canadian TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e5/Nickelodeon_2023_logo_%28outline%29.svg",
+    1759,
+    1375
+   ],
+   [
+    "Nickelodeon (Canadian TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fc/Maple_Leaf_%28from_roundel%29.svg",
+    305,
+    343
+   ]
+  ]
+ },
+ "B0129": {
+  "q": "Ludikids",
+  "row": "CA FR: LUDIKIDS",
+  "verdict": "no_logo_found",
+  "cands": []
+ },
+ "B0131": {
+  "q": "Mediaset Italia",
+  "row": "CA| MEDIASET ITALIA CANADA",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Mediaset",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b0/Increase2.svg",
+    300,
+    300
+   ],
+   [
+    "Mediaset",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2a/Industry5.svg",
+    512,
+    512
+   ],
+   [
+    "Mediaset",
+    "https://upload.wikimedia.org/wikipedia/commons/4/48/Mediaset_Logo.png",
+    2570,
+    588
+   ],
+   [
+    "Mediaset",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8a/Translation_to_english_arrow.svg",
+    60,
+    20
+   ]
+  ]
+ },
+ "B0135": {
+  "q": "Moi Sport",
+  "row": "CA FR: MOI SPORT HD",
+  "verdict": "unidentifiable",
+  "cands": [
+   [
+    "VTV6",
+    "https://upload.wikimedia.org/wikipedia/commons/1/1c/VTV6_logo_2013_final.svg",
+    672,
+    247
+   ],
+   [
+    "VTV6",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b0/VTV6_logo_2026_final.svg",
+    672,
+    247
+   ],
+   [
+    "VTV6",
+    "https://upload.wikimedia.org/wikipedia/commons/0/05/Vietnam_Television_logo_from_2026.svg",
+    188,
+    77
+   ]
+  ]
+ },
+ "B0169": {
+  "q": "Telemag",
+  "row": "CA| TELEMAG",
+  "verdict": "no_logo_found",
+  "cands": []
+ },
+ "B0175": {
+  "q": "The News Forum",
+  "row": "CA| THE NEWS FORUM",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Al Jazeera Media Network",
+    "https://upload.wikimedia.org/wikipedia/en/8/8f/Al_Jazeera_Media_Network_Logo.svg",
+    163,
+    94
+   ],
+   [
+    "Al Jazeera Media Network",
+    "https://upload.wikimedia.org/wikipedia/commons/0/02/Logo_AJ%2B.svg",
+    100,
+    90
+   ]
+  ]
+ },
+ "B0177": {
+  "q": "TiVi5 Monde",
+  "row": "CA FR: TIVI 5",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "TiVi5 Monde",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e0/France.tv_-_logo_2022.svg",
+    531,
+    92
+   ],
+   [
+    "TiVi5 Monde",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2a/Industry5.svg",
+    512,
+    512
+   ],
+   [
+    "France Télévisions",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ed/Decrease2.svg",
+    300,
+    300
+   ],
+   [
+    "France Télévisions",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d3/France.tv_-_Logo_2018.svg",
+    512,
+    88
+   ],
+   [
+    "France Télévisions",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e0/France.tv_-_logo_2022.svg",
+    531,
+    92
+   ],
+   [
+    "TV5Monde",
+    "https://upload.wikimedia.org/wikipedia/commons/5/54/Logo_TV5Monde_2025.svg",
+    600,
+    210
+   ]
+  ]
+ },
+ "B0183": {
+  "q": "Trace Africa",
+  "row": "CA FR: TRACE AFRICA",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "History (European TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/0/01/History_%282021%29.svg",
+    433,
+    500
+   ],
+   [
+    "History (European TV channel)",
+    "https://upload.wikimedia.org/wikipedia/en/f/f8/Sky_History_%282020_logo%29.png",
+    3378,
+    600
+   ]
+  ]
+ },
+ "B0184": {
+  "q": "Trace Naija",
+  "row": "CA FR: TRACE NAIJA",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Nigeria",
+    "https://upload.wikimedia.org/wikipedia/commons/7/79/Flag_of_Nigeria.svg",
+    1200,
+    600
+   ],
+   [
+    "Nigeria",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d6/Absolute_poverty_by_zone_in_Nigeria.svg",
+    600,
+    400
+   ],
+   [
+    "Nigeria",
+    "https://upload.wikimedia.org/wikipedia/commons/8/86/Africa_%28orthographic_projection%29.svg",
+    600,
+    600
+   ],
+   [
+    "Nigeria",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ef/Biafra_independent_state_map-en.svg",
+    1100,
+    850
+   ],
+   [
+    "Nigeria",
+    "https://upload.wikimedia.org/wikipedia/commons/b/bc/Coat_of_arms_of_Nigeria.svg",
+    1505,
+    1276
+   ],
+   [
+    "List of reality television show franchises (A–F)",
+    "https://upload.wikimedia.org/wikipedia/commons/8/80/Asia_%28orthographic_projection%29.svg",
+    541,
+    541
+   ]
+  ]
+ },
+ "B0191": {
+  "q": "TVA Quest (R)",
+  "row": "CA EN: TVA QUEST (R)",
+  "verdict": "unidentifiable",
+  "cands": [
+   [
+    "Loki season 1",
+    "https://upload.wikimedia.org/wikipedia/commons/1/1b/Nuvola_apps_kaboodle.svg",
+    128,
+    128
+   ],
+   [
+    "Regional sports network",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ee/Fox_Sports_wordmark_logo.svg",
+    512,
+    310
+   ]
+  ]
+ },
+ "B0209": {
+  "q": "WSBK-TV",
+  "row": "CA: WSBK",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "WSBK-TV",
+    "https://upload.wikimedia.org/wikipedia/commons/0/04/WSBK-TV_logo.svg",
+    297,
+    297
+   ],
+   [
+    "WSBK-TV",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a0/WSBK-TV_2015_logo.svg",
+    1074,
+    824
+   ],
+   [
+    "WSBK-TV",
+    "https://upload.wikimedia.org/wikipedia/commons/f/ff/WSBK_UPN_38_%282002%29.svg",
+    1761,
+    695
+   ],
+   [
+    "TBS (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2c/TBS_2020.svg",
+    1000,
+    571
+   ],
+   [
+    "TBS (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/6/64/Warner_Bros._Discovery.svg",
+    512,
+    104
+   ],
+   [
+    "Showtime (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/2/22/Showtime.svg",
+    1000,
+    358
+   ]
+  ]
+ },
+ "B0214": {
+  "q": "ATN Zoom",
+  "row": "CA| ZOOM CANADA",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "List of Canadian television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fc/Maple_Leaf_%28from_roundel%29.svg",
+    305,
+    343
+   ]
+  ]
+ },
+ "B0222": {
+  "q": "3ABN International Network",
+  "row": "US| 3ABN INTERNATIONAL NETWORK",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Three Angels Broadcasting Network",
+    "https://upload.wikimedia.org/wikipedia/commons/7/7c/3ABN_logo.svg",
+    100,
+    27
+   ],
+   [
+    "List of United States over-the-air television networks",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2f/ABC-2021-LOGO.svg",
+    1000,
+    1000
+   ],
+   [
+    "List of United States over-the-air television networks",
+    "https://upload.wikimedia.org/wikipedia/commons/b/bd/CBS_Eyemark.svg",
+    1249,
+    1249
+   ],
+   [
+    "List of United States over-the-air television networks",
+    "https://upload.wikimedia.org/wikipedia/commons/4/46/Estrella_TV_2020_Logo.svg",
+    500,
+    590
+   ],
+   [
+    "List of United States over-the-air television networks",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c0/Fox_Broadcasting_Company_logo_%282019%29.svg",
+    1000,
+    422
+   ],
+   [
+    "Television in the Philippines",
+    "https://upload.wikimedia.org/wikipedia/commons/8/84/Coat_of_arms_of_the_Philippines.svg",
+    512,
+    568
+   ]
+  ]
+ },
+ "B0225": {
+  "q": "3ABN Proclaim! Network",
+  "row": "US| 3ABN PROCLAIM! NETWORK",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Three Angels Broadcasting Network",
+    "https://upload.wikimedia.org/wikipedia/commons/7/7c/3ABN_logo.svg",
+    100,
+    27
+   ],
+   [
+    "List of United States over-the-air television networks",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2f/ABC-2021-LOGO.svg",
+    1000,
+    1000
+   ],
+   [
+    "List of United States over-the-air television networks",
+    "https://upload.wikimedia.org/wikipedia/commons/b/bd/CBS_Eyemark.svg",
+    1249,
+    1249
+   ],
+   [
+    "List of United States over-the-air television networks",
+    "https://upload.wikimedia.org/wikipedia/commons/4/46/Estrella_TV_2020_Logo.svg",
+    500,
+    590
+   ],
+   [
+    "List of United States over-the-air television networks",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c0/Fox_Broadcasting_Company_logo_%282019%29.svg",
+    1000,
+    422
+   ]
+  ]
+ },
+ "B0228": {
+  "q": "WFMZ-TV (69 News)",
+  "row": "US| 69 NEWS (WFMZ) PHILADELPHIA",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "WPVI-TV",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9f/WPVI-TV_logos.svg",
+    512,
+    453
+   ],
+   [
+    "WPVI-TV",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d3/WPVI-TV_%28logo_until_2010%29.png",
+    250,
+    260
+   ],
+   [
+    "WPVI-TV",
+    "https://upload.wikimedia.org/wikipedia/commons/2/21/WPVI_6ABC_Action_News_2022_%28horizontal%29.svg",
+    512,
+    111
+   ],
+   [
+    "WDPN-TV",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ed/KJWP2logo2015.png",
+    1024,
+    440
+   ],
+   [
+    "WDPN-TV",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9b/WDPN-TV_MeTV_logo.svg",
+    1000,
+    303
+   ]
+  ]
+ },
+ "B0229": {
+  "q": "WHDH (7 News Boston)",
+  "row": "US: 7NEWS BOSTON (WHDH) HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "WCVB-TV",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9b/WCVB-TV_alternate_2021.svg",
+    512,
+    600
+   ],
+   [
+    "WCVB-TV",
+    "https://upload.wikimedia.org/wikipedia/commons/b/bd/HEARST_H_logo_%282023%29.svg",
+    512,
+    682
+   ]
+  ]
+ },
+ "B0235": {
+  "q": "AWE (A Wealth of Entertainment)",
+  "row": "US: A WEALTH OF ENTERTAINMENT (AWE)",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Herring Networks",
+    "https://upload.wikimedia.org/wikipedia/commons/7/7a/Media-cdrom.svg",
+    48,
+    48
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/3/33/%26TV_2025.svg",
+    512,
+    246
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
+    725,
+    472
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/3/37/2015_Fox_Sports_1_logo.svg",
+    146,
+    77
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/2/20/2018_Animal_Planet_logo.svg",
+    1067,
+    627
+   ]
+  ]
+ },
+ "B0240": {
+  "q": "ABC News Live",
+  "row": "US: ABC NEWS 2 HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "ABC News Channel",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a4/ABC_News_%282017%29.svg",
+    1000,
+    200
+   ],
+   [
+    "ABC News Channel",
+    "https://upload.wikimedia.org/wikipedia/en/e/ef/ABC_News_%28Australia%29_logo.svg",
+    900,
+    240
+   ],
+   [
+    "ABC News Live",
+    "https://upload.wikimedia.org/wikipedia/commons/6/63/ABC_News_Live_logo_2021.svg",
+    512,
+    76
+   ],
+   [
+    "ABC Television (Australian network)",
+    "https://upload.wikimedia.org/wikipedia/en/3/35/ABC_Entertains_logo.svg",
+    398,
+    251
+   ],
+   [
+    "ABC Television (Australian network)",
+    "https://upload.wikimedia.org/wikipedia/en/8/84/ABC_Family_Australia_logo_2024.svg",
+    929,
+    929
+   ],
+   [
+    "ABC Television (Australian network)",
+    "https://upload.wikimedia.org/wikipedia/en/e/ef/ABC_News_%28Australia%29_logo.svg",
+    900,
+    240
+   ]
+  ]
+ },
+ "B0247": {
+  "q": "AFN Sports",
+  "row": "US: AFN SPORT HD",
+  "verdict": "no_logo_found",
+  "cands": []
+ },
+ "B0249": {
+  "q": "ALF",
+  "row": "US: ALF 4K",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "ALF (TV series)",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9a/Alf.svg",
+    800,
+    450
+   ],
+   [
+    "Boomerang (Australian TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/3/35/Boomerang_2014_logo.svg",
+    300,
+    228
+   ],
+   [
+    "Boomerang (Australian TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/3/3b/Boomerang_Asia_logo_2005.png",
+    720,
+    460
+   ],
+   [
+    "Boomerang (Australian TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/c/ca/Boomerang_tv_logo_%282000-2004%29.png",
+    1868,
+    710
+   ],
+   [
+    "Boomerang (Australian TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fd/Boomerang_tv_logo_%282004-2015%29.svg",
+    300,
+    107
+   ]
+  ]
+ },
+ "B0270": {
+  "q": "AT&T SportsNet Pittsburgh",
+  "row": "US: AT&T SPORTSNET PITTSBURGH HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "AT&T SportsNet",
+    "https://upload.wikimedia.org/wikipedia/commons/4/47/Logo_for_AT%26T_SportsNet.svg",
+    682,
+    147
+   ],
+   [
+    "SportsNet Pittsburgh",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ed/SportsNet_Pittsburgh_logo.svg",
+    90,
+    23
+   ]
+  ]
+ },
+ "B0276": {
+  "q": "B/R Max Sports Events",
+  "row": "US: B/R MAX SPORTS EVENTS 1 ᴴᴰ",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "HBO Max",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b3/HBO_Max_%282025%29.svg",
+    512,
+    369
+   ],
+   [
+    "HBO Max",
+    "https://upload.wikimedia.org/wikipedia/en/7/78/Availability_of_HBO_Max_in_the_World_%28April_22%2C_2026%29.svg",
+    2754,
+    1398
+   ],
+   [
+    "HBO Max",
+    "https://upload.wikimedia.org/wikipedia/commons/3/36/CNN_Max.svg",
+    500,
+    500
+   ],
+   [
+    "HBO Max",
+    "https://upload.wikimedia.org/wikipedia/commons/4/44/HBO_Max_2024.svg",
+    1000,
+    468
+   ],
+   [
+    "List of television networks by country",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8c/DAB_list_gray.svg",
+    220,
+    168
+   ],
+   [
+    "HBO",
+    "https://upload.wikimedia.org/wikipedia/commons/d/de/HBO_logo.svg",
+    512,
+    211
+   ]
+  ]
+ },
+ "B0277": {
+  "q": "B/R Max Sports Events",
+  "row": "US: B/R MAX SPORTS EVENTS 10 ᴴᴰ",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "List of television networks by country",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8c/DAB_list_gray.svg",
+    220,
+    168
+   ],
+   [
+    "HBO Max",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b3/HBO_Max_%282025%29.svg",
+    512,
+    369
+   ],
+   [
+    "HBO Max",
+    "https://upload.wikimedia.org/wikipedia/en/7/78/Availability_of_HBO_Max_in_the_World_%28April_22%2C_2026%29.svg",
+    2754,
+    1398
+   ],
+   [
+    "HBO Max",
+    "https://upload.wikimedia.org/wikipedia/commons/3/36/CNN_Max.svg",
+    500,
+    500
+   ],
+   [
+    "HBO Max",
+    "https://upload.wikimedia.org/wikipedia/commons/4/44/HBO_Max_2024.svg",
+    1000,
+    468
+   ],
+   [
+    "HBO",
+    "https://upload.wikimedia.org/wikipedia/commons/d/de/HBO_logo.svg",
+    512,
+    211
+   ]
+  ]
+ },
+ "B0292": {
+  "q": "Bally Sports Arizona Plus",
+  "row": "US: BALLY SPORTS ARIZONA PLUS HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Bally Sports Arizona",
+    "https://upload.wikimedia.org/wikipedia/commons/0/00/Bally_Sports_Arizona_logo.svg",
+    376,
+    268
+   ],
+   [
+    "Bally Sports Arizona",
+    "https://upload.wikimedia.org/wikipedia/commons/9/97/Sinclair_Broadcast_Group_new_logo.svg",
+    512,
+    113
+   ],
+   [
+    "FanDuel Sports Network",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a6/Bally_Sports_logo.svg",
+    436,
+    229
+   ],
+   [
+    "FanDuel Sports Network",
+    "https://upload.wikimedia.org/wikipedia/commons/9/94/FanDuel_Sports_Network_logo.svg",
+    591,
+    168
+   ],
+   [
+    "FanDuel Sports Network",
+    "https://upload.wikimedia.org/wikipedia/commons/9/97/Sinclair_Broadcast_Group_new_logo.svg",
+    512,
+    113
+   ],
+   [
+    "Arizona's Family Sports",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4b/KPHE-LD_logo_2023.png",
+    1600,
+    700
+   ]
+  ]
+ },
+ "B0293": {
+  "q": "FanDuel Sports Network Ohio Cincinnati",
+  "row": "US: BALLY SPORTS CINCINNATI HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "FanDuel Sports Network Indiana",
+    "https://upload.wikimedia.org/wikipedia/commons/8/80/FanDuel_Sports_Network_Indiana_logo.svg",
+    537,
+    185
+   ],
+   [
+    "FanDuel Sports Network Indiana",
+    "https://upload.wikimedia.org/wikipedia/commons/2/26/Check-green.svg",
+    587,
+    577
+   ],
+   [
+    "FanDuel Sports Network Indiana",
+    "https://upload.wikimedia.org/wikipedia/commons/1/19/Dark_red_x.svg",
+    600,
+    600
+   ],
+   [
+    "FanDuel Sports Network Indiana",
+    "https://upload.wikimedia.org/wikipedia/commons/9/97/Sinclair_Broadcast_Group_new_logo.svg",
+    512,
+    113
+   ],
+   [
+    "FanDuel Sports Network South",
+    "https://upload.wikimedia.org/wikipedia/commons/d/dc/FanDuel_Sports_Network_South_logo.svg",
+    535,
+    185
+   ],
+   [
+    "FanDuel Sports Network South",
+    "https://upload.wikimedia.org/wikipedia/commons/2/26/Check-green.svg",
+    587,
+    577
+   ]
+  ]
+ },
+ "B0305": {
+  "q": "FanDuel Sports Network New Orleans",
+  "row": "US: BALLY SPORTS NEW ORLEANS HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "FanDuel Sports Network Oklahoma",
+    "https://upload.wikimedia.org/wikipedia/commons/2/26/FanDuel_Sports_Network_Oklahoma_logo.svg",
+    537,
+    185
+   ],
+   [
+    "FanDuel Sports Network Oklahoma",
+    "https://upload.wikimedia.org/wikipedia/commons/9/97/Sinclair_Broadcast_Group_new_logo.svg",
+    512,
+    113
+   ],
+   [
+    "FanDuel Sports Network Indiana",
+    "https://upload.wikimedia.org/wikipedia/commons/8/80/FanDuel_Sports_Network_Indiana_logo.svg",
+    537,
+    185
+   ],
+   [
+    "FanDuel Sports Network Indiana",
+    "https://upload.wikimedia.org/wikipedia/commons/2/26/Check-green.svg",
+    587,
+    577
+   ],
+   [
+    "FanDuel Sports Network Indiana",
+    "https://upload.wikimedia.org/wikipedia/commons/1/19/Dark_red_x.svg",
+    600,
+    600
+   ],
+   [
+    "FanDuel Sports Network Indiana",
+    "https://upload.wikimedia.org/wikipedia/commons/9/97/Sinclair_Broadcast_Group_new_logo.svg",
+    512,
+    113
+   ]
+  ]
+ },
+ "B0350": {
+  "q": "Billiard TV",
+  "row": "US: BILLIARD TV",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "D8TV",
+    "https://upload.wikimedia.org/wikipedia/en/a/aa/D8TV_2026_logo.png",
+    577,
+    299
+   ]
+  ]
+ },
+ "B0353": {
+  "q": "Maverick Black Cinema",
+  "row": "US| BLACK CINEMA",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Cineverse",
+    "https://upload.wikimedia.org/wikipedia/commons/9/99/Cineverse_logo.svg",
+    500,
+    172
+   ],
+   [
+    "Cineverse",
+    "https://upload.wikimedia.org/wikipedia/commons/a/aa/Cinedigm_logo.svg",
+    512,
+    163
+   ],
+   [
+    "Cineverse",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ed/Decrease2.svg",
+    300,
+    300
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/3/33/%26TV_2025.svg",
+    512,
+    246
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
+    725,
+    472
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/3/37/2015_Fox_Sports_1_logo.svg",
+    146,
+    77
+   ]
+  ]
+ },
+ "B0359": {
+  "q": "Bloomberg Quicktake",
+  "row": "US| BLOOMBERG QUICKTAKE",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Bloomberg L.P.",
+    "https://upload.wikimedia.org/wikipedia/commons/5/56/Bloomberg_logo.svg",
+    300,
+    60
+   ],
+   [
+    "Bloomberg L.P.",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b0/Increase2.svg",
+    300,
+    300
+   ],
+   [
+    "Bloomberg L.P.",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2a/Industry5.svg",
+    512,
+    512
+   ],
+   [
+    "Bloomberg L.P.",
+    "https://upload.wikimedia.org/wikipedia/commons/2/27/Michael_Bloomberg_Signature.svg",
+    463,
+    162
+   ],
+   [
+    "Seven Network",
+    "https://upload.wikimedia.org/wikipedia/commons/5/55/Seven_Network_logo.svg",
+    512,
+    535
+   ],
+   [
+    "Seven Network",
+    "https://upload.wikimedia.org/wikipedia/en/9/99/7HD_2016_Logo.svg",
+    288,
+    141
+   ]
+  ]
+ },
+ "B0373": {
+  "q": "Pluto TV Boxing",
+  "row": "US| BOXING",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Pluto TV",
+    "https://upload.wikimedia.org/wikipedia/commons/5/5b/Pluto_TV_logo_2024_black.svg",
+    756,
+    563
+   ],
+   [
+    "Pluto TV",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b0/Increase2.svg",
+    300,
+    300
+   ],
+   [
+    "Pluto TV",
+    "https://upload.wikimedia.org/wikipedia/commons/5/5d/Pluto_TV_logo.svg",
+    112,
+    30
+   ],
+   [
+    "Pluto TV",
+    "https://upload.wikimedia.org/wikipedia/commons/3/35/Pluto_TV_logo_2020.svg",
+    1162,
+    286
+   ],
+   [
+    "Nicktoons (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg",
+    1624,
+    1375
+   ],
+   [
+    "Nicktoons (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/d/da/Animation_disc.svg",
+    30,
+    28
+   ]
+  ]
+ },
+ "B0374": {
+  "q": "Boxing TV",
+  "row": "US: BOXING TV",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Nicktoons (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg",
+    1624,
+    1375
+   ],
+   [
+    "Nicktoons (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/d/da/Animation_disc.svg",
+    30,
+    28
+   ],
+   [
+    "Nicktoons (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/8/87/Gnome-mime-sound-openclipart.svg",
+    160,
+    160
+   ],
+   [
+    "Nicktoons (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/a/ae/Mad_scientist.svg",
+    684,
+    640
+   ],
+   [
+    "Nicktoons (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/4/43/NickSpongeBob_2024_Logo.png",
+    800,
+    566
+   ],
+   [
+    "Showtime (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/2/22/Showtime.svg",
+    1000,
+    358
+   ]
+  ]
+ },
+ "B0409": {
+  "q": "Cinema Dinamita",
+  "row": "US: CINEMA DINAMITA 4K",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/3/33/%26TV_2025.svg",
+    512,
+    246
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
+    725,
+    472
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/3/37/2015_Fox_Sports_1_logo.svg",
+    146,
+    77
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/2/20/2018_Animal_Planet_logo.svg",
+    1067,
+    627
+   ]
+  ]
+ },
+ "B0462": {
+  "q": "Cleo TV",
+  "row": "US: CLEO TV 4K",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "TV One (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e3/TV-One-logo-2016.png",
+    800,
+    255
+   ],
+   [
+    "TV One (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/5/55/TV_One.svg",
+    300,
+    82
+   ],
+   [
+    "TV One (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/en/f/f7/TV_One_%28US%29_logo.svg",
+    299,
+    134
+   ],
+   [
+    "Fuse (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0e/Fuse_logo.svg",
+    1000,
+    448
+   ],
+   [
+    "Fuse (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c0/Fuse_Music.svg",
+    612,
+    390
+   ],
+   [
+    "Fuse (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/5/5e/MMUSA_logo.svg",
+    500,
+    450
+   ]
+  ]
+ },
+ "B0490": {
+  "q": "CMT Music",
+  "row": "US| CMT MUSIC",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "CMT (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c4/CMT_2017_logo.svg",
+    134,
+    104
+   ],
+   [
+    "CMT (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/en/e/ef/Cmt_pure_country.svg",
+    533,
+    188
+   ],
+   [
+    "CMT (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/1/1d/Country_Music_Television_logo_%282000_variant%29.svg",
+    400,
+    120
+   ],
+   [
+    "CMT (Canadian TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c3/CMT_Canada_2015_logo.svg",
+    1000,
+    536
+   ],
+   [
+    "CMT (Canadian TV channel)",
+    "https://upload.wikimedia.org/wikipedia/en/6/6c/CMT_Canada.svg",
+    432,
+    231
+   ],
+   [
+    "CMT (Canadian TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2e/CMT_Canada_2010_logo.png",
+    751,
+    365
+   ]
+  ]
+ },
+ "B0497": {
+  "q": "Comedy.TV",
+  "row": "US: COMEDY TV HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "10 Comedy",
+    "https://upload.wikimedia.org/wikipedia/en/8/84/10_Comedy_2025_logo.svg",
+    632,
+    158
+   ],
+   [
+    "10 Comedy",
+    "https://upload.wikimedia.org/wikipedia/en/7/79/10_Peach_Comedy_2024.svg",
+    512,
+    192
+   ],
+   [
+    "10 Comedy",
+    "https://upload.wikimedia.org/wikipedia/en/d/d8/10_Peach_logo_2018.svg",
+    530,
+    189
+   ],
+   [
+    "10 Comedy",
+    "https://upload.wikimedia.org/wikipedia/en/c/c2/Eleven_logo.svg",
+    316,
+    316
+   ],
+   [
+    "CTV Comedy Channel",
+    "https://upload.wikimedia.org/wikipedia/commons/1/1b/CTV_Comedy_Channel_2019.svg",
+    1000,
+    421
+   ],
+   [
+    "CTV Comedy Channel",
+    "https://upload.wikimedia.org/wikipedia/en/0/0e/TheComedyNetwork1997.svg",
+    406,
+    186
+   ]
+  ]
+ },
+ "B0543": {
+  "q": "District Knowledge Network",
+  "row": "US: DISTRICT KNOWLEDGE NETWORK 4K",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Knowledge Channel",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d3/Knowledge_Channel_logo.png",
+    799,
+    212
+   ],
+   [
+    "PBS",
+    "https://upload.wikimedia.org/wikipedia/commons/8/89/PBS_logo_2019.svg",
+    1215,
+    504
+   ],
+   [
+    "PBS",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ef/Logo_Public_Broadcasting_Service_1989.svg",
+    400,
+    310
+   ],
+   [
+    "PBS",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d2/Logo_Public_Broadcasting_Service_1992.svg",
+    400,
+    310
+   ],
+   [
+    "PBS",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d7/Logo_Public_Broadcasting_Service_1996.svg",
+    370,
+    400
+   ],
+   [
+    "PBS",
+    "https://upload.wikimedia.org/wikipedia/commons/8/88/PBS_%281998%29_%28Alternative_II%29.svg",
+    1000,
+    404
+   ]
+  ]
+ },
+ "B0545": {
+  "q": "Doctor Who",
+  "row": "US: DOCTOR WHO 4K",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Doctor Who (film)",
+    "https://upload.wikimedia.org/wikipedia/commons/9/97/DWLogo3-8_fix.png",
+    800,
+    430
+   ],
+   [
+    "Doctor Who series 3",
+    "https://upload.wikimedia.org/wikipedia/commons/4/41/BBC_Logo_2021.svg",
+    560,
+    160
+   ],
+   [
+    "Doctor Who series 1",
+    "https://upload.wikimedia.org/wikipedia/commons/4/41/BBC_Logo_2021.svg",
+    560,
+    160
+   ]
+  ]
+ },
+ "B0549": {
+  "q": "Duck Dynasty",
+  "row": "US: DUCK DYNASTY 4K",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "A&E (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/d/df/A%26E_Network_logo.svg",
+    512,
+    266
+   ]
+  ]
+ },
+ "B0552": {
+  "q": "DUS (S)",
+  "row": "US: DUS (S)",
+  "verdict": "unidentifiable",
+  "cands": [
+   [
+    "List of reality television show franchises (A–F)",
+    "https://upload.wikimedia.org/wikipedia/commons/8/80/Asia_%28orthographic_projection%29.svg",
+    541,
+    541
+   ],
+   [
+    "Siddhartha Basu",
+    "https://upload.wikimedia.org/wikipedia/commons/4/46/Robot_Not.svg",
+    512,
+    512
+   ]
+  ]
+ },
+ "B0557": {
+  "q": "El Rey Rebel",
+  "row": "US| EL REY REBEL HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Fuse Media",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6a/Fuse_Media_logo.png",
+    1920,
+    876
+   ],
+   [
+    "Fuse (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0e/Fuse_logo.svg",
+    1000,
+    448
+   ],
+   [
+    "Fuse (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c0/Fuse_Music.svg",
+    612,
+    390
+   ],
+   [
+    "Fuse (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/5/5e/MMUSA_logo.svg",
+    500,
+    450
+   ]
+  ]
+ },
+ "B0578": {
+  "q": "Game+",
+  "row": "US: FANTASY SPORTS NETWORK",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Game Show Network",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c8/Game_Show_Network_2018.svg",
+    1000,
+    887
+   ],
+   [
+    "Game Show Network",
+    "https://upload.wikimedia.org/wikipedia/commons/6/63/GSN_logo_2015.svg",
+    1001,
+    1001
+   ],
+   [
+    "Game Show Network",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fa/Game_Show_Central.svg",
+    1000,
+    887
+   ],
+   [
+    "Game Show Network",
+    "https://upload.wikimedia.org/wikipedia/commons/8/83/Game_Show_Network_logo%2C_2013%E2%80%932015.png",
+    1141,
+    773
+   ]
+  ]
+ },
+ "B0583": {
+  "q": "Fear Factor",
+  "row": "US: FEAR FACTOR 4K",
+  "verdict": "no_logo_found",
+  "cands": []
+ },
+ "B0595": {
+  "q": "Fox College Sports Atlantic",
+  "row": "US: FOX SPORTS COLLEGE ATLANTIC HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Big Ten Network",
+    "https://upload.wikimedia.org/wikipedia/en/3/39/Big_Ten_Network_Logo.svg",
+    408,
+    245
+   ],
+   [
+    "Big Ten Network",
+    "https://upload.wikimedia.org/wikipedia/commons/7/7f/Big_Ten_Network.svg",
+    250,
+    85
+   ],
+   [
+    "Big Ten Network",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ee/Fox_Sports_wordmark_logo.svg",
+    512,
+    310
+   ],
+   [
+    "Fox Sports Networks",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2b/Fox_Sports_Networks_logo.svg",
+    100,
+    76
+   ],
+   [
+    "Fox Sports Networks",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d4/FSN_Logo.svg",
+    121,
+    50
+   ],
+   [
+    "Fox Sports Networks",
+    "https://upload.wikimedia.org/wikipedia/commons/0/01/Fox_Sports_Net_%28logo%29.png",
+    933,
+    528
+   ]
+  ]
+ },
+ "B0628": {
+  "q": "Ghost Hunters",
+  "row": "US: GHOST HUNTERS 4K",
+  "verdict": "no_logo_found",
+  "cands": []
+ },
+ "B0629": {
+  "q": "Ghost Hunters Channel",
+  "row": "US: GHOST HUNTERS CHANNEL ᴿᴬᵂ",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Really (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2c/Really_%282026%29.svg",
+    1000,
+    264
+   ],
+   [
+    "Really (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/en/1/1f/Really_logo.svg",
+    313,
+    322
+   ]
+  ]
+ },
+ "B0645": {
+  "q": "MSG Sportsnet Zone 1",
+  "row": "US: (GT) MSGSN (Zone1) ᴴᴰ",
+  "verdict": "no_logo_found",
+  "cands": []
+ },
+ "B0691": {
+  "q": "Justice Central.TV",
+  "row": "US: JUSTICE CENTRAL HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Sky Kids (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a4/Sky_Kids_2026.svg",
+    512,
+    383
+   ],
+   [
+    "Sky Kids (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/en/c/c3/Sky_Kids_2026_Stacked_Logo.png",
+    333,
+    299
+   ],
+   [
+    "Boomerang (Australian TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/3/35/Boomerang_2014_logo.svg",
+    300,
+    228
+   ],
+   [
+    "Boomerang (Australian TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/3/3b/Boomerang_Asia_logo_2005.png",
+    720,
+    460
+   ],
+   [
+    "Boomerang (Australian TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/c/ca/Boomerang_tv_logo_%282000-2004%29.png",
+    1868,
+    710
+   ],
+   [
+    "Boomerang (Australian TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fd/Boomerang_tv_logo_%282004-2015%29.svg",
+    300,
+    107
+   ]
+  ]
+ },
+ "B0695": {
+  "q": "Key TV (WCAY-CD)",
+  "row": "US: KEY TV HD",
+  "verdict": "no_logo_found",
+  "cands": []
+ },
+ "B0701": {
+  "q": "Kuht Tv 8",
+  "row": "US: KUHT TV 8",
+  "verdict": "unidentifiable",
+  "cands": [
+   [
+    "KUHT",
+    "https://upload.wikimedia.org/wikipedia/commons/f/f9/Houston_Public_Media_%282020%29.svg",
+    2177,
+    416
+   ],
+   [
+    "KUHT",
+    "https://upload.wikimedia.org/wikipedia/commons/8/89/PBS_logo_2019.svg",
+    1215,
+    504
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/3/33/%26TV_2025.svg",
+    512,
+    246
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
+    725,
+    472
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/3/37/2015_Fox_Sports_1_logo.svg",
+    146,
+    77
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/2/20/2018_Animal_Planet_logo.svg",
+    1067,
+    627
+   ]
+  ]
+ },
+ "B0702": {
+  "q": "Laff Tv",
+  "row": "US:  LAFF TV  HD",
+  "verdict": "unidentifiable",
+  "cands": [
+   [
+    "Laff (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/3/39/Laff_%282025%29.svg",
+    1000,
+    620
+   ],
+   [
+    "WBPX-TV",
+    "https://upload.wikimedia.org/wikipedia/en/e/e7/Cscr-featured.svg",
+    466,
+    443
+   ],
+   [
+    "WEWS-TV",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8f/WEWS-TV_logo_%282021%29.svg",
+    337,
+    275
+   ],
+   [
+    "WEWS-TV",
+    "https://upload.wikimedia.org/wikipedia/commons/2/26/Scripps_Circle_5_logo.svg",
+    612,
+    612
+   ],
+   [
+    "WEWS-TV",
+    "https://upload.wikimedia.org/wikipedia/commons/2/21/WEWS_%282012%29.svg",
+    1011,
+    796
+   ]
+  ]
+ },
+ "B0705": {
+  "q": "Latin Pasiones",
+  "row": "US:  LATIN PASIONES",
+  "verdict": "unidentifiable",
+  "cands": [
+   [
+    "Pasiones (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/b/ba/Pasiones_Tv_logo.svg",
+    100,
+    60
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/3/33/%26TV_2025.svg",
+    512,
+    246
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
+    725,
+    472
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/3/37/2015_Fox_Sports_1_logo.svg",
+    146,
+    77
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/2/20/2018_Animal_Planet_logo.svg",
+    1067,
+    627
+   ]
+  ]
+ },
+ "B0706": {
+  "q": "Law & Crime",
+  "row": "US: LAW & CRIME",
+  "verdict": "unidentifiable",
+  "cands": [
+   [
+    "Oxygen (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/f/f2/Oxygen_TV_%282017_Logo%29_%281%29.svg",
+    104,
+    55
+   ],
+   [
+    "Oxygen (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b0/Oxygen_TV_Logo_2014.svg",
+    1000,
+    239
+   ],
+   [
+    "Court TV",
+    "https://upload.wikimedia.org/wikipedia/commons/1/17/Balance%2C_by_David.svg",
+    606,
+    558
+   ],
+   [
+    "Court TV",
+    "https://upload.wikimedia.org/wikipedia/en/f/f0/Court_TV_2019.svg",
+    450,
+    222
+   ],
+   [
+    "Court TV",
+    "https://upload.wikimedia.org/wikipedia/commons/0/03/Court_TV_Canada_Logo.svg",
+    197,
+    82
+   ],
+   [
+    "True Crime Network",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8c/True_Crime_Network_logo.svg",
+    1000,
+    491
+   ]
+  ]
+ },
+ "B0707": {
+  "q": "Law And Crime",
+  "row": "US| LAW AND CRIME HD",
+  "verdict": "unidentifiable",
+  "cands": [
+   [
+    "Court TV",
+    "https://upload.wikimedia.org/wikipedia/commons/1/17/Balance%2C_by_David.svg",
+    606,
+    558
+   ],
+   [
+    "Court TV",
+    "https://upload.wikimedia.org/wikipedia/en/f/f0/Court_TV_2019.svg",
+    450,
+    222
+   ],
+   [
+    "Court TV",
+    "https://upload.wikimedia.org/wikipedia/commons/0/03/Court_TV_Canada_Logo.svg",
+    197,
+    82
+   ],
+   [
+    "Oxygen (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/f/f2/Oxygen_TV_%282017_Logo%29_%281%29.svg",
+    104,
+    55
+   ],
+   [
+    "Oxygen (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b0/Oxygen_TV_Logo_2014.svg",
+    1000,
+    239
+   ],
+   [
+    "Crime (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/en/e/e4/FoxCrimeAU-Logo.svg",
+    512,
+    176
+   ]
+  ]
+ },
+ "B0708": {
+  "q": "Law & Crime Network",
+  "row": "US: LAW & CRIME NETWORK ᴿᴬᵂ",
+  "verdict": "unidentifiable",
+  "cands": [
+   [
+    "True Crime Network",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8c/True_Crime_Network_logo.svg",
+    1000,
+    491
+   ],
+   [
+    "True Crime Network",
+    "https://upload.wikimedia.org/wikipedia/commons/1/11/Nexstar_Media_Group_logo_%28color%29.svg",
+    449,
+    223
+   ],
+   [
+    "A+E Global Media",
+    "https://upload.wikimedia.org/wikipedia/commons/1/1a/A%2BE_Global_Media_2025.svg",
+    1000,
+    546
+   ],
+   [
+    "A+E Global Media",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d8/A%26E_Networks.svg",
+    569,
+    312
+   ],
+   [
+    "A+E Global Media",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg",
+    375,
+    252
+   ],
+   [
+    "A+E Global Media",
+    "https://upload.wikimedia.org/wikipedia/commons/b/bd/HEARST_H_logo_%282023%29.svg",
+    512,
+    682
+   ]
+  ]
+ },
+ "B0715": {
+  "q": "Lifetime Real Women",
+  "row": "US: LIFETIME REAL WOMEN HD",
+  "verdict": "unidentifiable",
+  "cands": [
+   [
+    "Lifetime (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9c/Logo_Lifetime_2020.svg",
+    841,
+    255
+   ],
+   [
+    "LMN (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/en/a/a8/LMN_logo_2019.svg",
+    480,
+    207
+   ],
+   [
+    "Lifetime (British and Irish TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/2/23/Lifetime_logo17.svg",
+    350,
+    350
+   ]
+  ]
+ },
+ "B0718": {
+  "q": "Local Now",
+  "row": "US: LOCAL NOW HD",
+  "verdict": "unidentifiable",
+  "cands": [
+   [
+    "Local Now",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d8/LocalNow_logo_2020.png",
+    1000,
+    1000
+   ],
+   [
+    "Sky Kids (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a4/Sky_Kids_2026.svg",
+    512,
+    383
+   ],
+   [
+    "Sky Kids (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/en/c/c3/Sky_Kids_2026_Stacked_Logo.png",
+    333,
+    299
+   ],
+   [
+    "MS NOW",
+    "https://upload.wikimedia.org/wikipedia/commons/8/87/Comcast.svg",
+    512,
+    206
+   ],
+   [
+    "MS NOW",
+    "https://upload.wikimedia.org/wikipedia/commons/5/5b/Greater_coat_of_arms_of_the_United_States.svg",
+    451,
+    476
+   ],
+   [
+    "MS NOW",
+    "https://upload.wikimedia.org/wikipedia/commons/5/50/MSNBC_2015-2021_logo.svg",
+    512,
+    83
+   ]
+  ]
+ },
+ "B0719": {
+  "q": "Lol! Network",
+  "row": "US: LOL! NETWORK ᴿᴬᵂ",
+  "verdict": "unidentifiable",
+  "cands": []
+ },
+ "B0730": {
+  "q": "MASN2",
+  "row": "US: MASSN 2 HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "High-definition television in the United States",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c7/HD_Television.svg",
+    128,
+    128
+   ]
+  ]
+ },
+ "B0735": {
+  "q": "MGM HD",
+  "row": "US: MGM HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "MGM+",
+    "https://upload.wikimedia.org/wikipedia/commons/4/49/MGM%2B_logo.svg",
+    1000,
+    420
+   ],
+   [
+    "MGM+",
+    "https://upload.wikimedia.org/wikipedia/commons/9/94/Amazon_MGM_Studios_Logo_2.svg",
+    4995,
+    1050
+   ],
+   [
+    "MGM+",
+    "https://upload.wikimedia.org/wikipedia/commons/0/01/Epix_Logo_2009.svg",
+    971,
+    422
+   ],
+   [
+    "MGM+",
+    "https://upload.wikimedia.org/wikipedia/commons/8/83/Epix_Logo_2019.svg",
+    1000,
+    445
+   ],
+   [
+    "MGM+",
+    "https://upload.wikimedia.org/wikipedia/commons/f/f3/MGM%2B_Drive-In_2023.svg",
+    512,
+    235
+   ],
+   [
+    "MGM (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/9/94/Amazon_MGM_Studios_Logo_2.svg",
+    4995,
+    1050
+   ]
+  ]
+ },
+ "B0752": {
+  "q": "Music Choice 70s",
+  "row": "US| MUSIC CHOICE '70's",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Fox Broadcasting Company",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c0/Fox_Broadcasting_Company_logo_%282019%29.svg",
+    1000,
+    422
+   ],
+   [
+    "Fox Broadcasting Company",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fe/1987-1993_Fox_B%26W_logo.svg",
+    974,
+    743
+   ],
+   [
+    "Fox Broadcasting Company",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2e/FOX_HD.svg",
+    512,
+    158
+   ],
+   [
+    "Fox Broadcasting Company",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2a/Industry5.svg",
+    512,
+    512
+   ]
+  ]
+ },
+ "B0753": {
+  "q": "Music Choice Classic Country",
+  "row": "US: MUSIC CHOICE CLASSIC COUNTRY HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "List of television networks by country",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8c/DAB_list_gray.svg",
+    220,
+    168
+   ]
+  ]
+ },
+ "B0754": {
+  "q": "Music Choice Hip-Hop and R&B",
+  "row": "US: MUSIC CHOICE HIP-HOP AND R&B",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Music Choice",
+    "https://upload.wikimedia.org/wikipedia/commons/8/87/Comcast.svg",
+    512,
+    206
+   ]
+  ]
+ },
+ "B0755": {
+  "q": "Music Choice Hip-Hop Classics",
+  "row": "US: MUSIC CHOICE: HIP-HOP CLASSICS",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "The Box Plus Network",
+    "https://upload.wikimedia.org/wikipedia/en/9/9b/Channel_4_%28On_Demand%29_2023.svg",
+    512,
+    683
+   ],
+   [
+    "MTV2",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0d/MTV-2021.svg",
+    1000,
+    654
+   ],
+   [
+    "MTV2",
+    "https://upload.wikimedia.org/wikipedia/en/2/21/MTV2_logo_2013.svg",
+    319,
+    314
+   ],
+   [
+    "MTV2",
+    "https://upload.wikimedia.org/wikipedia/commons/6/63/MTV_2_Logo.svg",
+    744,
+    445
+   ],
+   [
+    "MTV2",
+    "https://upload.wikimedia.org/wikipedia/en/2/24/Mtv2_logo.svg",
+    252,
+    242
+   ]
+  ]
+ },
+ "B0756": {
+  "q": "Music Choice Jazz",
+  "row": "US| MUSIC CHOICE JAZZ",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Music Choice",
+    "https://upload.wikimedia.org/wikipedia/commons/8/87/Comcast.svg",
+    512,
+    206
+   ],
+   [
+    "ITV Channel Television",
+    "https://upload.wikimedia.org/wikipedia/commons/8/87/ITV_Channel_TV_2015_locator_map.svg",
+    685,
+    1089
+   ],
+   [
+    "ITV Channel Television",
+    "https://upload.wikimedia.org/wikipedia/en/4/4d/ITV1_Channel_Television.svg",
+    443,
+    226
+   ]
+  ]
+ },
+ "B0757": {
+  "q": "Music Choice Max",
+  "row": "US: MUSIC CHOICE  MAX",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "List of television networks by country",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8c/DAB_list_gray.svg",
+    220,
+    168
+   ],
+   [
+    "Max Headroom",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b6/Rubik%27s_cube_v3.svg",
+    480,
+    530
+   ]
+  ]
+ },
+ "B0758": {
+  "q": "Music Choice Pop Hits",
+  "row": "US:  MUSIC CHOICE POP HITS",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "MTV Hits (Europe, Middle East and Africa)",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d6/MTV_Hits_2021.svg",
+    1024,
+    973
+   ],
+   [
+    "MTV Hits (Europe, Middle East and Africa)",
+    "https://upload.wikimedia.org/wikipedia/commons/2/29/MTV_Hits_2013_logo.svg",
+    512,
+    502
+   ],
+   [
+    "MTV Hits (Europe, Middle East and Africa)",
+    "https://upload.wikimedia.org/wikipedia/commons/f/f8/MTV_Hits_2017_logo.svg",
+    512,
+    502
+   ],
+   [
+    "MTV Hits (Europe, Middle East and Africa)",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c1/MTV_Hits_AU_2020_logo.svg",
+    512,
+    619
+   ]
+  ]
+ },
+ "B0759": {
+  "q": "Music Choice Rock Hits",
+  "row": "US| MUSIC CHOICE ROCK HITS",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "MTV Hits (Europe, Middle East and Africa)",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d6/MTV_Hits_2021.svg",
+    1024,
+    973
+   ],
+   [
+    "MTV Hits (Europe, Middle East and Africa)",
+    "https://upload.wikimedia.org/wikipedia/commons/2/29/MTV_Hits_2013_logo.svg",
+    512,
+    502
+   ],
+   [
+    "MTV Hits (Europe, Middle East and Africa)",
+    "https://upload.wikimedia.org/wikipedia/commons/f/f8/MTV_Hits_2017_logo.svg",
+    512,
+    502
+   ],
+   [
+    "MTV Hits (Europe, Middle East and Africa)",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c1/MTV_Hits_AU_2020_logo.svg",
+    512,
+    619
+   ]
+  ]
+ },
+ "B0760": {
+  "q": "Music Choice Romances",
+  "row": "US| MUSIC CHOICE ROMANCES",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Channel 4",
+    "https://upload.wikimedia.org/wikipedia/en/9/9b/Channel_4_%28On_Demand%29_2023.svg",
+    512,
+    683
+   ],
+   [
+    "Channel 4",
+    "https://upload.wikimedia.org/wikipedia/en/1/1d/Channel_4HD_Logo.svg",
+    368,
+    256
+   ],
+   [
+    "Channel 4",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9a/Channel_4_2022.svg",
+    178,
+    240
+   ],
+   [
+    "Channel 4",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9d/Channel_4_logo_1982.svg",
+    1000,
+    1363
+   ]
+  ]
+ },
+ "B0761": {
+  "q": "Music Choice Tropicales",
+  "row": "US: MUSIC CHOICE TROPICALES HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Stingray Music",
+    "https://upload.wikimedia.org/wikipedia/commons/6/65/Galaxie.svg",
+    477,
+    96
+   ],
+   [
+    "Stingray Music",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c3/Galaxie_TV_logo_3.svg",
+    604,
+    106
+   ],
+   [
+    "Stingray Music",
+    "https://upload.wikimedia.org/wikipedia/commons/5/5b/Stingray_Music_logo.svg",
+    174,
+    50
+   ]
+  ]
+ },
+ "B0775": {
+  "q": "WQMY",
+  "row": "US| MY 53 WILLIAMSPORT PA (WQMY)",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "WQMY",
+    "https://upload.wikimedia.org/wikipedia/commons/9/97/Sinclair_Broadcast_Group_new_logo.svg",
+    512,
+    113
+   ],
+   [
+    "Comet (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/9/97/Comet_logo.svg",
+    407,
+    245
+   ],
+   [
+    "Comet (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/9/94/Amazon_MGM_Studios_Logo_2.svg",
+    4995,
+    1050
+   ],
+   [
+    "Comet (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b1/Comet_TV_2015_logo.svg",
+    412,
+    243
+   ],
+   [
+    "Comet (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/9/97/Sinclair_Broadcast_Group_new_logo.svg",
+    512,
+    113
+   ],
+   [
+    "Nebraska Television Network",
+    "https://upload.wikimedia.org/wikipedia/commons/1/18/NTV_ABC_%282020%29.svg",
+    512,
+    354
+   ]
+  ]
+ },
+ "B0797": {
+  "q": "NECN",
+  "row": "US: NBC NEW ENGLAND CABLE NEWS (NECN) (D) ᴿᴬᵂ",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/3/33/%26TV_2025.svg",
+    512,
+    246
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
+    725,
+    472
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/3/37/2015_Fox_Sports_1_logo.svg",
+    146,
+    77
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/2/20/2018_Animal_Planet_logo.svg",
+    1067,
+    627
+   ]
+  ]
+ },
+ "B0801": {
+  "q": "National Black TV (NBT)",
+  "row": "US| NBT HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "National Broadcasting Services of Thailand",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d4/NBT_2025.svg",
+    512,
+    707
+   ],
+   [
+    "National Broadcasting Services of Thailand",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9c/NBT2_HD_2025.svg",
+    512,
+    567
+   ],
+   [
+    "National Broadcasting Services of Thailand",
+    "https://upload.wikimedia.org/wikipedia/commons/7/7c/NBT_%282008%29.svg",
+    512,
+    312
+   ],
+   [
+    "National Broadcasting Services of Thailand",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6d/NBT_11_1987.svg",
+    623,
+    564
+   ]
+  ]
+ },
+ "B0805": {
+  "q": "Spectrum News NECN",
+  "row": "US: NECN HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Spectrum News",
+    "https://upload.wikimedia.org/wikipedia/commons/9/90/Spectrum_News_%282023%29.svg",
+    1072,
+    411
+   ],
+   [
+    "Spectrum News",
+    "https://upload.wikimedia.org/wikipedia/commons/5/57/Spectrum_News_Logo.png",
+    1024,
+    396
+   ],
+   [
+    "Spectrum News 1 (Massachusetts)",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6a/Spectrum_News_1_%282023%29.svg",
+    1543,
+    411
+   ]
+  ]
+ },
+ "B0807": {
+  "q": "NESN",
+  "row": "US: NESN ᵁᴴᴰ 3840P",
+  "verdict": "no_logo_found",
+  "cands": []
+ },
+ "B0808": {
+  "q": "NESN",
+  "row": "US: NESN BOSTON HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "NESN",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ee/Fox_Sports_wordmark_logo.svg",
+    512,
+    310
+   ],
+   [
+    "TBS (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2c/TBS_2020.svg",
+    1000,
+    571
+   ],
+   [
+    "TBS (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/6/64/Warner_Bros._Discovery.svg",
+    512,
+    104
+   ]
+  ]
+ },
+ "B0823": {
+  "q": "News 12 New Jersey",
+  "row": "US: NEW JERSEY 12 NEWS",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "News 12 Networks",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6b/News_12_Networks_logo.svg",
+    78,
+    22
+   ],
+   [
+    "New Jersey Network",
+    "https://upload.wikimedia.org/wikipedia/en/8/82/New_Jersey_Network_%28logo%29.png",
+    363,
+    275
+   ]
+  ]
+ },
+ "B0827": {
+  "q": "News 12 Brooklyn",
+  "row": "US: NEWS 12 BROOKLYN",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "News 12 Networks",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6b/News_12_Networks_logo.svg",
+    78,
+    22
+   ],
+   [
+    "New Evangelization Television",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ef/Roman_Catholic_Diocese_of_Brooklyn.svg",
+    854,
+    1245
+   ]
+  ]
+ },
+ "B0828": {
+  "q": "News 12 Connecticut",
+  "row": "US: NEWS 12 CONNECTICUT",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "News 12 Networks",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6b/News_12_Networks_logo.svg",
+    78,
+    22
+   ],
+   [
+    "Connecticut Public Television",
+    "https://upload.wikimedia.org/wikipedia/commons/2/29/Connecticut_Public_Television_2018.svg",
+    1000,
+    500
+   ]
+  ]
+ },
+ "B0829": {
+  "q": "News 12 Long Island",
+  "row": "US: NEWS 12 LONG ISLAND 4K",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "News 12 Networks",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6b/News_12_Networks_logo.svg",
+    78,
+    22
+   ]
+  ]
+ },
+ "B0830": {
+  "q": "News 12 New Jersey",
+  "row": "US| NEWS 12 NEW JERSEY",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "News 12 Networks",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6b/News_12_Networks_logo.svg",
+    78,
+    22
+   ],
+   [
+    "New Jersey Network",
+    "https://upload.wikimedia.org/wikipedia/en/8/82/New_Jersey_Network_%28logo%29.png",
+    363,
+    275
+   ]
+  ]
+ },
+ "B0831": {
+  "q": "News 12 New York",
+  "row": "US: NEWS 12 NEW YORK ᴿᴬᵂ",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "News 12 Networks",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6b/News_12_Networks_logo.svg",
+    78,
+    22
+   ],
+   [
+    "Fox Broadcasting Company",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c0/Fox_Broadcasting_Company_logo_%282019%29.svg",
+    1000,
+    422
+   ],
+   [
+    "Fox Broadcasting Company",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fe/1987-1993_Fox_B%26W_logo.svg",
+    974,
+    743
+   ],
+   [
+    "Fox Broadcasting Company",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2e/FOX_HD.svg",
+    512,
+    158
+   ],
+   [
+    "Fox Broadcasting Company",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2a/Industry5.svg",
+    512,
+    512
+   ]
+  ]
+ },
+ "B0832": {
+  "q": "News 12 The Bronx",
+  "row": "US: NEWS 12 THE BRONX 4K",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "News 12 Networks",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6b/News_12_Networks_logo.svg",
+    78,
+    22
+   ]
+  ]
+ },
+ "B0833": {
+  "q": "News 12 Westchester",
+  "row": "US: NEWS 12 WESTCHESTER HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "News 12 Networks",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6b/News_12_Networks_logo.svg",
+    78,
+    22
+   ]
+  ]
+ },
+ "B0987": {
+  "q": "Outside TV",
+  "row": "US: OUTSIDE TV HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Showtime (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/2/22/Showtime.svg",
+    1000,
+    358
+   ],
+   [
+    "Showtime (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0f/Mergefrom.svg",
+    50,
+    20
+   ],
+   [
+    "Showtime (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/0/09/Paramount%2B_with_Showtime_logo.svg",
+    1000,
+    525
+   ],
+   [
+    "Showtime (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0c/ShoBET_logo_2020.svg",
+    604,
+    166
+   ],
+   [
+    "Television broadcaster",
+    "https://upload.wikimedia.org/wikipedia/commons/9/99/Wiktionary-logo-en-v2.svg",
+    512,
+    512
+   ],
+   [
+    "TBS (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2c/TBS_2020.svg",
+    1000,
+    571
+   ]
+  ]
+ },
+ "B1007": {
+  "q": "PowerNation TV",
+  "row": "US| POWERNATION HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Speed (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ee/Fox_Sports_wordmark_logo.svg",
+    512,
+    310
+   ],
+   [
+    "Speed (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d1/Speed_Channel.svg",
+    975,
+    312
+   ],
+   [
+    "Sun TV Network",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b0/Increase2.svg",
+    300,
+    300
+   ],
+   [
+    "Sun TV Network",
+    "https://upload.wikimedia.org/wikipedia/en/b/be/Sun_TV_Network.svg",
+    259,
+    387
+   ],
+   [
+    "Fox Broadcasting Company",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c0/Fox_Broadcasting_Company_logo_%282019%29.svg",
+    1000,
+    422
+   ],
+   [
+    "Fox Broadcasting Company",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fe/1987-1993_Fox_B%26W_logo.svg",
+    974,
+    743
+   ]
+  ]
+ },
+ "B1013": {
+  "q": "PTVN",
+  "row": "US| PTVN",
+  "verdict": "no_logo_found",
+  "cands": []
+ },
+ "B1014": {
+  "q": "PTVN Music",
+  "row": "US| PTVN MUSIC",
+  "verdict": "no_logo_found",
+  "cands": []
+ },
+ "B1051": {
+  "q": "Space City Home Network",
+  "row": "US: SPACE CITY HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Home Network",
+    "https://upload.wikimedia.org/wikipedia/commons/3/3a/Home_Network_logo.svg",
+    512,
+    193
+   ],
+   [
+    "Home Network",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d4/HGTV_Canada_2012_logo.svg",
+    286,
+    149
+   ],
+   [
+    "Home Network",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/HGTV_Canada_Logo.svg",
+    215,
+    104
+   ],
+   [
+    "Home Network",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c4/HGTV_Canada_logo.svg",
+    512,
+    262
+   ],
+   [
+    "Seven Network",
+    "https://upload.wikimedia.org/wikipedia/commons/5/55/Seven_Network_logo.svg",
+    512,
+    535
+   ],
+   [
+    "Seven Network",
+    "https://upload.wikimedia.org/wikipedia/en/9/99/7HD_2016_Logo.svg",
+    288,
+    141
+   ]
+  ]
+ },
+ "B1052": {
+  "q": "Space City Home Network",
+  "row": "US: SPACE CITY HOME NETWORK HD",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Home Network",
+    "https://upload.wikimedia.org/wikipedia/commons/3/3a/Home_Network_logo.svg",
+    512,
+    193
+   ],
+   [
+    "Home Network",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d4/HGTV_Canada_2012_logo.svg",
+    286,
+    149
+   ],
+   [
+    "Home Network",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/HGTV_Canada_Logo.svg",
+    215,
+    104
+   ],
+   [
+    "Home Network",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c4/HGTV_Canada_logo.svg",
+    512,
+    262
+   ],
+   [
+    "Seven Network",
+    "https://upload.wikimedia.org/wikipedia/commons/5/55/Seven_Network_logo.svg",
+    512,
+    535
+   ],
+   [
+    "Seven Network",
+    "https://upload.wikimedia.org/wikipedia/en/9/99/7HD_2016_Logo.svg",
+    288,
+    141
+   ]
+  ]
+ },
+ "B1066": {
+  "q": "Spectrum OC16",
+  "row": "US: SPECTRUM OC16 ᴴᴰ",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/3/33/%26TV_2025.svg",
+    512,
+    246
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
+    725,
+    472
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/3/37/2015_Fox_Sports_1_logo.svg",
+    146,
+    77
+   ],
+   [
+    "List of United States pay television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/2/20/2018_Animal_Planet_logo.svg",
+    1067,
+    627
+   ]
+  ]
+ },
+ "B1067": {
+  "q": "Spectrum Sports 1",
+  "row": "US: SPECTRUM SPORTS 1 ᴴᴰ",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Spectrum News",
+    "https://upload.wikimedia.org/wikipedia/commons/9/90/Spectrum_News_%282023%29.svg",
+    1072,
+    411
+   ],
+   [
+    "Spectrum News",
+    "https://upload.wikimedia.org/wikipedia/commons/5/57/Spectrum_News_Logo.png",
+    1024,
+    396
+   ],
+   [
+    "Spectrum SportsNet",
+    "https://upload.wikimedia.org/wikipedia/commons/7/71/Spectrum_Sportsnet_logo.svg",
+    671,
+    149
+   ]
+  ]
+ },
+ "B1068": {
+  "q": "Spectrum Sports 2",
+  "row": "US: SPECTRUM SPORTS 2 ᴴᴰ",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Spectrum News",
+    "https://upload.wikimedia.org/wikipedia/commons/9/90/Spectrum_News_%282023%29.svg",
+    1072,
+    411
+   ],
+   [
+    "Spectrum News",
+    "https://upload.wikimedia.org/wikipedia/commons/5/57/Spectrum_News_Logo.png",
+    1024,
+    396
+   ],
+   [
+    "Spectrum SportsNet",
+    "https://upload.wikimedia.org/wikipedia/commons/7/71/Spectrum_Sportsnet_logo.svg",
+    671,
+    149
+   ]
+  ]
+ },
+ "B1073": {
+  "q": "Sport Stak",
+  "row": "US: Sport Stak",
+  "verdict": "unidentifiable",
+  "cands": [
+   [
+    "British Podcast Awards",
+    "https://upload.wikimedia.org/wikipedia/commons/5/52/Acap.svg",
+    45,
+    50
+   ],
+   [
+    "British Podcast Awards",
+    "https://upload.wikimedia.org/wikipedia/en/e/e5/British_Podcast_Awards_Logo.png",
+    314,
+    318
+   ]
+  ]
+ },
+ "B1084": {
+  "q": "SuperSport Tennis",
+  "row": "US: SUPERSPORT TENNIS",
+  "verdict": "no_logo_found",
+  "cands": []
+ },
+ "B1085": {
+  "q": "Takeshi's Castle",
+  "row": "US: TAKESHI'S CASTLE 4K",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Takeshi's Castle",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8a/Translation_to_english_arrow.svg",
+    60,
+    20
+   ],
+   [
+    "Pogo (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/4/49/POGO-logo.svg",
+    582,
+    194
+   ],
+   [
+    "Paramount Network",
+    "https://upload.wikimedia.org/wikipedia/commons/5/57/Paramount_Network_2024.svg",
+    850,
+    565
+   ],
+   [
+    "Paramount Network",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9f/Paramount_Network.svg",
+    1000,
+    996
+   ],
+   [
+    "Paramount Network",
+    "https://upload.wikimedia.org/wikipedia/commons/2/22/Paramount_Network_wordmark_%28Black%29.svg",
+    1000,
+    331
+   ],
+   [
+    "Paramount Network",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Spike-tv-1.svg",
+    500,
+    221
+   ]
+  ]
+ },
+ "B1088": {
+  "q": "Team USA TV",
+  "row": "US: TEAM USA TV ᴿᴬᵂ",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "TBS (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2c/TBS_2020.svg",
+    1000,
+    571
+   ],
+   [
+    "TBS (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/6/64/Warner_Bros._Discovery.svg",
+    512,
+    104
+   ],
+   [
+    "Lifetime (TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9c/Logo_Lifetime_2020.svg",
+    841,
+    255
+   ],
+   [
+    "NHL Network (American TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/f/f4/NHL_Network_2012.svg",
+    1000,
+    722
+   ]
+  ]
+ },
+ "B1091": {
+  "q": "Telemundo al Día",
+  "row": "US: TELEMUNDO AL DIA ᴿᴬᵂ",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Telemundo",
+    "https://upload.wikimedia.org/wikipedia/commons/6/68/Telemundo_logo_2018.svg",
+    1000,
+    844
+   ],
+   [
+    "Telemundo",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2a/Industry5.svg",
+    512,
+    512
+   ],
+   [
+    "Telemundo",
+    "https://upload.wikimedia.org/wikipedia/commons/2/29/Telemundo.svg",
+    848,
+    1000
+   ],
+   [
+    "Telemundo",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b0/Telemundo_logo_2012.svg",
+    1000,
+    781
+   ],
+   [
+    "Noticias Telemundo",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6d/Noticias_Telemundo_2018_vector_logo.svg",
+    357,
+    80
+   ],
+   [
+    "Broadcast journalism",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0d/Newspaper_nicu_buculei_01.svg",
+    160,
+    160
+   ]
+  ]
+ },
+ "B1101": {
+  "q": "The Carol Burnett Show",
+  "row": "US| THE CAROL BURNETT SHOW",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "The Carol Burnett Show",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c5/The_Carol_Burnett_Show_logo.svg",
+    1022,
+    146
+   ]
+  ]
+ },
+ "B1104": {
+  "q": "The Film Detective",
+  "row": "US| THE FILM DETECTIVE",
+  "verdict": "no_logo_found",
+  "cands": []
+ },
+ "B1146": {
+  "q": "Tosh.0",
+  "row": "US: TOSH.0 4K",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Tosh.0",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8f/Noun-smartphone-apps-432831.svg",
+    512,
+    960
+   ],
+   [
+    "Tosh.0",
+    "https://upload.wikimedia.org/wikipedia/commons/5/5a/SMirC-laugh.svg",
+    320,
+    320
+   ],
+   [
+    "Nickelodeon (Australian TV channel)",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e5/Nickelodeon_2023_logo_%28outline%29.svg",
+    1759,
+    1375
+   ],
+   [
+    "Nickelodeon (Australian TV channel)",
+    "https://upload.wikimedia.org/wikipedia/en/c/cc/10_Shake_logo_2020.svg",
+    512,
+    163
+   ]
+  ]
+ },
+ "B1149": {
+  "q": "Trinity TV",
+  "row": "US| TRINITY TV",
+  "verdict": "unidentifiable",
+  "cands": [
+   [
+    "Smile (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/SmileTVTrans.svg",
+    1000,
+    343
+   ],
+   [
+    "Trinity Broadcasting Network",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6a/Trinity_Broadcasting_Network_logo_%282016%29.svg",
+    1280,
+    425
+   ],
+   [
+    "Merit TV",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9f/Merit_Street_2024.svg",
+    1000,
+    695
+   ]
+  ]
+ },
+ "B1151": {
+  "q": "Tubi MLB",
+  "row": "US: TUBI MLB ᴴᴰ",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Fox Broadcasting Company",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c0/Fox_Broadcasting_Company_logo_%282019%29.svg",
+    1000,
+    422
+   ],
+   [
+    "Fox Broadcasting Company",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fe/1987-1993_Fox_B%26W_logo.svg",
+    974,
+    743
+   ],
+   [
+    "Fox Broadcasting Company",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2e/FOX_HD.svg",
+    512,
+    158
+   ],
+   [
+    "Fox Broadcasting Company",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2a/Industry5.svg",
+    512,
+    512
+   ]
+  ]
+ },
+ "B1159": {
+  "q": "Victory Channel",
+  "row": "US| VICTORY CHANNEL",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "List of Hallmark Channel Original Movies (2020s)",
+    "https://upload.wikimedia.org/wikipedia/commons/9/97/Hallmark_Channel_2022_logo.svg",
+    512,
+    198
+   ],
+   [
+    "List of Hallmark Channel Original Movies (2020s)",
+    "https://upload.wikimedia.org/wikipedia/commons/2/26/Check-green.svg",
+    587,
+    577
+   ],
+   [
+    "List of Hallmark Channel Original Movies (2020s)",
+    "https://upload.wikimedia.org/wikipedia/commons/1/19/Dark_red_x.svg",
+    600,
+    600
+   ],
+   [
+    "List of Hallmark Channel Original Movies (2020s)",
+    "https://upload.wikimedia.org/wikipedia/commons/3/37/Hallmark_logo.svg",
+    512,
+    194
+   ],
+   [
+    "Speed (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ee/Fox_Sports_wordmark_logo.svg",
+    512,
+    310
+   ],
+   [
+    "Speed (TV network)",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d1/Speed_Channel.svg",
+    975,
+    312
+   ]
+  ]
+ },
+ "B1191": {
+  "q": "World Poker Tour",
+  "row": "US| WORLD POKER TOUR",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Paul Khoury",
+    "https://upload.wikimedia.org/wikipedia/commons/5/53/Aus_tv.svg",
+    138,
+    92
+   ]
+  ]
+ },
+ "B1195": {
+  "q": "Zee Classic",
+  "row": "US: Z CLASSIC",
+  "verdict": "no_logo_found",
+  "cands": [
+   [
+    "Zee Entertainment Enterprises",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c6/Zee_Entertainment_2025.svg",
+    305,
+    416
+   ],
+   [
+    "Zee Entertainment Enterprises",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ed/Decrease2.svg",
+    300,
+    300
+   ],
+   [
+    "Zee Entertainment Enterprises",
+    "https://upload.wikimedia.org/wikipedia/commons/2/22/Zee_entertainment_enterprises_logo.svg",
+    177,
+    177
+   ],
+   [
+    "Zee Cinema",
+    "https://upload.wikimedia.org/wikipedia/commons/9/92/Zee_Cinema_2025.svg",
+    1400,
+    416
+   ],
+   [
+    "List of Canadian television channels",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fc/Maple_Leaf_%28from_roundel%29.svg",
+    305,
+    343
+   ]
+  ]
+ }
+}

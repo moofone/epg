@@ -1,0 +1,501 @@
+[
+ {
+  "brandID": "B0980",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY WARZONE",
+  "rowNames": [
+   "US: ONEPLAY WARZONE ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0981",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY WESTERN",
+  "rowNames": [
+   "US: ONEPLAY WESTERN ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0982",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Wolfo",
+  "rowNames": [
+   "US: ONEPLAY Wolfo ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0983",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Zig Sharko",
+  "rowNames": [
+   "US: ONEPLAY Zig Sharko ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0984",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONLY FOOLS AND HORSES",
+  "rowNames": [
+   "US: ONLY FOOLS AND HORSES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0985",
+  "country": "US",
+  "kind": "channel",
+  "key": "ORANGE IS THE NEW BLACK",
+  "rowNames": [
+   "US: ORANGE IS THE NEW BLACK 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0986",
+  "country": "US",
+  "kind": "channel",
+  "key": "OTTAWA SENATORS",
+  "rowNames": [
+   "US: OTTAWA SENATORS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0987",
+  "country": "US",
+  "kind": "channel",
+  "key": "OUTSIDE TV",
+  "rowNames": [
+   "US: OUTSIDE TV HD",
+   "US| OUTSIDE TV HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "OutsideTV.us",
+   "epg:OutsideTV.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "OutsideTVPlus.us@SD",
+    "names": [
+     "Outside TV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "OutsideTV.us",
+    "name": "Outside TV",
+    "closed": null,
+    "website": "http://www.outsidetv.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/0UMmG41.png",
+      "w": 512,
+      "h": 130,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://www.cynopsis.com/wp-content/uploads/2018/02/outside-tv.png",
+      "w": 484,
+      "h": 192,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/666988d3bac4421ebc533616/images/logo_20231219_220634_59.png",
+      "w": 238,
+      "h": 59,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0988",
+  "country": "US",
+  "kind": "channel",
+  "key": "PAC 12 ARIZONA",
+  "rowNames": [
+   "US: PAC 12 ARIZONA HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Pac12Arizona.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "Pac12Arizona.us",
+    "name": "Pac-12 Arizona",
+    "closed": "2024-07-01",
+    "website": "https://pac-12.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/G97usIY.png",
+      "w": 455,
+      "h": 302,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0989",
+  "country": "US",
+  "kind": "channel",
+  "key": "PAC 12 BAY AREA",
+  "rowNames": [
+   "US: PAC 12 BAY AREA HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Pac12BayArea.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "Pac12BayArea.us",
+    "name": "Pac-12 Bay Area",
+    "closed": "2024-07-01",
+    "website": "https://pac-12.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/ZF5478l.png",
+      "w": 455,
+      "h": 296,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0990",
+  "country": "US",
+  "kind": "channel",
+  "key": "PAC 12 LOS ANGELES",
+  "rowNames": [
+   "US: PAC 12 LOS ANGELES HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Pac12LosAngeles.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "Pac12LosAngeles.us",
+    "name": "Pac-12 Los Angeles",
+    "closed": "2024-07-01",
+    "website": "https://pac-12.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/fkwcPzy.png",
+      "w": 493,
+      "h": 255,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0991",
+  "country": "US",
+  "kind": "channel",
+  "key": "PAC 12 MOUNTAIN",
+  "rowNames": [
+   "US: PAC 12 MOUNTAIN HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Pac12Mountain.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "Pac12Mountain.us",
+    "name": "Pac-12 Mountain",
+    "closed": "2024-07-01",
+    "website": "https://pac-12.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/yj72zdE.png",
+      "w": 467,
+      "h": 297,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0992",
+  "country": "US",
+  "kind": "channel",
+  "key": "PAC 12 NATIONAL",
+  "rowNames": [
+   "US: PAC 12 NATIONAL HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0993",
+  "country": "US",
+  "kind": "channel",
+  "key": "PAC 12 OREGON",
+  "rowNames": [
+   "US: PAC 12 OREGON HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Pac12Oregon.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "Pac12Oregon.us",
+    "name": "Pac-12 Oregon",
+    "closed": "2024-07-01",
+    "website": "https://pac-12.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/XOREFjU.png",
+      "w": 431,
+      "h": 295,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0994",
+  "country": "US",
+  "kind": "channel",
+  "key": "PAC 12 WASHINGTON",
+  "rowNames": [
+   "US: PAC 12 WASHINGTON HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Pac12Washington.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "Pac12Washington.us",
+    "name": "Pac-12 Washington",
+    "closed": "2024-07-01",
+    "website": "https://pac-12.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/1RZa8ok.png",
+      "w": 483,
+      "h": 256,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0995",
+  "country": "US",
+  "kind": "channel",
+  "key": "PADELTIME TV",
+  "rowNames": [
+   "US: PADELTIME TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "PadelTimeTV.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0996",
+  "country": "US",
+  "kind": "channel",
+  "key": "PEACOCK ORIGINAL INFO",
+  "rowNames": [
+   "US: PEACOCK ORIGINAL INFO ᴿᴬᵂ",
+   "US| PEACOCK ORIGINAL info ᴴᴰ"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PEACOCK ORIGINAL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0997",
+  "country": "US",
+  "kind": "channel",
+  "key": "PEAKY BLINDERS",
+  "rowNames": [
+   "US: PEAKY BLINDERS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0998",
+  "country": "US",
+  "kind": "channel",
+  "key": "PETER GRIFFIN 24H",
+  "rowNames": [
+   "US: PETER GRIFFIN 24H"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0999",
+  "country": "US",
+  "kind": "channel",
+  "key": "PHILADELPHIA FLYERS",
+  "rowNames": [
+   "US: PHILADELPHIA FLYERS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

@@ -1,0 +1,505 @@
+[
+ {
+  "brandID": "B1080",
+  "country": "US",
+  "kind": "channel",
+  "key": "STADIUM 3",
+  "rowNames": [
+   "US: STADIUM 3 HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1081",
+  "country": "US",
+  "kind": "channel",
+  "key": "START TV",
+  "rowNames": [
+   "US: START TV",
+   "US| START TV"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [
+   "StartTV.us",
+   "epg:StartTV.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "WCBSTV212.us@SD",
+    "names": [
+     "WCBS Start TV"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "WRALTV53.us@SD",
+    "names": [
+     "Start TV (WRAL-TV3) Raleigh, NC"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "StartTV.us",
+    "name": "Start TV",
+    "closed": null,
+    "website": "https://www.starttv.com/",
+    "logos": [
+     {
+      "url": "https://pbs.twimg.com/profile_images/1019668812503928833/VD3GjYC5_400x400.jpg",
+      "w": 0,
+      "h": 0,
+      "fmt": "JPEG",
+      "feed": "KOBF"
+     },
+     {
+      "url": "https://www.start.ca/wp-content/uploads/2022/01/StartTV-Logo.png",
+      "w": 496,
+      "h": 133,
+      "fmt": "PNG",
+      "feed": "KSFYTV"
+     },
+     {
+      "url": "https://play-lh.googleusercontent.com/BwZicWr7WIloU14BDRWgIlR6c-IokV1fNvy1FIQK24oLWnNyiKtQkfin0Xvf76fN8HQ=w240-h480-rw",
+      "w": 240,
+      "h": 240,
+      "fmt": "WebP",
+      "feed": "KTUZTV"
+     },
+     {
+      "url": "https://starttv.com/images/logo_v3.png",
+      "w": 451,
+      "h": 98,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1082",
+  "country": "US",
+  "kind": "channel",
+  "key": "STEPTOE AND SON",
+  "rowNames": [
+   "US: STEPTOE AND SON 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1083",
+  "country": "US",
+  "kind": "channel",
+  "key": "SUNDANCE",
+  "rowNames": [
+   "US: SUNDANCE HD",
+   "US| SUNDANCE HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "SundanceTV.us",
+   "epg:SundanceTV.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "SundanceTV.us",
+    "name": "Sundance TV",
+    "closed": null,
+    "website": "https://www.sundancetv.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Sundance_TV_Logo.png",
+      "w": 1621,
+      "h": 199,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SundanceTV_2014.svg/960px-SundanceTV_2014.svg.png",
+      "w": 960,
+      "h": 193,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1084",
+  "country": "US",
+  "kind": "channel",
+  "key": "SUPERSPORT TENNIS",
+  "rowNames": [
+   "US: SUPERSPORT TENNIS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1085",
+  "country": "US",
+  "kind": "channel",
+  "key": "TAKESHI'S CASTLE",
+  "rowNames": [
+   "US: TAKESHI'S CASTLE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "TakeshisCastle.us@Germany",
+    "names": [
+     "Takeshi's Castle"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1086",
+  "country": "US",
+  "kind": "channel",
+  "key": "TALESPIN",
+  "rowNames": [
+   "US: TALESPIN 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1087",
+  "country": "US",
+  "kind": "channel",
+  "key": "TAMPA BAY LIGHTNING",
+  "rowNames": [
+   "US: TAMPA BAY LIGHTNING"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1088",
+  "country": "US",
+  "kind": "channel",
+  "key": "TEAM USA TV",
+  "rowNames": [
+   "US: TEAM USA TV ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1089",
+  "country": "US",
+  "kind": "channel",
+  "key": "TEENAGE MUTANT NINJA TURTLES",
+  "rowNames": [
+   "US: TEENAGE MUTANT NINJA TURTLES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1090",
+  "country": "US",
+  "kind": "channel",
+  "key": "TEENAGE MUTANT NINJA TURTLES 2003",
+  "rowNames": [
+   "US: TEENAGE MUTANT NINJA TURTLES 2003 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1091",
+  "country": "US",
+  "kind": "channel",
+  "key": "TELEMUNDO AL DIA",
+  "rowNames": [
+   "US: TELEMUNDO AL DIA ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "TelemundoAlDia.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "TelemundoAlDia.us@HD",
+    "names": [
+     "Telemundo al Dia"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "TelemundoAlDia.us",
+    "name": "Telemundo Al Dia",
+    "closed": null,
+    "website": "https://www.telemundo.com/telemundo-al-dia",
+    "logos": [
+     {
+      "url": "https://images.fubo.tv/channel-config-ui/station-logos/on-white/telemundo_al_dia_1000x1500_2x3_logo_300dpi_vertical_full_color_logo_xumo-3-copy.png",
+      "w": 938,
+      "h": 348,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1092",
+  "country": "US",
+  "kind": "channel",
+  "key": "TELEMUNDO DEPORTES AHORA",
+  "rowNames": [
+   "US: TELEMUNDO DEPORTES AHORA ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1093",
+  "country": "US",
+  "kind": "channel",
+  "key": "TELEMUNDO NBC (WNJU)",
+  "rowNames": [
+   "US: TELEMUNDO NBC (WNJU) ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1094",
+  "country": "US",
+  "kind": "channel",
+  "key": "TELEMUNDO (WZDC( LEESBURG",
+  "rowNames": [
+   "US: TELEMUNDO (WZDC( LEESBURG ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1095",
+  "country": "US",
+  "kind": "channel",
+  "key": "THAT 70S SHOW",
+  "rowNames": [
+   "US: THAT 70S SHOW ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1096",
+  "country": "US",
+  "kind": "channel",
+  "key": "THAT GIRL",
+  "rowNames": [
+   "US: THAT GIRL 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1097",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE ANDY GRIFFITH SHOW",
+  "rowNames": [
+   "US: THE ANDY GRIFFITH SHOW 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "TheAndyGriffithShow.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "TheAndyGriffithShow.us@SD",
+    "names": [
+     "The Andy Griffith Show"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "TheAndyGriffithShow.us",
+    "name": "The Andy Griffith Show",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/the-andy-griffith-show",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/1QpMJJT.png",
+      "w": 248,
+      "h": 198,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62e9145ec07f2a00070e68dc/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62e9145ec07f2a00070e68dc/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1098",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE BENNY HILL SHOW",
+  "rowNames": [
+   "US: THE BENNY HILL SHOW 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1099",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE BIG BANG THEORY",
+  "rowNames": [
+   "US: THE BIG BANG THEORY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

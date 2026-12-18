@@ -1,0 +1,512 @@
+[
+ {
+  "brandID": "B1040",
+  "country": "US",
+  "kind": "channel",
+  "key": "SCRUBS",
+  "rowNames": [
+   "US: SCRUBS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1041",
+  "country": "US",
+  "kind": "channel",
+  "key": "SEINFELD",
+  "rowNames": [
+   "US: SEINFELD 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1042",
+  "country": "US",
+  "kind": "channel",
+  "key": "SEX AND THE CITY",
+  "rowNames": [
+   "US: SEX AND THE CITY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1043",
+  "country": "US",
+  "kind": "channel",
+  "key": "SHERLOCK",
+  "rowNames": [
+   "US: SHERLOCK 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1044",
+  "country": "US",
+  "kind": "channel",
+  "key": "SHERLOCK HOLMES",
+  "rowNames": [
+   "US: SHERLOCK HOLMES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1045",
+  "country": "US",
+  "kind": "channel",
+  "key": "SHOXBET (EAST)",
+  "rowNames": [
+   "US| SHOXBET (EAST)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [
+   "ShoxBet.us@East",
+   "epg:ShowtimeXBet.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1046",
+  "country": "US",
+  "kind": "channel",
+  "key": "SHOXBET (WEST)",
+  "rowNames": [
+   "US| SHOXBET (WEST)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [
+   "ShoxBet.us@West",
+   "epg:us.SHOXBET - Pacific"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1047",
+  "country": "US",
+  "kind": "channel",
+  "key": "SLING MLB NETWORK",
+  "rowNames": [
+   "US: SLING MLB NETWORK ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1048",
+  "country": "US",
+  "kind": "channel",
+  "key": "SNL VAULT",
+  "rowNames": [
+   "US: SNL VAULT ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "SNLVault.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "SNLVault.us@SD",
+    "names": [
+     "SNL Vault"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "SNLVault.us",
+    "name": "SNL Vault",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://provider-static.plex.tv/epg/cms/production/712dae9e-9111-4bbc-8ea4-242e891ab5b3/snl-vault-fclogo-72-dpi-1500-x-1000-3-2-channel-logo-dark-plex-1.png",
+      "w": 1500,
+      "h": 1000,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1049",
+  "country": "US",
+  "kind": "channel",
+  "key": "SONY MOVIE CHANNEL",
+  "rowNames": [
+   "US: SONY MOVIE CHANNEL HD",
+   "US| SONY MOVIE CHANNEL HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [
+   "SonyMovies.us",
+   "epg:SonyMovieChannel.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "SonyMovies.us",
+    "name": "Sony Movies",
+    "closed": null,
+    "website": "https://www.sonymovies.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
+      "w": 500,
+      "h": 502,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1050",
+  "country": "US",
+  "kind": "channel",
+  "key": "SOUTH PARK",
+  "rowNames": [
+   "US: SOUTH PARK 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "SouthPark.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "SouthPark.us@France",
+    "names": [
+     "South Park"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "SouthPark.us",
+    "name": "South Park",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/south-park-ca/details",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/qA3KsTh.png",
+      "w": 360,
+      "h": 180,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62bdb1c5e25122000798ac79/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62bdb1c5e25122000798ac79/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1051",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPACE CITY",
+  "rowNames": [
+   "US: SPACE CITY HD",
+   "US| SPACE CITY HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1052",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPACE CITY HOME NETWORK",
+  "rowNames": [
+   "US: SPACE CITY HOME NETWORK HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1053",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM BAY NEWS 9",
+  "rowNames": [
+   "US: SPECTRUM BAY NEWS 9 HD",
+   "US: SPECTRUM BAY NEWS 9 ᴴᴰ",
+   "US| SPECTRUM BAY NEWS 9",
+   "US| SPECTRUM Bay NEWS 9"
+  ],
+  "rows": 4,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET",
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [
+   "SpectrumBayNews9.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "SpectrumBayNews9.us",
+    "name": "Spectrum Bay News 9",
+    "closed": null,
+    "website": "https://www.baynews9.com",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/wiQH0TH.png",
+      "w": 220,
+      "h": 59,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1054",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM NEWS 13",
+  "rowNames": [
+   "US: SPECTRUM NEWS 13 ᴴᴰ",
+   "US| SPECTRUM NEWS 13"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "SpectrumNews13.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "SpectrumNews13.us",
+    "name": "Spectrum News 13",
+    "closed": null,
+    "website": "https://www.mynews13.com",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/3p9WJl3.png",
+      "w": 220,
+      "h": 59,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1055",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM NEWS - ALBANY CAPITAL REGION",
+  "rowNames": [
+   "US: SPECTRUM NEWS - ALBANY CAPITAL REGION ᴴᴰ",
+   "US| SPECTRUM NEWS - ALBANY CAPITAL REGION"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1056",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM NEWS AUSTIN",
+  "rowNames": [
+   "US: SPECTRUM NEWS AUSTIN ᴴᴰ",
+   "US: SPECTRUM NEWS - AUSTIN ᴴᴰ",
+   "US| SPECTRUM NEWS - AUSTIN",
+   "US| SPECTRUM NEWS AUSTIN"
+  ],
+  "rows": 4,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1057",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM NEWS - BUFFALO",
+  "rowNames": [
+   "US: SPECTRUM NEWS - BUFFALO ᴴᴰ",
+   "US| SPECTRUM NEWS - BUFFALO"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1058",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM NEWS - CENTRAL NY",
+  "rowNames": [
+   "US: SPECTRUM NEWS - CENTRAL NY ᴴᴰ",
+   "US| SPECTRUM NEWS - CENTRAL NY"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1059",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM NEWS MAINE",
+  "rowNames": [
+   "US| SPECTRUM NEWS MAINE BK"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

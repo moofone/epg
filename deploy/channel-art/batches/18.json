@@ -1,0 +1,505 @@
+[
+ {
+  "brandID": "B0360",
+  "country": "US",
+  "kind": "channel",
+  "key": "BLUES CLUES",
+  "rowNames": [
+   "US: BLUES CLUES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "BluesClues.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0361",
+  "country": "US",
+  "kind": "channel",
+  "key": "BLUEY",
+  "rowNames": [
+   "US: BLUEY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0362",
+  "country": "US",
+  "kind": "channel",
+  "key": "BNC",
+  "rowNames": [
+   "US| BNC"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "BNCGO.us",
+   "epg:BNCGO.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BNCGO.us",
+    "name": "BNC GO",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/black-news-channel",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/88TyRYM.png",
+      "w": 372,
+      "h": 172,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0363",
+  "country": "US",
+  "kind": "channel",
+  "key": "BOARDWALK EMPIRE",
+  "rowNames": [
+   "US: BOARDWALK EMPIRE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0364",
+  "country": "US",
+  "kind": "channel",
+  "key": "BOBS-BURGERS",
+  "rowNames": [
+   "US: BOBS-BURGERS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0365",
+  "country": "US",
+  "kind": "channel",
+  "key": "BONANZA",
+  "rowNames": [
+   "US: BONANZA 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Bonanza.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "Bonanza.us",
+    "name": "Bonanza",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/bonanza/details",
+    "logos": [
+     {
+      "url": "https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoPNG_1768842647658.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/696e647b07ea70192d49f6a5/colorLogoSVG_1768842647658.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0366",
+  "country": "US",
+  "kind": "channel",
+  "key": "BORDER SECURITY",
+  "rowNames": [
+   "US: BORDER SECURITY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0367",
+  "country": "US",
+  "kind": "channel",
+  "key": "BOSCH",
+  "rowNames": [
+   "US: BOSCH 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0368",
+  "country": "US",
+  "kind": "channel",
+  "key": "BOSTON 25 NEWS",
+  "rowNames": [
+   "US: BOSTON 25 NEWS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "Boston25Now.us@SD",
+    "names": [
+     "Boston 25 News"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0369",
+  "country": "US",
+  "kind": "channel",
+  "key": "BOSTON BRUINS",
+  "rowNames": [
+   "US: BOSTON BRUINS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0370",
+  "country": "US",
+  "kind": "channel",
+  "key": "BOSTON LEGAL",
+  "rowNames": [
+   "US: BOSTON LEGAL 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0371",
+  "country": "US",
+  "kind": "channel",
+  "key": "BOUNCE XL",
+  "rowNames": [
+   "US: BOUNCE XL",
+   "US| BOUNCE XL"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "BounceXL.us",
+   "epg:US-Bounce TV"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "BounceXL.us@SD",
+    "names": [
+     "Bounce XL"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BounceXL.us",
+    "name": "Bounce XL",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/bounce-xl",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/GzxgSkc.png",
+      "w": 418,
+      "h": 74,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0372",
+  "country": "US",
+  "kind": "channel",
+  "key": "BOX OFFICE",
+  "rowNames": [
+   "US: BOX OFFICE HD",
+   "US: BOX OFFICE SD",
+   "US: BOX OFFICE HEVC",
+   "US: BOX OFFICE 4K"
+  ],
+  "rows": 4,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "CanalPlusBoxOffice.fr@French",
+    "names": [
+     "CANAL+ BOX OFFICE"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "SkySportsBoxOffice.uk@SD",
+    "names": [
+     "Sky Sports Box Office"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0373",
+  "country": "US",
+  "kind": "channel",
+  "key": "BOXING",
+  "rowNames": [
+   "US| BOXING"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "TVSBoxing.us@SD",
+    "names": [
+     "TVS Boxing Network"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BoxingSpotlight.us",
+    "name": "Boxing Spotlight",
+    "closed": null,
+    "website": "https://www.carbontv.com/cams/boxing-spotlight/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/MT1smDH.jpg",
+      "w": 512,
+      "h": 269,
+      "fmt": "JPEG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "PlutoTVBoxing.us",
+    "name": "Pluto TV Boxing",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-boxing",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/udpJM7Q.png",
+      "w": 488,
+      "h": 102,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "TVSBoxing.us",
+    "name": "TVS Boxing",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/30ZoF75.png",
+      "w": 136,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0374",
+  "country": "US",
+  "kind": "channel",
+  "key": "BOXING TV",
+  "rowNames": [
+   "US: BOXING TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0375",
+  "country": "US",
+  "kind": "channel",
+  "key": "BOY MEETS WORLD",
+  "rowNames": [
+   "US: BOY MEETS WORLD 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0376",
+  "country": "US",
+  "kind": "channel",
+  "key": "BRAVESVISION",
+  "rowNames": [
+   "US| BRAVESVISION"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0377",
+  "country": "US",
+  "kind": "channel",
+  "key": "BREAKING BAD",
+  "rowNames": [
+   "US: BREAKING BAD 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0378",
+  "country": "US",
+  "kind": "channel",
+  "key": "BROCKMIRE",
+  "rowNames": [
+   "US: BROCKMIRE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0379",
+  "country": "US",
+  "kind": "channel",
+  "key": "BROOKLYN NINE-NINE",
+  "rowNames": [
+   "US: BROOKLYN NINE-NINE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

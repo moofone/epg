@@ -1,0 +1,535 @@
+[
+ {
+  "brandID": "B0320",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SOUTHEAST (GEORGIA)",
+  "rowNames": [
+   "US: BALLY SPORTS SOUTHEAST (GEORGIA) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkSoutheastGeorgia.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkSoutheastGeorgia.us",
+    "name": "FanDuel Sports Network Southeast Georgia",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/south/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/u1aehLm.png",
+      "w": 800,
+      "h": 450,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0321",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SOUTHEAST (NORTH CAROLINA)",
+  "rowNames": [
+   "US: BALLY SPORTS SOUTHEAST (NORTH CAROLINA) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkSoutheastNorthCarolina.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkSoutheastNorthCarolina.us",
+    "name": "FanDuel Sports Network Southeast North Carolina",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/south/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/u1aehLm.png",
+      "w": 800,
+      "h": 450,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0322",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SOUTHWEST (DALLAS)",
+  "rowNames": [
+   "US: BALLY SPORTS SOUTHWEST (DALLAS) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkSouthwestDallasFortWorth.us",
+    "name": "FanDuel Sports Network Southwest/Dallas Fort Worth",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/southwest/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/zsQOT6O.png",
+      "w": 800,
+      "h": 450,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0323",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SOUTHWEST PLUS (DALLAS)",
+  "rowNames": [
+   "US: BALLY SPORTS SOUTHWEST PLUS (DALLAS) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0324",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SOUTHWEST PLUS (SAN ANTONIO)",
+  "rowNames": [
+   "US: BALLY SPORTS SOUTHWEST PLUS (SAN ANTONIO) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0325",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SOUTHWEST (SAN ANTONIO)",
+  "rowNames": [
+   "US: BALLY SPORTS SOUTHWEST (SAN ANTONIO) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkSouthwestSanAntonio.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkSouthwestSanAntonio.us",
+    "name": "FanDuel Sports Network Southwest San Antonio",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/southwest/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/zsQOT6O.png",
+      "w": 800,
+      "h": 450,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0326",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS SUN (MIAMI)",
+  "rowNames": [
+   "US: BALLY SPORTS SUN (MIAMI) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0327",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS WEST",
+  "rowNames": [
+   "US: BALLY SPORTS WEST HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkWest.us",
+    "name": "FanDuel Sports Network West",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/west-socal/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/0s0Vc5X.png",
+      "w": 3200,
+      "h": 2400,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0328",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS WISCONSIN",
+  "rowNames": [
+   "US: BALLY SPORTS WISCONSIN HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkWisconsin.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkWisconsin.us",
+    "name": "FanDuel Sports Network Wisconsin",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/wisconsin",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/w7pVHNW.png",
+      "w": 512,
+      "h": 367,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0329",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS WISCONSIN PLUS",
+  "rowNames": [
+   "US: BALLY SPORTS WISCONSIN PLUS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "FanDuelSportsNetworkWisconsinPlus.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FanDuelSportsNetworkWisconsinPlus.us",
+    "name": "FanDuel Sports Network Wisconsin Plus",
+    "closed": null,
+    "website": "https://fanduelsportsNetworknetwork.com/wisconsin",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/v5Z5LSY.png",
+      "w": 512,
+      "h": 458,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0330",
+  "country": "US",
+  "kind": "channel",
+  "key": "BAND OF BROTHERS",
+  "rowNames": [
+   "US: BAND OF BROTHERS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0331",
+  "country": "US",
+  "kind": "channel",
+  "key": "BAR RESCUE",
+  "rowNames": [
+   "US: BAR RESCUE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "BarRescue.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "BarRescue.us@SD",
+    "names": [
+     "Bar Rescue"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BarRescue.us",
+    "name": "Bar Rescue",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/bar-rescue",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/WFgWGPb.png",
+      "w": 348,
+      "h": 181,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/655f2ee6c0fc88000877d26c/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/655f2ee6c0fc88000877d26c/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0332",
+  "country": "US",
+  "kind": "channel",
+  "key": "BARNEY MILLER",
+  "rowNames": [
+   "US: BARNEY MILLER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0333",
+  "country": "US",
+  "kind": "channel",
+  "key": "BATES MOTEL",
+  "rowNames": [
+   "US: BATES MOTEL 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0334",
+  "country": "US",
+  "kind": "channel",
+  "key": "BATMAN",
+  "rowNames": [
+   "US: BATMAN 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0335",
+  "country": "US",
+  "kind": "channel",
+  "key": "BATMAN THE ANIMATED SERIES",
+  "rowNames": [
+   "US: BATMAN THE ANIMATED SERIES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0336",
+  "country": "US",
+  "kind": "channel",
+  "key": "BATMAN THE BRAVE AND THE-BOLD",
+  "rowNames": [
+   "US: BATMAN THE BRAVE AND THE-BOLD 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0337",
+  "country": "US",
+  "kind": "channel",
+  "key": "BAYWATCH",
+  "rowNames": [
+   "US: BAYWATCH 4K",
+   "US| BAYWATCH"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [
+   "Baywatch.us",
+   "epg:Baywatch.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "Baywatch.us@US",
+    "names": [
+     "Baywatch"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "Baywatch.us",
+    "name": "Baywatch",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/baywatch",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/c2esKHg.png",
+      "w": 512,
+      "h": 163,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0338",
+  "country": "US",
+  "kind": "channel",
+  "key": "BEAUTY AND THE BEAST 1987",
+  "rowNames": [
+   "US: BEAUTY AND THE BEAST 1987 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0339",
+  "country": "US",
+  "kind": "channel",
+  "key": "BEAUTY AND THE BEAST 2012",
+  "rowNames": [
+   "US: BEAUTY AND THE BEAST 2012 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

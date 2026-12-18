@@ -1,0 +1,376 @@
+[
+ {
+  "brandID": "B0778",
+  "country": "US",
+  "kind": "channel",
+  "key": "MY 9 SECAUCUS NY (WWOR)",
+  "rowNames": [
+   "US| MY 9 SECAUCUS NY (WWOR)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | CW|MY NET"
+  ],
+  "providerHints": [
+   "epg:loc.MNT (WWOR) New York, NY"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "WWOR-TV",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/a/a0/WWOR_9_Fox_5_Plus.svg",
+   "previousNotes": "Station infobox logo Fox 5 Plus (Commons); WWOR now branded Fox 5+, row name My9 is former branding; guide WWORTV91.us@HD exact"
+  }
+ },
+ {
+  "brandID": "B0793",
+  "country": "US",
+  "kind": "channel",
+  "key": "NBC KOMU (A)",
+  "rowNames": [
+   "US: NBC KOMU (A) ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "KOMU-TV",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/c/c4/KOMU_2023.svg",
+   "previousNotes": "enwiki infobox KOMU 2023.svg; guide KOMUTV81.us@HD NBC(KOMU) Columbia same station"
+  }
+ },
+ {
+  "brandID": "B0794",
+  "country": "US",
+  "kind": "channel",
+  "key": "NBC KSHB (A)",
+  "rowNames": [
+   "US: NBC KSHB (A) ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "KSHB-TV",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/a/a9/KSHB-TV_20.svg",
+   "previousNotes": "enwiki infobox KSHB-TV 20.svg; guide KSHBTV411.us@HD NBC(KSHB) Kansas City same station"
+  }
+ },
+ {
+  "brandID": "B0807",
+  "country": "US",
+  "kind": "channel",
+  "key": "NESN 3840P",
+  "rowNames": [
+   "US: NESN ᵁᴴᴰ 3840P"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "NESN.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NESN (NESN UHD 3840P feed)",
+   "previousLogoURL": "https://static-nw-production.sportingnews.com/media/filer_public/a6/8d/a68d4e5e-5300-4405-beb5-9fdaed6e38fa/long.svg",
+   "previousNotes": "Same NESN main feed in UHD variant; no separate UHD lockup found, using official NESN logo SVG as B0806."
+  }
+ },
+ {
+  "brandID": "B0808",
+  "country": "US",
+  "kind": "channel",
+  "key": "NESN BOSTON",
+  "rowNames": [
+   "US: NESN BOSTON HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NESN Boston",
+   "previousLogoURL": "https://static-nw-production.sportingnews.com/media/filer_public/a6/8d/a68d4e5e-5300-4405-beb5-9fdaed6e38fa/long.svg",
+   "previousNotes": "NESN Boston is the NESN main (Boston-origin) feed; no distinct Boston lockup found, using official NESN logo SVG."
+  }
+ },
+ {
+  "brandID": "B0835",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK-ALT (S)",
+  "rowNames": [
+   "US| NFL NETWORK-ALT (S)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL"
+  ],
+  "providerHints": [
+   "NFLNetwork.us",
+   "epg:NFLNetwork.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network Alternate (S)",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Alternate (secondary) NFL Network feed; no feed-specific logo exists, using the NFL Network main logo (parent logo). English Wikipedia File:NFL Network logo.svg"
+  }
+ },
+ {
+  "brandID": "B0836",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N528) KEY WEST",
+  "rowNames": [
+   "US| NFL NETWORK (N528) KEY WEST"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network (Key West)",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Provider city-labelled alternate NFL Network feed (Key West); no feed-specific logo exists, using the NFL Network main logo (parent logo). English Wikipedia File:NFL Network logo.svg"
+  }
+ },
+ {
+  "brandID": "B0837",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N535) COLUMBUS OH",
+  "rowNames": [
+   "US| NFL NETWORK (N535) COLUMBUS OH"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network (Columbus OH)",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Provider city-labelled alternate NFL Network feed (Columbus OH); no feed-specific logo exists, using the NFL Network main logo (parent logo). English Wikipedia File:NFL Network logo.svg"
+  }
+ },
+ {
+  "brandID": "B0838",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N539) TAMPA BAY",
+  "rowNames": [
+   "US| NFL NETWORK (N539) TAMPA BAY"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network (Tampa Bay)",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Provider city-labelled alternate NFL Network feed (Tampa Bay); no feed-specific logo exists, using the NFL Network main logo (parent logo). English Wikipedia File:NFL Network logo.svg"
+  }
+ },
+ {
+  "brandID": "B0839",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N570) MYRTLE BEACH",
+  "rowNames": [
+   "US| NFL NETWORK (N570) MYRTLE BEACH"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network (Myrtle Beach)",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Provider city-labelled alternate NFL Network feed (Myrtle Beach); no feed-specific logo exists, using the NFL Network main logo (parent logo). English Wikipedia File:NFL Network logo.svg"
+  }
+ },
+ {
+  "brandID": "B0840",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N576) SALISBURY MD",
+  "rowNames": [
+   "US| NFL NETWORK (N576) SALISBURY MD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Provider row 'NFL NETWORK (N576) SALISBURY MD': city/(N-code) suffix is provider EPG noise in 'NFL NET HULU' group; channel is NFL Network (guide NFLNetwork.us@SD, iptv-org NFLNetwork.us). English Wikipedia local SVG File:NFL Network logo.svg downloaded and verified clean (no script/image/foreignObject/external href). Wikidata Q1285806 has no P154, infobox file used."
+  }
+ },
+ {
+  "brandID": "B0841",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N577) SCRANTON PA",
+  "rowNames": [
+   "US| NFL NETWORK (N577) SCRANTON PA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Provider row 'NFL NETWORK (N577) SCRANTON PA': city/(N-code) suffix is provider EPG noise in 'NFL NET HULU' group; channel is NFL Network (guide NFLNetwork.us@SD, iptv-org NFLNetwork.us). English Wikipedia local SVG File:NFL Network logo.svg downloaded and verified clean (no script/image/foreignObject/external href). Wikidata Q1285806 has no P154, infobox file used."
+  }
+ },
+ {
+  "brandID": "B0842",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N582) LAFAYETTE IN",
+  "rowNames": [
+   "US| NFL NETWORK (N582) LAFAYETTE IN"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Provider row 'NFL NETWORK (N582) LAFAYETTE IN': city/(N-code) suffix is provider EPG noise in 'NFL NET HULU' group; channel is NFL Network (guide NFLNetwork.us@SD, iptv-org NFLNetwork.us). English Wikipedia local SVG File:NFL Network logo.svg downloaded and verified clean (no script/image/foreignObject/external href). Wikidata Q1285806 has no P154, infobox file used."
+  }
+ },
+ {
+  "brandID": "B0843",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N606) DOTHAN AL",
+  "rowNames": [
+   "US| NFL NETWORK (N606) DOTHAN AL"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Provider row 'NFL NETWORK (N606) DOTHAN AL': city/(N-code) suffix is provider EPG noise in 'NFL NET HULU' group; channel is NFL Network (guide NFLNetwork.us@SD, iptv-org NFLNetwork.us). English Wikipedia local SVG File:NFL Network logo.svg downloaded and verified clean (no script/image/foreignObject/external href). Wikidata Q1285806 has no P154, infobox file used."
+  }
+ },
+ {
+  "brandID": "B0844",
+  "country": "US",
+  "kind": "channel",
+  "key": "NFL NETWORK (N612) TEXARCANA",
+  "rowNames": [
+   "US| NFL NETWORK (N612) TEXARCANA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NFL NET HULU"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "NFL Network",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/8/8f/NFL_Network_logo.svg",
+   "previousNotes": "Provider row 'NFL NETWORK (N612) TEXARCANA': city/(N-code) suffix is provider EPG noise in 'NFL NET HULU' group; channel is NFL Network (guide NFLNetwork.us@SD, iptv-org NFLNetwork.us). English Wikipedia local SVG File:NFL Network logo.svg downloaded and verified clean (no script/image/foreignObject/external href). Wikidata Q1285806 has no P154, infobox file used."
+  }
+ }
+]

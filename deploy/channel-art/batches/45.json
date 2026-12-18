@@ -1,0 +1,342 @@
+[
+ {
+  "brandID": "B0900",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ANIME 3",
+  "rowNames": [
+   "US: ONEPLAY ANIME 3 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0901",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ANIME 4",
+  "rowNames": [
+   "US: ONEPLAY ANIME 4 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0902",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ANIME 5",
+  "rowNames": [
+   "US: ONEPLAY ANIME 5 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0903",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ANIME 6",
+  "rowNames": [
+   "US: ONEPLAY ANIME 6 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0904",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ANIME 7",
+  "rowNames": [
+   "US: ONEPLAY ANIME 7 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0905",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ANIME 8",
+  "rowNames": [
+   "US: ONEPLAY ANIME 8 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0906",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ANIME 9",
+  "rowNames": [
+   "US: ONEPLAY ANIME 9 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0907",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ANIME info",
+  "rowNames": [
+   "US: ONEPLAY ANIME info ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0908",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - Avengers",
+  "rowNames": [
+   "US: ONEPLAY - Avengers ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0909",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY BabyShark",
+  "rowNames": [
+   "US: ONEPLAY BabyShark ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0910",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY BabyTV",
+  "rowNames": [
+   "US: ONEPLAY BabyTV ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0911",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY BESTOFF",
+  "rowNames": [
+   "US: ONEPLAY BESTOFF ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0912",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Blippi",
+  "rowNames": [
+   "US: ONEPLAY Blippi ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0913",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Bloopies",
+  "rowNames": [
+   "US: ONEPLAY Bloopies ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0914",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Bluey",
+  "rowNames": [
+   "US: ONEPLAY Bluey ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0915",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Bob The Builder",
+  "rowNames": [
+   "US: ONEPLAY Bob The Builder ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0916",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Boss-Baby",
+  "rowNames": [
+   "US: ONEPLAY Boss-Baby ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0917",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY CLASSICS",
+  "rowNames": [
+   "US: ONEPLAY CLASSICS ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0918",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY CloudBabies",
+  "rowNames": [
+   "US: ONEPLAY CloudBabies ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0919",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Cocomelon",
+  "rowNames": [
+   "US: ONEPLAY Cocomelon ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

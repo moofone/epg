@@ -1,0 +1,463 @@
+[
+ {
+  "brandID": "B0240",
+  "country": "US",
+  "kind": "channel",
+  "key": "ABC NEWS 2",
+  "rowNames": [
+   "US: ABC NEWS 2 HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0241",
+  "country": "US",
+  "kind": "channel",
+  "key": "ABC NEWS INTERNATIONAL",
+  "rowNames": [
+   "US: ABC NEWS INTERNATIONAL"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0242",
+  "country": "US",
+  "kind": "channel",
+  "key": "ABC WATE - KNOXVILLE",
+  "rowNames": [
+   "US: ABC WATE - KNOXVILLE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "WATETV61.us@HD",
+    "names": [
+     "ABC (WATE) Knoxville, TN HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0243",
+  "country": "US",
+  "kind": "channel",
+  "key": "ACCN",
+  "rowNames": [
+   "US| ACCN ᴴᴰ ⁶⁰ᶠᵖˢ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MAX ESPN 60fps"
+  ],
+  "providerHints": [
+   "ACCNetwork.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ACCNetwork.us",
+    "name": "ACC Network",
+    "closed": null,
+    "website": "https://getaccn.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/TpCkbkT.png",
+      "w": 508,
+      "h": 149,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/ACC_Network_ESPN_logo.svg/960px-ACC_Network_ESPN_logo.svg.png",
+      "w": 960,
+      "h": 282,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0244",
+  "country": "US",
+  "kind": "channel",
+  "key": "ACCORDING TO JIM",
+  "rowNames": [
+   "US: ACCORDING TO JIM 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0245",
+  "country": "US",
+  "kind": "channel",
+  "key": "ADVENTURE TIME",
+  "rowNames": [
+   "US: ADVENTURE TIME 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0246",
+  "country": "US",
+  "kind": "channel",
+  "key": "ADVENTURES OF THE GUMMI BEARS",
+  "rowNames": [
+   "US: ADVENTURES OF THE GUMMI BEARS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0247",
+  "country": "US",
+  "kind": "channel",
+  "key": "AFN SPORT",
+  "rowNames": [
+   "US: AFN SPORT HD",
+   "US| AFN SPORT"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "AFNSports.us",
+   "epg:AFNSports.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0248",
+  "country": "US",
+  "kind": "channel",
+  "key": "AFV FAMILY",
+  "rowNames": [
+   "US: AFV FAMILY"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "AFVFamily.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "AFVFamily.us",
+    "name": "AFV Family",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/dLSKBEn.png",
+      "w": 147,
+      "h": 52,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0249",
+  "country": "US",
+  "kind": "channel",
+  "key": "ALF",
+  "rowNames": [
+   "US: ALF 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "ALF.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "ALF.us@SD",
+    "names": [
+     "ALF"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "ALF.us",
+    "name": "ALF",
+    "closed": null,
+    "website": "https://watch.plex.tv/live-tv/channel/alf",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/fWRs1gX.png",
+      "w": 509,
+      "h": 237,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0250",
+  "country": "US",
+  "kind": "channel",
+  "key": "ALFRED HITCHCOCK",
+  "rowNames": [
+   "US: ALFRED HITCHCOCK 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0251",
+  "country": "US",
+  "kind": "channel",
+  "key": "ALICE",
+  "rowNames": [
+   "US: ALICE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0252",
+  "country": "US",
+  "kind": "channel",
+  "key": "ALLO ALLO",
+  "rowNames": [
+   "US: ALLO ALLO 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0253",
+  "country": "US",
+  "kind": "channel",
+  "key": "ALTITUDE SPORTS",
+  "rowNames": [
+   "US: ALTITUDE SPORTS HD",
+   "US| ALTITUDE SPORTS HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "AltitudeSports.us",
+   "epg:AltitudeSports.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "AltitudeSports.us",
+    "name": "Altitude Sports",
+    "closed": null,
+    "website": "http://www.altitude.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/TzWflKZ.png",
+      "w": 225,
+      "h": 58,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0254",
+  "country": "US",
+  "kind": "channel",
+  "key": "ALTITUDE SPORTS 2",
+  "rowNames": [
+   "US: ALTITUDE SPORTS 2 HD",
+   "US| ALTITUDE SPORTS 2 HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0255",
+  "country": "US",
+  "kind": "channel",
+  "key": "AMERICA HEROES",
+  "rowNames": [
+   "US: AMERICA HEROES HD",
+   "US| AMERICA HEROES HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:US-American Heroes Channel"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0256",
+  "country": "US",
+  "kind": "channel",
+  "key": "AMERICA TV",
+  "rowNames": [
+   "US| AMERICA TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0257",
+  "country": "US",
+  "kind": "channel",
+  "key": "AMERICAN DAD",
+  "rowNames": [
+   "US: AMERICAN DAD 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0258",
+  "country": "US",
+  "kind": "channel",
+  "key": "ANAHEIM DUCKS",
+  "rowNames": [
+   "US: ANAHEIM DUCKS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0259",
+  "country": "US",
+  "kind": "channel",
+  "key": "ANCIENT ALIENS",
+  "rowNames": [
+   "US: ANCIENT ALIENS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

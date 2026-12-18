@@ -1,0 +1,524 @@
+[
+ {
+  "brandID": "B0180",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TMN 2",
+  "rowNames": [
+   "CA: TMN 2"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Crave2.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "Crave2.ca",
+    "name": "Crave 2",
+    "closed": null,
+    "website": "https://www.crave.ca/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/e1qJ5Bp.png",
+      "w": 600,
+      "h": 88,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0181",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TMN 3",
+  "rowNames": [
+   "CA: TMN 3"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Crave3.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "Crave3.ca",
+    "name": "Crave 3",
+    "closed": null,
+    "website": "https://www.crave.ca/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/kOi0Adn.png",
+      "w": 1000,
+      "h": 145,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0182",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TORONTO MARLIES",
+  "rowNames": [
+   "CA: TORONTO MARLIES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0183",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TRACE AFRICA",
+  "rowNames": [
+   "CA FR: TRACE AFRICA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "TraceAfrica.fr@SD",
+    "names": [
+     "Trace Africa"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0184",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TRACE NAIJA",
+  "rowNames": [
+   "CA FR: TRACE NAIJA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "TraceNaija.fr@SD",
+    "names": [
+     "TRACE Naija"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0185",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TRACE TOCA",
+  "rowNames": [
+   "CA FR: TRACE TOCA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "TraceToca.fr@SD",
+    "names": [
+     "Trace Toca"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0186",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TRACE URBAN",
+  "rowNames": [
+   "CA FR: TRACE  URBAN",
+   "CA FR: TRACE URBAN"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "TraceUrban.fr@SD",
+    "names": [
+     "TRACE URBAN"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0187",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TUCSON ROADRUNNERS",
+  "rowNames": [
+   "CA: TUCSON ROADRUNNERS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0188",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TV ROGERS OTTAWA",
+  "rowNames": [
+   "CA FR: TV ROGERS OTTAWA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0189",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TVA ABITIBI",
+  "rowNames": [
+   "CA| TVA ABITIBI"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FRENCH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "TVAAbitibiTemiscamingue.ca",
+    "name": "TVA Abitibi-Temiscamingue",
+    "closed": null,
+    "website": "http://www.tvaabitibi.ca/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/t4QOexf.png",
+      "w": 129,
+      "h": 50,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0190",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TVA CARLETON SUR MER",
+  "rowNames": [
+   "CA| TVA CARLETON SUR MER"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FRENCH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0191",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TVA QUEST (R)",
+  "rowNames": [
+   "CA EN: TVA QUEST (R)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0192",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TVA RIMOUSKI",
+  "rowNames": [
+   "CA| TVA RIMOUSKI"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FRENCH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0193",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TVA RIVIERE DU LOUP",
+  "rowNames": [
+   "CA| TVA RIVIERE DU LOUP HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FRENCH"
+  ],
+  "providerHints": [
+   "TVA.ca",
+   "epg:TVA.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0194",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TVA TROIS-RIVIÈRES",
+  "rowNames": [
+   "CA| TVA TROIS-RIVIÈRES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FRENCH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0195",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TVI INTERNATIONAL",
+  "rowNames": [
+   "CA| TVI INTERNATIONAL"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0196",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TVO",
+  "rowNames": [
+   "CA: TVO",
+   "CA| TVO HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "TVO.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "CICADT.ca@SD",
+    "names": [
+     "TVO (TV Ontario)"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "TVO.ca",
+    "name": "TVO",
+    "closed": null,
+    "website": "https://tvo.me/",
+    "logos": [
+     {
+      "url": "https://static.wikia.nocookie.net/logopedia/images/2/28/TVOntario_2022.svg",
+      "w": 204,
+      "h": 102,
+      "fmt": "SVG",
+      "feed": null
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/TVO_logo.svg/960px-TVO_logo.svg.png",
+      "w": 960,
+      "h": 448,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0197",
+  "country": "CA",
+  "kind": "channel",
+  "key": "UNIVISION CANADA",
+  "rowNames": [
+   "CA| UNIVISION CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "UnivisionCanada.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "UnivisionCanada.ca",
+    "name": "Univision Canada",
+    "closed": null,
+    "website": "http://univision.ca/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/M23eyfv.png",
+      "w": 142,
+      "h": 143,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a0/Univision_Canada.png/960px-Univision_Canada.png",
+      "w": 960,
+      "h": 960,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0198",
+  "country": "CA",
+  "kind": "channel",
+  "key": "UTICA COMETS",
+  "rowNames": [
+   "CA: UTICA COMETS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0199",
+  "country": "CA",
+  "kind": "channel",
+  "key": "VANCOUVER ISLAND",
+  "rowNames": [
+   "CA| VANCOUVER ISLAND"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | LOCALS"
+  ],
+  "providerHints": [
+   "epg:ChekVancouverIsland.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "CHEK.ca@SD",
+    "names": [
+     "CHEK Vancouver Island, BC"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ }
+]

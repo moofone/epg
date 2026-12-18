@@ -1,0 +1,420 @@
+[
+ {
+  "brandID": "B0520",
+  "country": "US",
+  "kind": "channel",
+  "key": "CURIOUS GEORGE",
+  "rowNames": [
+   "US: CURIOUS GEORGE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0521",
+  "country": "US",
+  "kind": "channel",
+  "key": "CW 20 GREENSBORO HIGH POINT WINSTON-SALEM AREA",
+  "rowNames": [
+   "US: CW 20 HD GREENSBORO/HIGH POINT/WINSTON-SALEM AREA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0522",
+  "country": "US",
+  "kind": "channel",
+  "key": "CW PIX 11",
+  "rowNames": [
+   "US: CW PIX 11 HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0523",
+  "country": "US",
+  "kind": "channel",
+  "key": "CW TAMPA BAY",
+  "rowNames": [
+   "US: CW TAMPA BAY HD",
+   "US| CW TAMPA BAY HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "epg:WTOG.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0524",
+  "country": "US",
+  "kind": "channel",
+  "key": "DADS ARMY",
+  "rowNames": [
+   "US: DADS ARMY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0525",
+  "country": "US",
+  "kind": "channel",
+  "key": "DALLAS STARS",
+  "rowNames": [
+   "US: DALLAS STARS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0526",
+  "country": "US",
+  "kind": "channel",
+  "key": "DATELINE 24/7",
+  "rowNames": [
+   "US: DATELINE 24/7 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Dateline247.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "Dateline247.us",
+    "name": "Dateline 24/7",
+    "closed": null,
+    "website": "https://www.nbcnews.com/dateline",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/8mAJuut.png",
+      "w": 166,
+      "h": 74,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0527",
+  "country": "US",
+  "kind": "channel",
+  "key": "DEADLIEST CATCH",
+  "rowNames": [
+   "US: DEADLIEST CATCH 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0528",
+  "country": "US",
+  "kind": "channel",
+  "key": "DEADWOOD",
+  "rowNames": [
+   "US: DEADWOOD 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0529",
+  "country": "US",
+  "kind": "channel",
+  "key": "DEATH IN PARADISE",
+  "rowNames": [
+   "US: DEATH IN PARADISE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0530",
+  "country": "US",
+  "kind": "channel",
+  "key": "DEGRASSI HIGH",
+  "rowNames": [
+   "US: DEGRASSI HIGH 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0531",
+  "country": "US",
+  "kind": "channel",
+  "key": "DEREK",
+  "rowNames": [
+   "US: DEREK 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0532",
+  "country": "US",
+  "kind": "channel",
+  "key": "DETROIT RED WINGS",
+  "rowNames": [
+   "US: DETROIT RED WINGS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0533",
+  "country": "US",
+  "kind": "channel",
+  "key": "DETROIT SPORTSNET",
+  "rowNames": [
+   "US| DETROIT SPORTSNET"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0534",
+  "country": "US",
+  "kind": "channel",
+  "key": "DEXTER'S LABORATORY",
+  "rowNames": [
+   "US: DEXTER'S LABORATORY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0535",
+  "country": "US",
+  "kind": "channel",
+  "key": "DICK VAN DYKE SHOW",
+  "rowNames": [
+   "US: DICK VAN DYKE SHOW 4K",
+   "US: DICK VAN DYKE SHOW"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0536",
+  "country": "US",
+  "kind": "channel",
+  "key": "DIFF'RENT STROKES",
+  "rowNames": [
+   "US: DIFF'RENT STROKES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "DiffrentStrokesArnold.us",
+    "name": "Diff'rent Strokes Arnold",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/diffrent-strokes-ptv1",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/jkmouY3.png",
+      "w": 434,
+      "h": 202,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0537",
+  "country": "US",
+  "kind": "channel",
+  "key": "DINERS DRIVE-INS AND DIVES",
+  "rowNames": [
+   "US: DINERS DRIVE-INS AND DIVES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0538",
+  "country": "US",
+  "kind": "channel",
+  "key": "DINOSAURS",
+  "rowNames": [
+   "US: DINOSAURS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0539",
+  "country": "US",
+  "kind": "channel",
+  "key": "DISCOVERY TURBO",
+  "rowNames": [
+   "US| DISCOVERY TURBO"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "DiscoveryTurbo.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "DiscoveryTurboLatinAmerica.us@Brazil",
+    "names": [
+     "Discovery Turbo"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "DiscoveryTurboLatinAmerica.us@Panregional",
+    "names": [
+     "Discovery Turbo"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "DiscoveryTurbo.us",
+    "name": "Discovery Turbo",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/1920px-Discovery_Turbo_2025.svg.png",
+      "w": 1920,
+      "h": 645,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ }
+]

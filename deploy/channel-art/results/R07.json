@@ -1,0 +1,53 @@
+[
+ {
+  "brandID": "B1215",
+  "verdict": "no_logo_found",
+  "channelName": "FloSports",
+  "country": "US",
+  "wikidataQID": null,
+  "guideStationID": null,
+  "iptvOrgID": null,
+  "logoURL": null,
+  "logoPage": null,
+  "stagedFile": null,
+  "format": null,
+  "width": 0,
+  "height": 0,
+  "confidence": "low",
+  "notes": "Flo event feed; only the FloSports parent logo exists (shared by many events)"
+ },
+ {
+  "brandID": "B1216",
+  "verdict": "no_logo_found",
+  "channelName": "FloSports",
+  "country": "US",
+  "wikidataQID": null,
+  "guideStationID": null,
+  "iptvOrgID": null,
+  "logoURL": null,
+  "logoPage": null,
+  "stagedFile": null,
+  "format": null,
+  "width": 0,
+  "height": 0,
+  "confidence": "low",
+  "notes": "Flo event feed; only the FloSports parent logo exists (shared by many events)"
+ },
+ {
+  "brandID": "B1217",
+  "verdict": "no_logo_found",
+  "channelName": "FloSports",
+  "country": "US",
+  "wikidataQID": null,
+  "guideStationID": null,
+  "iptvOrgID": null,
+  "logoURL": null,
+  "logoPage": null,
+  "stagedFile": null,
+  "format": null,
+  "width": 0,
+  "height": 0,
+  "confidence": "low",
+  "notes": "Flo event feed; only the FloSports parent logo exists (shared by many events)"
+ }
+]

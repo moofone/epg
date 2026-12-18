@@ -1,0 +1,469 @@
+[
+ {
+  "brandID": "B0580",
+  "country": "US",
+  "kind": "channel",
+  "key": "FASHION ONE 3840P",
+  "rowNames": [
+   "US: FASHION ONE ᵁᴴᴰ 3840P"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0581",
+  "country": "US",
+  "kind": "channel",
+  "key": "FATHER DOWLING MYSTERIES",
+  "rowNames": [
+   "US: FATHER DOWLING MYSTERIES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0582",
+  "country": "US",
+  "kind": "channel",
+  "key": "FATHER TED",
+  "rowNames": [
+   "US: FATHER TED 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0583",
+  "country": "US",
+  "kind": "channel",
+  "key": "FEAR FACTOR",
+  "rowNames": [
+   "US: FEAR FACTOR 4K",
+   "US| FEAR FACTOR"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [
+   "FearFactor.us",
+   "epg:FearFactor.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "FearFactor.us@UK",
+    "names": [
+     "Fear Factor"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "FearFactor.us@US",
+    "names": [
+     "Fear Factor"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "FearFactor.us",
+    "name": "Fear Factor",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/fear-factor",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/CIYnLWz.png",
+      "w": 472,
+      "h": 100,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0584",
+  "country": "US",
+  "kind": "channel",
+  "key": "FETV",
+  "rowNames": [
+   "US: FETV",
+   "US: FETV HD",
+   "US| FETV"
+  ],
+  "rows": 3,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "FETV.us",
+   "epg:FamilyEntertainment.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FETV.us",
+    "name": "FETV",
+    "closed": null,
+    "website": "https://fetv.tv/contact/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Z9xclnE.png",
+      "w": 239,
+      "h": 89,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0585",
+  "country": "US",
+  "kind": "channel",
+  "key": "FIGHT NETWORK",
+  "rowNames": [
+   "US: FIGHT NETWORK HD",
+   "US| FIGHT NETWORK HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "epg:us.The Fight Network (United States) SDTV"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "FightNetwork.ca@SD",
+    "names": [
+     "Fight Network Canada"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "FightNetwork.ca",
+    "name": "Fight Network",
+    "closed": null,
+    "website": "https://www.fightnetwork.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/vlKPZHR.png",
+      "w": 462,
+      "h": 185,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0586",
+  "country": "US",
+  "kind": "channel",
+  "key": "FIREFLY",
+  "rowNames": [
+   "US: FIREFLY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0587",
+  "country": "US",
+  "kind": "channel",
+  "key": "FITE TV 24/7",
+  "rowNames": [
+   "US: FITE TV 24/7 ᴴᴰ",
+   "US: FITE TV 24/7 SD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0588",
+  "country": "US",
+  "kind": "channel",
+  "key": "Fite TV 24/7 (D)",
+  "rowNames": [
+   "US| Fite TV 24/7 HD (D)",
+   "US| Fite TV 24/7 SD (D)"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FITE TV PPV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0589",
+  "country": "US",
+  "kind": "channel",
+  "key": "FLORACING",
+  "rowNames": [
+   "US| FLORACING"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "FloRacing.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FloRacing.us",
+    "name": "FloRacing",
+    "closed": null,
+    "website": "https://flosports.tv/",
+    "logos": [
+     {
+      "url": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png",
+      "w": 547,
+      "h": 348,
+      "fmt": "PNG",
+      "feed": "HD"
+     },
+     {
+      "url": "https://a.jsrdn.com/hls/22883/floracing-247/logo_20231219_225054_24.png",
+      "w": 216,
+      "h": 24,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0590",
+  "country": "US",
+  "kind": "channel",
+  "key": "FLORIDA PANTHERS",
+  "rowNames": [
+   "US: FLORIDA PANTHERS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0591",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOOTBALLERS WIVES",
+  "rowNames": [
+   "US: FOOTBALLERS WIVES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0592",
+  "country": "US",
+  "kind": "channel",
+  "key": "FORGED IN FIRE",
+  "rowNames": [
+   "US: FORGED IN FIRE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0593",
+  "country": "US",
+  "kind": "channel",
+  "key": "FORMULA 1 CHANNEL (FM1TV)",
+  "rowNames": [
+   "US: FORMULA 1 CHANNEL (FM1TV) ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0594",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX 22 HATTIESBURG MS (c)",
+  "rowNames": [
+   "US| FOX 22 HATTIESBURG MS (c)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FOX NET"
+  ],
+  "providerHints": [
+   "epg:loc.FOX (WHPM) Meridian, MS"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0595",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTS COLLEGE ATLANTIC",
+  "rowNames": [
+   "US: FOX SPORTS COLLEGE ATLANTIC HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0596",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTS COLLEGE CENTRAL",
+  "rowNames": [
+   "US: FOX SPORTS COLLEGE CENTRAL HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0597",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTS COLLEGE PACIFIC",
+  "rowNames": [
+   "US: FOX SPORTS COLLEGE PACIFIC HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0598",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTS DEPORTES",
+  "rowNames": [
+   "US: FOX SPORTS DEPORTES "
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0599",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTS KANSAS CITY PL",
+  "rowNames": [
+   "US: FOX SPORTS KANSAS CITY PL HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

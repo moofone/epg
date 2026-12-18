@@ -1,0 +1,824 @@
+[
+ {
+  "brandID": "B0220",
+  "country": "US",
+  "kind": "channel",
+  "key": "3ABN",
+  "rowNames": [
+   "US| 3ABN"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | BIBLICAL | RELIGIOUS"
+  ],
+  "providerHints": [
+   "epg:3ABN.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "3ABNLatino.us@SD",
+    "names": [
+     "3ABN Latino"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "3ABNCanada.ca",
+    "name": "3ABN Canada",
+    "closed": null,
+    "website": "https://3abn.ca/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/U99CsEc.png",
+      "w": 505,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "3ABNEnglish.us",
+    "name": "3ABN English",
+    "closed": null,
+    "website": "https://3abn.org/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/16DMxP4.png",
+      "w": 510,
+      "h": 133,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/bgJQIyW.png",
+      "w": 512,
+      "h": 131,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/PbunWD0.png",
+      "w": 510,
+      "h": 133,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/3ABN_logo.svg/960px-3ABN_logo.svg.png",
+      "w": 960,
+      "h": 261,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "3ABNFrench.us",
+    "name": "3ABN French",
+    "closed": null,
+    "website": "https://www.3abnfrancais.org/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/B5gsM7m.png",
+      "w": 371,
+      "h": 115,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "3ABNInternational.us",
+    "name": "3ABN International",
+    "closed": null,
+    "website": "https://3abnplus.tv/programs/live-d6m99by540u?categoryId=48342",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/IecOZHR.png",
+      "w": 490,
+      "h": 114,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "3ABNKids.us",
+    "name": "3ABN Kids",
+    "closed": null,
+    "website": "https://3abnkids.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/z3npqO1.png",
+      "w": 500,
+      "h": 430,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "3ABNLatino.us",
+    "name": "3ABN Latino",
+    "closed": null,
+    "website": "https://3abnlatino.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/D580Km9.png",
+      "w": 512,
+      "h": 78,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/ONsAt3Z.png",
+      "w": 512,
+      "h": 79,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/Ugb4AFo.png",
+      "w": 499,
+      "h": 184,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "3ABNPraiseHimMusicNetwork.us",
+    "name": "3ABN Praise Him Music Network",
+    "closed": null,
+    "website": "https://www.3abnpraisehim.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/iBcqT8L.png",
+      "w": 512,
+      "h": 356,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "3ABNProclaimNetwork.us",
+    "name": "3ABN Proclaim! Network",
+    "closed": null,
+    "website": "https://3abnplus.tv/programs/live-wdte__35mhy",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/K9ah20m.png",
+      "w": 632,
+      "h": 225,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/zUMUNhe.png",
+      "w": 499,
+      "h": 180,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0221",
+  "country": "US",
+  "kind": "channel",
+  "key": "3ABN DARE TO DREAM NETWORK",
+  "rowNames": [
+   "US| 3ABN DARE TO DREAM NETWORK"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | BIBLICAL | RELIGIOUS"
+  ],
+  "providerHints": [
+   "epg:3ABN.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0222",
+  "country": "US",
+  "kind": "channel",
+  "key": "3ABN INTERNATIONAL NETWORK",
+  "rowNames": [
+   "US| 3ABN INTERNATIONAL NETWORK"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | BIBLICAL | RELIGIOUS"
+  ],
+  "providerHints": [
+   "epg:3ABN.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0223",
+  "country": "US",
+  "kind": "channel",
+  "key": "3ABN KIDS NETWORK",
+  "rowNames": [
+   "US: 3ABN KIDS NETWORK",
+   "US| 3ABN KIDS NETWORK"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | KIDS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0224",
+  "country": "US",
+  "kind": "channel",
+  "key": "3ABN PRAISE HIM MUSIC NETWORK",
+  "rowNames": [
+   "US| 3ABN PRAISE HIM MUSIC NETWORK"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | BIBLICAL | RELIGIOUS"
+  ],
+  "providerHints": [
+   "3ABNPraiseHimMusicNetwork.us",
+   "epg:3ABN.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "3ABNPraiseHimMusicNetwork.us",
+    "name": "3ABN Praise Him Music Network",
+    "closed": null,
+    "website": "https://www.3abnpraisehim.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/iBcqT8L.png",
+      "w": 512,
+      "h": 356,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0225",
+  "country": "US",
+  "kind": "channel",
+  "key": "3ABN PROCLAIM! NETWORK",
+  "rowNames": [
+   "US| 3ABN PROCLAIM! NETWORK"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | BIBLICAL | RELIGIOUS"
+  ],
+  "providerHints": [
+   "3ABNProclaimNetwork.us",
+   "epg:3ABN.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "3ABNProclaimNetwork.us",
+    "name": "3ABN Proclaim! Network",
+    "closed": null,
+    "website": "https://3abnplus.tv/programs/live-wdte__35mhy",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/K9ah20m.png",
+      "w": 632,
+      "h": 225,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/zUMUNhe.png",
+      "w": 499,
+      "h": 180,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0226",
+  "country": "US",
+  "kind": "channel",
+  "key": "3RD ROCK",
+  "rowNames": [
+   "US: 3RD ROCK 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0227",
+  "country": "US",
+  "kind": "channel",
+  "key": "60 DAYS IN",
+  "rowNames": [
+   "US: 60 DAYS IN 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "60DaysInbyAE.us",
+    "name": "60 Days In by A&E",
+    "closed": null,
+    "website": "https://www.aetv.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b0/60_Days_In_Title_Image.jpg/250px-60_Days_In_Title_Image.jpg",
+      "w": 250,
+      "h": 164,
+      "fmt": "JPEG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0228",
+  "country": "US",
+  "kind": "channel",
+  "key": "69 NEWS (WFMZ) PHILADELPHIA",
+  "rowNames": [
+   "US| 69 NEWS (WFMZ) PHILADELPHIA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0229",
+  "country": "US",
+  "kind": "channel",
+  "key": "7NEWS BOSTON (WHDH)",
+  "rowNames": [
+   "US: 7NEWS BOSTON (WHDH) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0230",
+  "country": "US",
+  "kind": "channel",
+  "key": "7TH HEAVEN",
+  "rowNames": [
+   "US: 7TH HEAVEN 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0231",
+  "country": "US",
+  "kind": "channel",
+  "key": "8 SIMPLE RULES",
+  "rowNames": [
+   "US: 8 SIMPLE RULES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0232",
+  "country": "US",
+  "kind": "channel",
+  "key": "90210",
+  "rowNames": [
+   "US: 90210 4K",
+   "US| 90210"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [
+   "epg:90210.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "BeverlyHills90210.us@Germany",
+    "names": [
+     "Beverly Hills 90210"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BeverlyHills90210.us",
+    "name": "Beverly Hills 90210",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/90210/details",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/td3d1F8.png",
+      "w": 244,
+      "h": 244,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/5f4d83e0a382c00007bc02e7/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/5f4d83e0a382c00007bc02e7/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0233",
+  "country": "US",
+  "kind": "channel",
+  "key": "A DIFFERENT WORLD",
+  "rowNames": [
+   "US: A DIFFERENT WORLD 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0234",
+  "country": "US",
+  "kind": "channel",
+  "key": "A HAUNTING",
+  "rowNames": [
+   "US: A HAUNTING 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0235",
+  "country": "US",
+  "kind": "channel",
+  "key": "A WEALTH OF ENTERTAINMENT (AWE)",
+  "rowNames": [
+   "US: A WEALTH OF ENTERTAINMENT (AWE)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0236",
+  "country": "US",
+  "kind": "channel",
+  "key": "A-Z CLASSIC FLIX",
+  "rowNames": [
+   "US| A-Z CLASSIC FLIX"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0237",
+  "country": "US",
+  "kind": "channel",
+  "key": "ABC 33/40 [BIRMINGHAM]",
+  "rowNames": [
+   "US: ABC 33/40 HD [BIRMINGHAM]"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0238",
+  "country": "US",
+  "kind": "channel",
+  "key": "ABC GOOD MORNING AMERICA",
+  "rowNames": [
+   "US: ABC GOOD MORNING AMERICA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0239",
+  "country": "US",
+  "kind": "channel",
+  "key": "ABC NEWS",
+  "rowNames": [
+   "US: ABC NEWS",
+   "US: ABC NEWS HD",
+   "US| ABC NEWS"
+  ],
+  "rows": 4,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "ABCNewsLive.us",
+   "epg:ABCNewsLive.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "ABCNewsLive.us@SD",
+    "names": [
+     "ABC News Live"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "ABCNewsLive.us",
+    "name": "ABC News Live",
+    "closed": null,
+    "website": "https://abcnews.go.com/Live",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+      "w": 960,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ABCNewsLive1.us",
+    "name": "ABC News Live 1",
+    "closed": null,
+    "website": "https://abcnews.go.com/Live",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+      "w": 960,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ABCNewsLive10.us",
+    "name": "ABC News Live 10",
+    "closed": null,
+    "website": "https://abcnews.go.com/Live",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+      "w": 960,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ABCNewsLive2.us",
+    "name": "ABC News Live 2",
+    "closed": null,
+    "website": "https://abcnews.go.com/Live",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+      "w": 960,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ABCNewsLive3.us",
+    "name": "ABC News Live 3",
+    "closed": null,
+    "website": "https://abcnews.go.com/Live",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+      "w": 960,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ABCNewsLive4.us",
+    "name": "ABC News Live 4",
+    "closed": null,
+    "website": "https://abcnews.go.com/Live",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+      "w": 960,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ABCNewsLive5.us",
+    "name": "ABC News Live 5",
+    "closed": null,
+    "website": "https://abcnews.go.com/Live",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+      "w": 960,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ABCNewsLive6.us",
+    "name": "ABC News Live 6",
+    "closed": null,
+    "website": "https://abcnews.go.com/Live",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+      "w": 960,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ABCNewsLive7.us",
+    "name": "ABC News Live 7",
+    "closed": null,
+    "website": "https://abcnews.go.com/Live",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+      "w": 960,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ABCNewsLive8.us",
+    "name": "ABC News Live 8",
+    "closed": null,
+    "website": "https://abcnews.go.com/Live",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+      "w": 960,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "ABCNewsLive9.us",
+    "name": "ABC News Live 9",
+    "closed": null,
+    "website": "https://abcnews.go.com/Live",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+      "w": 960,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ }
+]

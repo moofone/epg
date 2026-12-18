@@ -1,0 +1,380 @@
+[
+ {
+  "brandID": "B1200",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 392) | [Volleyball|2025 Lee University vs Mississippi College Women`s] (2025-11-01 15:00:35)",
+  "rowNames": [
+   "US (Flo 392) | [Volleyball|2025 Lee University vs Mississippi College _ Women`s] (2025-11-01 15:00:35)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1201",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 393) | [Volleyball|2025 Worcester State vs Curry College Women`s] (2025-11-01 15:00:40)",
+  "rowNames": [
+   "US (Flo 393) | [Volleyball|2025 Worcester State vs Curry College _ Women`s] (2025-11-01 15:00:40)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1202",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 394) | [Volleyball|2025 Brandeis vs Salve Regina Women`s] (2025-11-01 15:00:45)",
+  "rowNames": [
+   "US (Flo 394) | [Volleyball|2025 Brandeis vs Salve Regina _ Women`s] (2025-11-01 15:00:45)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1203",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 395) | [FC|2025 Smith College vs Coast Guard Academy Women`s] (2025-11-01 15:00:50)",
+  "rowNames": [
+   "US (Flo 395) | [FC|2025 Smith College vs Coast Guard Academy _ Women`s] (2025-11-01 15:00:50)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1204",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 396) | [FC|2025 Salve Regina vs WPI Men`s] (2025-11-01 15:00:55)",
+  "rowNames": [
+   "US (Flo 396) | [FC|2025 Salve Regina vs WPI _ Men`s] (2025-11-01 15:00:55)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1205",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 397) | [FC|2025 Wingate vs Emory & Henry Women`s] (2025-11-01 15:01:00)",
+  "rowNames": [
+   "US (Flo 397) | [FC|2025 Wingate vs Emory & Henry _ Women`s] (2025-11-01 15:01:00)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1206",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 398) | [Football|2025 Lenoir Rhyne vs Wingate] (2025-11-01 15:01:05)",
+  "rowNames": [
+   "US (Flo 398) | [Football|2025 Lenoir_Rhyne vs Wingate] (2025-11-01 15:01:05)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1207",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 399) | [Volleyball|2025 Otterbein vs Case Western Reserve Women`s] (2025-11-01 15:01:10)",
+  "rowNames": [
+   "US (Flo 399) | [Volleyball|2025 Otterbein vs Case Western Reserve _ Women`s] (2025-11-01 15:01:10)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1208",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 400) | [Volleyball|2025 West Texas A&M vs Angelo State Women`s] (2025-11-01 15:01:15)",
+  "rowNames": [
+   "US (Flo 400) | [Volleyball|2025 West Texas A&M vs Angelo State _ Women`s] (2025-11-01 15:01:15)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1209",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 481) | [Hockey|2025 Sherbrooke Phoenix vs Chicoutimi Sagueneens Home] (2025-11-01 16:02:30)",
+  "rowNames": [
+   "US (Flo 481) | [Hockey|2025 Sherbrooke Phoenix vs Chicoutimi Sagueneens Home] (2025-11-01 16:02:30)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1210",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 771) | [Hockey|2025 Powell River Kings vs Chilliwack Chiefs Away] (2025-11-01 21:02:00)",
+  "rowNames": [
+   "US (Flo 771) | [Hockey|2025 Powell River Kings vs Chilliwack Chiefs Away] (2025-11-01 21:02:00)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1211",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 772) | [Hockey|2025 Salmon Arm Silverbacks vs Prince George Spruce Kings Home] (2025-11-01 21:02:05)",
+  "rowNames": [
+   "US (Flo 772) | [Hockey|2025 Salmon Arm Silverbacks vs Prince George Spruce Kings Home] (2025-11-01 21:02:05)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1212",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 773) | [Hockey|2025 Salmon Arm Silverbacks vs Prince George Spruce Kings Away] (2025-11-01 21:02:10)",
+  "rowNames": [
+   "US (Flo 773) | [Hockey|2025 Salmon Arm Silverbacks vs Prince George Spruce Kings Away] (2025-11-01 21:02:10)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1213",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 774) | [Hockey|2025 Cowichan Valley Capitals vs Victoria Grizzlies Home] (2025-11-01 21:02:15)",
+  "rowNames": [
+   "US (Flo 774) | [Hockey|2025 Cowichan Valley Capitals vs Victoria Grizzlies Home] (2025-11-01 21:02:15)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1214",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 775) | [Hockey|2025 Cowichan Valley Capitals vs Victoria Grizzlies Away] (2025-11-01 21:02:20)",
+  "rowNames": [
+   "US (Flo 775) | [Hockey|2025 Cowichan Valley Capitals vs Victoria Grizzlies Away] (2025-11-01 21:02:20)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1215",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 776) | [Hockey|2025 Central Plains Capitals U18 AAA vs Southwest Cougars U18 AAA] (2025-11-01 21:02:25)",
+  "rowNames": [
+   "US (Flo 776) | [Hockey|2025 Central Plains Capitals U18 AAA vs Southwest Cougars U18 AAA] (2025-11-01 21:02:25)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1216",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 777) | [Hockey|2025 Blackfalds Bulldogs vs Okotoks Oilers Home] (2025-11-01 21:05:00)",
+  "rowNames": [
+   "US (Flo 777) | [Hockey|2025 Blackfalds Bulldogs vs Okotoks Oilers Home] (2025-11-01 21:05:00)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1217",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 778) | [Hockey|2025 Blackfalds Bulldogs vs Okotoks Oilers Away] (2025-11-01 21:05:05)",
+  "rowNames": [
+   "US (Flo 778) | [Hockey|2025 Blackfalds Bulldogs vs Okotoks Oilers Away] (2025-11-01 21:05:05)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1218",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 779) | [Hockey|2025 Tahoe Knight Monsters vs Idaho Steelheads Home] (2025-11-01 21:10:00)",
+  "rowNames": [
+   "US (Flo 779) | [Hockey|2025 Tahoe Knight Monsters vs Idaho Steelheads Home] (2025-11-01 21:10:00)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1219",
+  "country": "US",
+  "kind": "event",
+  "key": "US (Flo 780) | [Hockey|2025 Tahoe Knight Monsters vs Idaho Steelheads Away] (2025-11-01 21:10:05)",
+  "rowNames": [
+   "US (Flo 780) | [Hockey|2025 Tahoe Knight Monsters vs Idaho Steelheads Away] (2025-11-01 21:10:05)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | FLO NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

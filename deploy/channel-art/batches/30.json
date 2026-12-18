@@ -1,0 +1,495 @@
+[
+ {
+  "brandID": "B0600",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTS NETBASE",
+  "rowNames": [
+   "US: FOX SPORTS NETBASE HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0601",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTS PRIME TICKET",
+  "rowNames": [
+   "US: FOX SPORTS PRIME TICKET HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0602",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTS SOCCER",
+  "rowNames": [
+   "US: FOX SPORTS SOCCER HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0603",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTS SOUTHWEST PL",
+  "rowNames": [
+   "US: FOX SPORTS SOUTHWEST PL HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0604",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTS SPORTSTIME OHIO",
+  "rowNames": [
+   "US: FOX SPORTS SPORTSTIME OHIO HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0605",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTS YES",
+  "rowNames": [
+   "US: FOX SPORTS YES HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0606",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTS YES NETWORK",
+  "rowNames": [
+   "US: FOX SPORTS YES NETWORK HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0607",
+  "country": "US",
+  "kind": "channel",
+  "key": "FOX SPORTSTIME OHIO",
+  "rowNames": [
+   "US: FOX SPORTSTIME OHIO HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0608",
+  "country": "US",
+  "kind": "channel",
+  "key": "FRAGGLE ROCK",
+  "rowNames": [
+   "US: FRAGGLE ROCK 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0609",
+  "country": "US",
+  "kind": "channel",
+  "key": "FRASIER",
+  "rowNames": [
+   "US: FRASIER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Frasier.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "Frasier.us",
+    "name": "Frasier",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/frasier-ca/details",
+    "logos": [
+     {
+      "url": "https://images.pluto.tv/channels/62f4f90e39183b000769f12b/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62f4f90e39183b000769f12b/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0610",
+  "country": "US",
+  "kind": "channel",
+  "key": "FREE SPEECH TV",
+  "rowNames": [
+   "US| FREE SPEECH TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "FreeSpeechTV.us",
+   "epg:FreeSpeech.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FreeSpeechTV.us",
+    "name": "Free Speech TV",
+    "closed": null,
+    "website": "https://freespeech.org/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Qq6heRq.png",
+      "w": 190,
+      "h": 153,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0611",
+  "country": "US",
+  "kind": "channel",
+  "key": "FRIENDS",
+  "rowNames": [
+   "US: FRIENDS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "GarfieldandFriends.us@US",
+    "names": [
+     "Garfield and Friends"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "RyanandFriends.us@SD",
+    "names": [
+     "Ryan and Friends"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "GarfieldandFriends.us",
+    "name": "Garfield and Friends",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/garfield-and-friends",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/evzfe9C.png",
+      "w": 436,
+      "h": 140,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "LucasFriends.us",
+    "name": "Lucas & Friends",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.postimg.cc/cLft65S5/Dmin-CTnq-400x400.jpg",
+      "w": 400,
+      "h": 400,
+      "fmt": "JPEG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "RyanandFriends.us",
+    "name": "Ryan and Friends",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/ryan-and-friends",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/jcIprmt.png",
+      "w": 512,
+      "h": 63,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0612",
+  "country": "US",
+  "kind": "channel",
+  "key": "FUBO SPORTS 1",
+  "rowNames": [
+   "US: FUBO SPORTS 1 HD",
+   "US| FUBO SPORTS 1 HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0613",
+  "country": "US",
+  "kind": "channel",
+  "key": "FUBO SPORTS 2",
+  "rowNames": [
+   "US: FUBO SPORTS 2 HD",
+   "US| FUBO SPORTS 2 HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0614",
+  "country": "US",
+  "kind": "channel",
+  "key": "FUBO SPORTS 3",
+  "rowNames": [
+   "US: FUBO SPORTS 3 HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0615",
+  "country": "US",
+  "kind": "channel",
+  "key": "FUBO SPORTS 4",
+  "rowNames": [
+   "US: FUBO SPORTS 4 HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0616",
+  "country": "US",
+  "kind": "channel",
+  "key": "FUBO SPORTS 5",
+  "rowNames": [
+   "US: FUBO SPORTS 5 HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0617",
+  "country": "US",
+  "kind": "channel",
+  "key": "FUL HOUSE",
+  "rowNames": [
+   "US: FUL HOUSE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0618",
+  "country": "US",
+  "kind": "channel",
+  "key": "FUSE MUSIC",
+  "rowNames": [
+   "US: FUSE MUSIC HD",
+   "US| FUSE MUSIC HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "FM.us",
+   "epg:us.FM"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "FM.us",
+    "name": "FM",
+    "closed": null,
+    "website": "https://www.fm.tv/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Fuse_Music.svg/250px-Fuse_Music.svg.png",
+      "w": 250,
+      "h": 160,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0619",
+  "country": "US",
+  "kind": "channel",
+  "key": "FX MOVIES",
+  "rowNames": [
+   "US: FX MOVIES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "FXM.us@East",
+    "names": [
+     "FX Movies"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "FXMLatinAmerica.us@SD",
+    "names": [
+     "FX Movies"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ }
+]

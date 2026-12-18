@@ -1,0 +1,342 @@
+[
+ {
+  "brandID": "B0960",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Pucca",
+  "rowNames": [
+   "US: ONEPLAY Pucca ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0961",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - Rambo",
+  "rowNames": [
+   "US: ONEPLAY - Rambo ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0962",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ROMANCE",
+  "rowNames": [
+   "US: ONEPLAY ROMANCE ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0963",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - Saw",
+  "rowNames": [
+   "US: ONEPLAY - Saw ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0964",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - Scream",
+  "rowNames": [
+   "US: ONEPLAY - Scream ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0965",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY SharkDog",
+  "rowNames": [
+   "US: ONEPLAY SharkDog ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0966",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Shaun The Sheep",
+  "rowNames": [
+   "US: ONEPLAY Shaun The Sheep ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0967",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Sonic",
+  "rowNames": [
+   "US: ONEPLAY Sonic ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0968",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - SpiderMan",
+  "rowNames": [
+   "US: ONEPLAY - SpiderMan ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0969",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Spidey",
+  "rowNames": [
+   "US: ONEPLAY Spidey ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0970",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY SpongeBob",
+  "rowNames": [
+   "US: ONEPLAY SpongeBob ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0971",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - Star Wars",
+  "rowNames": [
+   "US: ONEPLAY - Star Wars ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0972",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY SuperWings",
+  "rowNames": [
+   "US: ONEPLAY SuperWings ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0973",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - The Dark Knight",
+  "rowNames": [
+   "US: ONEPLAY - The Dark Knight ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0974",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - The Expendables",
+  "rowNames": [
+   "US: ONEPLAY - The Expendables ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0975",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - The Twilight",
+  "rowNames": [
+   "US: ONEPLAY - The Twilight ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0976",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY THRILLER",
+  "rowNames": [
+   "US: ONEPLAY THRILLER ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0977",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Tom&Jerry",
+  "rowNames": [
+   "US: ONEPLAY Tom&Jerry ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0978",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - Transformers",
+  "rowNames": [
+   "US: ONEPLAY - Transformers ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0979",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Vlad&Niki",
+  "rowNames": [
+   "US: ONEPLAY Vlad&Niki ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

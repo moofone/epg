@@ -1,0 +1,342 @@
+[
+ {
+  "brandID": "B0880",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 18",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 18 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0881",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 19",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 19 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0882",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 2",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 2 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0883",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 20",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 20 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0884",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 3",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 3 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0885",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 4",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 4 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0886",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 5",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 5 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0887",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 6",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 6 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0888",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 7",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 7 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0889",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 8",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 8 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0890",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE 9",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE 9 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0891",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ADVENTURE info",
+  "rowNames": [
+   "US: ONEPLAY ADVENTURE info ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0892",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Alvinn Chipmunks",
+  "rowNames": [
+   "US: ONEPLAY Alvinn Chipmunks ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0893",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Angry Birds",
+  "rowNames": [
+   "US: ONEPLAY Angry Birds ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0894",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY AngryBirds Blue",
+  "rowNames": [
+   "US: ONEPLAY AngryBirds Blue ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0895",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ANIME 1",
+  "rowNames": [
+   "US: ONEPLAY ANIME 1 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0896",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ANIME 10",
+  "rowNames": [
+   "US: ONEPLAY ANIME 10 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0897",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ANIME 11",
+  "rowNames": [
+   "US: ONEPLAY ANIME 11 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0898",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ANIME 12",
+  "rowNames": [
+   "US: ONEPLAY ANIME 12 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0899",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY ANIME 2",
+  "rowNames": [
+   "US: ONEPLAY ANIME 2 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

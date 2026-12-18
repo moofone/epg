@@ -1,0 +1,644 @@
+[
+ {
+  "brandID": "B1020",
+  "country": "US",
+  "kind": "channel",
+  "key": "REVOLT",
+  "rowNames": [
+   "US: REVOLT HD",
+   "US| REVOLT HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "Revolt.us",
+   "epg:Revolt.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "Revolt.us@SD",
+    "names": [
+     "Revolt TV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "Revolt.us",
+    "name": "Revolt",
+    "closed": null,
+    "website": "https://revolt.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/eaYnGpH.png",
+      "w": 246,
+      "h": 57,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1021",
+  "country": "US",
+  "kind": "channel",
+  "key": "RICK AND MORTY",
+  "rowNames": [
+   "US: RICK AND MORTY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "AdultSwimRickandMorty.us",
+    "name": "Adult Swim Rick and Morty",
+    "closed": null,
+    "website": "https://www.adultswim.com/videos/rick-and-morty",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/uPV5CT1.png",
+      "w": 512,
+      "h": 190,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1022",
+  "country": "US",
+  "kind": "channel",
+  "key": "RISING DAMP",
+  "rowNames": [
+   "US: RISING DAMP 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1023",
+  "country": "US",
+  "kind": "channel",
+  "key": "ROOT SPORTS",
+  "rowNames": [
+   "US: ROOT SPORTS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "RootSportsNorthwest.us",
+    "name": "Root Sports Northwest",
+    "closed": "2025-12-31",
+    "website": "http://northwest.rootsports.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8b/Root_Sports_logo.svg/960px-Root_Sports_logo.svg.png",
+      "w": 960,
+      "h": 383,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "RootSportsNorthwestAlternate.us",
+    "name": "Root Sports Northwest Alternate",
+    "closed": null,
+    "website": "http://northwest.rootsports.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/qjNGD6v.png",
+      "w": 128,
+      "h": 56,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "RootSportsNorthwestPlus.us",
+    "name": "Root Sports Northwest Plus",
+    "closed": null,
+    "website": "http://northwest.rootsports.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/iRzlhJl.png",
+      "w": 128,
+      "h": 56,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "RootSportsNorthwestSeattle.us",
+    "name": "Root Sports Northwest Seattle",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/glmhLnK.png",
+      "w": 100,
+      "h": 40,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1024",
+  "country": "US",
+  "kind": "channel",
+  "key": "ROSEANNE",
+  "rowNames": [
+   "US: ROSEANNE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1025",
+  "country": "US",
+  "kind": "channel",
+  "key": "RT DOCUMENTARY",
+  "rowNames": [
+   "US: RT DOCUMENTARY HD",
+   "US| RT DOCUMENTARY HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1026",
+  "country": "US",
+  "kind": "channel",
+  "key": "RT NEWS",
+  "rowNames": [
+   "US: RT NEWS HD",
+   "US| RT NEWS HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:US-RT America"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1027",
+  "country": "US",
+  "kind": "channel",
+  "key": "RUGRATS",
+  "rowNames": [
+   "US: RUGRATS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Rugrats.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "Rugrats.us@Spain",
+    "names": [
+     "Rugrats"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "Rugrats.us",
+    "name": "Rugrats",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/rugrats-crecidos/details",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/l5XmvM1.png",
+      "w": 402,
+      "h": 234,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/5ea7215005d66d0007e8128a/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/5ea7215005d66d0007e8128a/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1028",
+  "country": "US",
+  "kind": "channel",
+  "key": "SAN JOSE SHARKS",
+  "rowNames": [
+   "US: SAN JOSE SHARKS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1029",
+  "country": "US",
+  "kind": "channel",
+  "key": "SANFORD AND SON",
+  "rowNames": [
+   "US: SANFORD AND SON 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1030",
+  "country": "US",
+  "kind": "channel",
+  "key": "SAVED BY THE BELL",
+  "rowNames": [
+   "US: SAVED BY THE BELL 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1031",
+  "country": "US",
+  "kind": "channel",
+  "key": "SBC FRESNO (KGPE)",
+  "rowNames": [
+   "US: SBC FRESNO (KGPE)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1032",
+  "country": "US",
+  "kind": "channel",
+  "key": "SCOOBY DOO AND SCRAPPY DOO",
+  "rowNames": [
+   "US: SCOOBY DOO AND SCRAPPY DOO 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1033",
+  "country": "US",
+  "kind": "channel",
+  "key": "SCORPION",
+  "rowNames": [
+   "US: SCORPION 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1034",
+  "country": "US",
+  "kind": "channel",
+  "key": "SCREAM QUEENS",
+  "rowNames": [
+   "US: SCREAM QUEENS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1035",
+  "country": "US",
+  "kind": "channel",
+  "key": "SCREENPIX",
+  "rowNames": [
+   "US: SCREENPIX HD",
+   "US| SCREENPIX HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [
+   "ScreenPix.us",
+   "epg:ScreenPix.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ScreenPix.us",
+    "name": "ScreenPix",
+    "closed": null,
+    "website": "http://epix.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/OCuoHeG.png",
+      "w": 3200,
+      "h": 2400,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1036",
+  "country": "US",
+  "kind": "channel",
+  "key": "SCREENPIX ACTION",
+  "rowNames": [
+   "US: SCREENPIX ACTION HD",
+   "US| SCREENPIX ACTION HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [
+   "ScreenPixAction.us",
+   "epg:ScreenPixAction.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ScreenPixAction.us",
+    "name": "ScreenPix Action",
+    "closed": null,
+    "website": "http://epix.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Ch48icp.png",
+      "w": 280,
+      "h": 136,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1037",
+  "country": "US",
+  "kind": "channel",
+  "key": "SCREENPIX VOICES",
+  "rowNames": [
+   "US: SCREENPIX VOICES HD",
+   "US| SCREENPIX VOICES HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [
+   "ScreenPixVoices.us",
+   "epg:ScreenPixVoices.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ScreenPixVoices.us",
+    "name": "ScreenPix Voices",
+    "closed": null,
+    "website": "http://epix.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/49EtpDA.png",
+      "w": 1000,
+      "h": 450,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1038",
+  "country": "US",
+  "kind": "channel",
+  "key": "SCREENPIX WESTERNS",
+  "rowNames": [
+   "US| SCREENPIX WESTERNS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [
+   "ScreenPixWesterns.us",
+   "epg:ScreenPixWestern.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ScreenPixWesterns.us",
+    "name": "ScreenPix Westerns",
+    "closed": null,
+    "website": "http://epix.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/q5gMRXw.png",
+      "w": 512,
+      "h": 221,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1039",
+  "country": "US",
+  "kind": "channel",
+  "key": "SCRIPPS NEWS",
+  "rowNames": [
+   "US: SCRIPPS NEWS ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "ScrippsNews.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "Newsy.us@SD",
+    "names": [
+     "Scripps News"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "ScrippsNews.us@SD",
+    "names": [
+     "Scripps News"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "ScrippsNews.us",
+    "name": "Scripps News",
+    "closed": null,
+    "website": "https://scrippsnews.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/UfN6aAi.png",
+      "w": 396,
+      "h": 177,
+      "fmt": "PNG",
+      "feed": "KBSI"
+     },
+     {
+      "url": "https://cms.scrippsnetworks.com/wp-content/uploads/2022/12/sn_logo@500.png",
+      "w": 500,
+      "h": 224,
+      "fmt": "PNG",
+      "feed": "KSQA"
+     },
+     {
+      "url": "https://i.imgur.com/W0Jvi5o.png",
+      "w": 512,
+      "h": 229,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr726Qfd2cz1T7Kw0-5x2RYbAkJu7KFCEADLmrRx9KinUvIIUe9E-SdYGz56EU1uJREfE&usqp=CAU",
+      "w": 180,
+      "h": 180,
+      "fmt": "JPEG",
+      "feed": "WLFG"
+     }
+    ]
+   }
+  ]
+ }
+]

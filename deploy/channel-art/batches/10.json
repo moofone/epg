@@ -1,0 +1,519 @@
+[
+ {
+  "brandID": "B0200",
+  "country": "CA",
+  "kind": "channel",
+  "key": "VRAK TV",
+  "rowNames": [
+   "CA: VRAK TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0201",
+  "country": "CA",
+  "kind": "channel",
+  "key": "VTM",
+  "rowNames": [
+   "CA: VTM"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0202",
+  "country": "CA",
+  "kind": "channel",
+  "key": "VU! TELE A LA CARTE 1",
+  "rowNames": [
+   "CA FR: VU! TELE A LA CARTE 1 HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0203",
+  "country": "CA",
+  "kind": "channel",
+  "key": "VU! TELE A LA CARTE 2",
+  "rowNames": [
+   "CA FR: VU! TELE A LA CARTE 2 HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0204",
+  "country": "CA",
+  "kind": "channel",
+  "key": "WEATHER NETWORK",
+  "rowNames": [
+   "CA EN: WEATHER NETWORK",
+   "CA EN: WEATHER NETWORK HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "TheWeatherNetwork.ca@SD",
+    "names": [
+     "Weather Network DV",
+     "Weather Network"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "AlabamaWeatherNetwork.us",
+    "name": "Alabama Weather Network",
+    "closed": null,
+    "website": "https://alabamaweathernetwork.com/",
+    "logos": []
+   },
+   {
+    "id": "TheWeatherNetwork.ca",
+    "name": "The Weather Network",
+    "closed": null,
+    "website": "https://www.theweathernetwork.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/V6ZUwUY.png",
+      "w": 511,
+      "h": 121,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0205",
+  "country": "CA",
+  "kind": "channel",
+  "key": "WFN",
+  "rowNames": [
+   "CA: WFN"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "WorldFishingNetwork.us",
+    "name": "World Fishing Network",
+    "closed": null,
+    "website": "https://www.worldfishingnetwork.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/2llPsSV.png",
+      "w": 144,
+      "h": 120,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0206",
+  "country": "CA",
+  "kind": "channel",
+  "key": "WGN",
+  "rowNames": [
+   "CA: WGN"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "WGNDT1.us@SD",
+    "names": [
+     "WGN TV 9"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "WGNHD.us",
+    "name": "WGN-HD",
+    "closed": null,
+    "website": "https://wgntv.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/sy2K2Kk.png",
+      "w": 510,
+      "h": 163,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "WGNTV91.us",
+    "name": "WGN-TV 9.1",
+    "closed": null,
+    "website": "https://wgntv.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/gvHrpnf.png",
+      "w": 510,
+      "h": 163,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0207",
+  "country": "CA",
+  "kind": "channel",
+  "key": "WGN CA",
+  "rowNames": [
+   "CA| WGN HD CA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:ca.WGN Canada"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0208",
+  "country": "CA",
+  "kind": "channel",
+  "key": "WOWTV",
+  "rowNames": [
+   "CA| WOWTV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "WOWtv.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "WOWtv.ca",
+    "name": "WOWtv",
+    "closed": null,
+    "website": null,
+    "logos": []
+   }
+  ]
+ },
+ {
+  "brandID": "B0209",
+  "country": "CA",
+  "kind": "channel",
+  "key": "WSBK",
+  "rowNames": [
+   "CA: WSBK",
+   "CA| WSBK HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:ca.WSBK (TV-38) Boston HD"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "WSBKTV381.us@HD",
+    "names": [
+     "WSBK"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "WSBKTV381.us",
+    "name": "WSBK-TV 38.1",
+    "closed": null,
+    "website": "https://boston.cbslocal.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/WSBK-TV_2015_logo.svg/960px-WSBK-TV_2015_logo.svg.png",
+      "w": 960,
+      "h": 739,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0210",
+  "country": "CA",
+  "kind": "channel",
+  "key": "YES BURLINGTON",
+  "rowNames": [
+   "CA| YES BURLINGTON HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:ca.Yes TV (CITS) Burlington, ON"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0211",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ZEE BOLLYWOOD CANADA",
+  "rowNames": [
+   "CA| ZEE BOLLYWOOD CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "epg:ZeeTV.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0212",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ZEE CINEMA",
+  "rowNames": [
+   "CA| ZEE CINEMA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "epg:ZeeCinema.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0213",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ZEE TAMIL",
+  "rowNames": [
+   "CA| ZEE TAMIL"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "epg:ZeeTV.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0214",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ZOOM CANADA",
+  "rowNames": [
+   "CA| ZOOM CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0215",
+  "country": "US",
+  "kind": "channel",
+  "key": "2 BROKE GIRLS",
+  "rowNames": [
+   "US: 2 BROKE GIRLS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0216",
+  "country": "US",
+  "kind": "channel",
+  "key": "20THCENTURYFOX",
+  "rowNames": [
+   "US: IT| 20THCENTURYFOX 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0217",
+  "country": "US",
+  "kind": "channel",
+  "key": "21 JUMP STREET",
+  "rowNames": [
+   "US: 21 JUMP STREET 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "21JumpStreet.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "21JumpStreet.us",
+    "name": "21 Jump Street",
+    "closed": null,
+    "website": "https://www.radialentertainment.com/21-jump-street",
+    "logos": [
+     {
+      "url": "https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",
+      "w": 1500,
+      "h": 1000,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/df/21_Jump_Street.png/250px-21_Jump_Street.png",
+      "w": 250,
+      "h": 158,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0218",
+  "country": "US",
+  "kind": "channel",
+  "key": "24 HOURS IN POLICE CUSTODY",
+  "rowNames": [
+   "US: 24 HOURS IN POLICE CUSTODY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0219",
+  "country": "US",
+  "kind": "channel",
+  "key": "30 ROCK",
+  "rowNames": [
+   "US: 30 ROCK 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

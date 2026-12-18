@@ -1,0 +1,490 @@
+[
+ {
+  "brandID": "B1120",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE NANNY",
+  "rowNames": [
+   "US: THE NANNY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "TheNanny.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "TheNanny.us",
+    "name": "The Nanny",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/the-nanny-gb",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/1caOriu.png",
+      "w": 512,
+      "h": 276,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1121",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE OFFICE",
+  "rowNames": [
+   "US: THE OFFICE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1122",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE PINK PANTHER",
+  "rowNames": [
+   "US: THE PINK PANTHER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "ThePinkPanther.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ThePinkPanther.us",
+    "name": "The Pink Panther",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://provider-static.plex.tv/epg/cms/production/3c31975b-e818-4f3b-bbe2-7e433a07d5f0/PinkPanther_logo_dark_-_Carl_HoffeldercolorwhittexteREX.png",
+      "w": 1500,
+      "h": 1000,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1123",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE PJS",
+  "rowNames": [
+   "US: THE PJS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1124",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE RANCH",
+  "rowNames": [
+   "US: THE RANCH 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1125",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE SIMPSONS",
+  "rowNames": [
+   "US: THE SIMPSONS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1126",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE SIX MILLIO DOLLAR MAN",
+  "rowNames": [
+   "US: THE SIX MILLIO  DOLLAR MAN 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1127",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE SMURFS",
+  "rowNames": [
+   "US: THE SMURFS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1128",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE SPOT 66 (WXPX) TARMA",
+  "rowNames": [
+   "US: THE SPOT 66 (WXPX) TARMA HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1129",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE STEVE HARVEY",
+  "rowNames": [
+   "US: THE STEVE HARVEY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1130",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE THREE STOOGES",
+  "rowNames": [
+   "US: THE THREE STOOGES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1131",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE TOM AND JERRY SHOW",
+  "rowNames": [
+   "US: THE TOM AND JERRY SHOW 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1132",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE TRANSPORTER",
+  "rowNames": [
+   "US: THE TRANSPORTER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1133",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE VICTORY CHANNEL",
+  "rowNames": [
+   "US:  THE VICTORY CHANNEL HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1134",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE WALKING DEAD",
+  "rowNames": [
+   "US: THE WALKING DEAD 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "TheWalkingDeadUniverse.us@SD",
+    "names": [
+     "The Walking Dead Universe"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "TheWalkingDeadenEspanol.us@SD",
+    "names": [
+     "The Walking Dead Espanol"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "TheWalkingDeadUniverse.us",
+    "name": "The Walking Dead Universe",
+    "closed": null,
+    "website": "https://watch.plex.tv/live-tv/channel/the-walking-dead-universe-2",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/IwJ5Pnc.png",
+      "w": 466,
+      "h": 512,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "TheWalkingDeadenEspanol.us",
+    "name": "The Walking Dead en Espanol",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/the-walking-dead-en-espanol",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/h17lAxc.png",
+      "w": 480,
+      "h": 168,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1135",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE WALTONS",
+  "rowNames": [
+   "US: THE WALTONS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1136",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE WONDER YEARS",
+  "rowNames": [
+   "US: THE WONDER YEARS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1137",
+  "country": "US",
+  "kind": "channel",
+  "key": "THIS OLD HOUSE",
+  "rowNames": [
+   "US: THIS OLD HOUSE ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "ThisOldHouse.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "ThisOldHouse.us@SD",
+    "names": [
+     "This Old House"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "ThisOldHouse.us",
+    "name": "This Old House",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/this-old-house",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/nrVLyE6.png",
+      "w": 486,
+      "h": 106,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1138",
+  "country": "US",
+  "kind": "channel",
+  "key": "THREE'S COMPANY",
+  "rowNames": [
+   "US: THREE'S COMPANY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "ThreesCompany.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "ThreesCompany.us@SD",
+    "names": [
+     "Three's Company"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "ThreesCompany.us",
+    "name": "Three's Company",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/threes-company",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/5bTwwpD.png",
+      "w": 478,
+      "h": 177,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/64ca723a2bc49300081a8966/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/64ca723a2bc49300081a8966/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1139",
+  "country": "US",
+  "kind": "channel",
+  "key": "THUNDERCATS",
+  "rowNames": [
+   "US: THUNDERCATS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

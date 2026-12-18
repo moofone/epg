@@ -1,0 +1,499 @@
+[
+ {
+  "brandID": "B0380",
+  "country": "US",
+  "kind": "channel",
+  "key": "BUFFALO SABRES",
+  "rowNames": [
+   "US: BUFFALO SABRES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0381",
+  "country": "US",
+  "kind": "channel",
+  "key": "BUFFY THE VAMPIRE SLAYER",
+  "rowNames": [
+   "US: BUFFY THE VAMPIRE SLAYER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0382",
+  "country": "US",
+  "kind": "channel",
+  "key": "BURN NOTICE",
+  "rowNames": [
+   "US: BURN NOTICE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0383",
+  "country": "US",
+  "kind": "channel",
+  "key": "C HOLLYWOOD PREMIERE 10",
+  "rowNames": [
+   "US: C HOLLYWOOD PREMIERE 10 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0384",
+  "country": "US",
+  "kind": "channel",
+  "key": "CALGARY FLAMES",
+  "rowNames": [
+   "US: CALGARY FLAMES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0385",
+  "country": "US",
+  "kind": "channel",
+  "key": "CALL THE MIDWIFE",
+  "rowNames": [
+   "US: CALL THE MIDWIFE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0386",
+  "country": "US",
+  "kind": "channel",
+  "key": "CAPTAIN PLANET AND THE PLANETEERS",
+  "rowNames": [
+   "US: CAPTAIN PLANET AND THE PLANETEERS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0387",
+  "country": "US",
+  "kind": "channel",
+  "key": "CAROLINA HURRICANES",
+  "rowNames": [
+   "US: CAROLINA HURRICANES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0388",
+  "country": "US",
+  "kind": "channel",
+  "key": "CATCHY COMEDY",
+  "rowNames": [
+   "US: CATCHY COMEDY HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "CatchyComedy.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "CatchyComedy.us",
+    "name": "Catchy Comedy",
+    "closed": null,
+    "website": "http://catchycomedy.com/",
+    "logos": [
+     {
+      "url": "https://d229kpbsb5jevy.cloudfront.net/teleup/320/280/content/common/channel/logos/pdgmyd.png",
+      "w": 320,
+      "h": 107,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.postimg.cc/X77vrqN9/Catchy-Comedy-logo-svg.png",
+      "w": 800,
+      "h": 800,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://static.wikia.nocookie.net/logopedia/images/0/08/Catchy_Comedy_2023_wordmark.svg/revision/latest/scale-to-width-down/250?cb=20240802181759",
+      "w": 250,
+      "h": 123,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://static.wikia.nocookie.net/logopedia/images/c/c2/Catchy_Comedy_screenbug.png/revision/latest/scale-to-width-down/250?cb=20240421171309",
+      "w": 250,
+      "h": 250,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0389",
+  "country": "US",
+  "kind": "channel",
+  "key": "CBS SPORTS GALAZO NETWORK",
+  "rowNames": [
+   "US: CBS SPORTS GALAZO NETWORK 4K",
+   "US| CBS SPORTS GALAZO NETWORK HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "epg:CBSSportsGolazo.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0390",
+  "country": "US",
+  "kind": "channel",
+  "key": "CBS SPORTS NETWORK",
+  "rowNames": [
+   "US: CBS SPORTS NETWORK HD",
+   "US| CBS SPORTS NETWORK HD"
+  ],
+  "rows": 5,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "epg:US-CBS Sports Network USA"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "CBSSportsNetworkUSA.us@SD",
+    "names": [
+     "CBS Sports Network USA HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "CBSSportsNetworkCanada.ca",
+    "name": "CBS Sports Network Canada",
+    "closed": null,
+    "website": "http://www.cbssportsnetwork.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/LgboQOj.png",
+      "w": 100,
+      "h": 26,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "CBSSportsNetworkUSA.us",
+    "name": "CBS Sports Network USA",
+    "closed": null,
+    "website": "http://www.cbssportsnetwork.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/A8CnA8g.png",
+      "w": 238,
+      "h": 62,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0391",
+  "country": "US",
+  "kind": "channel",
+  "key": "CBS SPORTS USA",
+  "rowNames": [
+   "US: CBS SPORTS USA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0392",
+  "country": "US",
+  "kind": "channel",
+  "key": "CBS WLNY",
+  "rowNames": [
+   "US: CBS WLNY HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0393",
+  "country": "US",
+  "kind": "channel",
+  "key": "CBSN Miami (D)",
+  "rowNames": [
+   "US: CBSN Miami (D) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0394",
+  "country": "US",
+  "kind": "channel",
+  "key": "CENTURIONS",
+  "rowNames": [
+   "US: CENTURIONS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0395",
+  "country": "US",
+  "kind": "channel",
+  "key": "CHAPPELLE'S SHOW",
+  "rowNames": [
+   "US: CHAPPELLE'S SHOW 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0396",
+  "country": "US",
+  "kind": "channel",
+  "key": "CHARMED",
+  "rowNames": [
+   "US: CHARMED 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0397",
+  "country": "US",
+  "kind": "channel",
+  "key": "CHEDDAR BUSINESS",
+  "rowNames": [
+   "US: CHEDDAR BUSINESS HD",
+   "US| CHEDDAR BUSINESS HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "CheddarBusiness.us",
+   "epg:CheddarBusiness.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "CheddarBusiness.us",
+    "name": "Cheddar Business",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://dn721901.ca.archive.org/0/items/cheddar-business/cheddar%20business.png",
+      "w": 201,
+      "h": 200,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0398",
+  "country": "US",
+  "kind": "channel",
+  "key": "CHEERS",
+  "rowNames": [
+   "US: CHEERS 4K",
+   "US| CHEERS"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [
+   "Cheers.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "Cheers.us@Germany",
+    "names": [
+     "Cheers"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "Cheers.us",
+    "name": "Cheers",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/cheers-ca/details",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/xIlF92v.png",
+      "w": 468,
+      "h": 181,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62bdb7f0db2eb30007376d4d/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/62bdb7f0db2eb30007376d4d/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0399",
+  "country": "US",
+  "kind": "channel",
+  "key": "CHICAGO BLACKHAWKS",
+  "rowNames": [
+   "US: CHICAGO BLACKHAWKS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

@@ -1,0 +1,480 @@
+[
+ {
+  "brandID": "B0260",
+  "country": "US",
+  "kind": "channel",
+  "key": "ANGELS BROADCAST TELEVISION (ABTV)",
+  "rowNames": [
+   "US: ANGELS BROADCAST TELEVISION (ABTV) ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0261",
+  "country": "US",
+  "kind": "channel",
+  "key": "ANIMAL KINGDOM",
+  "rowNames": [
+   "US: ANIMAL KINGDOM 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0262",
+  "country": "US",
+  "kind": "channel",
+  "key": "ANNE WITH AN E",
+  "rowNames": [
+   "US: ANNE WITH AN E ᴿᴬᵂ",
+   "US: ANNE WITH AN E 4K",
+   "US| ANNE WITH AN E ᴿᴬᵂ"
+  ],
+  "rows": 3,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NETFLIX ON AIR RAW 60FPS",
+   "NETFLIX ON AIR"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0263",
+  "country": "US",
+  "kind": "channel",
+  "key": "ANTENA 3 INTERNACIONAL",
+  "rowNames": [
+   "US: ANTENA 3 INTERNACIONAL"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0264",
+  "country": "US",
+  "kind": "channel",
+  "key": "ARCHER",
+  "rowNames": [
+   "US: ARCHER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0265",
+  "country": "US",
+  "kind": "channel",
+  "key": "ARE YOU AFRAID OF THE DARK",
+  "rowNames": [
+   "US: ARE YOU AFRAID OF THE DARK 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0266",
+  "country": "US",
+  "kind": "channel",
+  "key": "ARIZONA COYOTES",
+  "rowNames": [
+   "US: ARIZONA COYOTES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0267",
+  "country": "US",
+  "kind": "channel",
+  "key": "ARRESTED DEVELOPMENT",
+  "rowNames": [
+   "US: ARRESTED DEVELOPMENT 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0268",
+  "country": "US",
+  "kind": "channel",
+  "key": "ARROW",
+  "rowNames": [
+   "US: ARROW 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0269",
+  "country": "US",
+  "kind": "channel",
+  "key": "ASPIRE",
+  "rowNames": [
+   "US: ASPIRE HD",
+   "US| ASPIRE HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "Aspire.us",
+   "epg:AspireTV.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "Aspire.us",
+    "name": "Aspire",
+    "closed": null,
+    "website": "https://aspire.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/TOM5qO6.png",
+      "w": 454,
+      "h": 182,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Aspire_tv.png/960px-Aspire_tv.png",
+      "w": 960,
+      "h": 382,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0270",
+  "country": "US",
+  "kind": "channel",
+  "key": "AT&T SPORTSNET PITTSBURGH",
+  "rowNames": [
+   "US: AT&T SPORTSNET PITTSBURGH HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "ATTSportsNetPittsburgh.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATTSportsNetPittsburgh.us",
+    "name": "AT&T SportsNet Pittsburgh",
+    "closed": "2023-12-31",
+    "website": "http://pittsburgh-attsn.att.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/3VcEarY.png",
+      "w": 512,
+      "h": 109,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0271",
+  "country": "US",
+  "kind": "channel",
+  "key": "AT&T SPORTSNET ROCKY MOUNTAIN",
+  "rowNames": [
+   "US: AT&T SPORTSNET ROCKY MOUNTAIN HD",
+   "US| AT&T SPORTSNET ROCKY MOUNTAIN HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATTSportsNetRockyMountain.us",
+    "name": "AT&T SportsNet Rocky Mountain",
+    "closed": "2023-12-31",
+    "website": "http://rockymountain-attsn.att.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/4/47/Logo_for_AT%26T_SportsNet.svg/960px-Logo_for_AT%26T_SportsNet.svg.png",
+      "w": 960,
+      "h": 208,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0272",
+  "country": "US",
+  "kind": "channel",
+  "key": "AT&T SPORTSNET SOUTHWEST",
+  "rowNames": [
+   "US: AT&T SPORTSNET SOUTHWEST HD",
+   "US| AT&T SPORTSNET SOUTHWEST HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "ATTSportsNetSouthwest.us",
+   "epg:ATTSportsNetHouston.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATTSportsNetSouthwest.us",
+    "name": "AT&T SportsNet Southwest",
+    "closed": "2023-10-02",
+    "website": "http://southwest-attsn.att.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/4/47/Logo_for_AT%26T_SportsNet.svg/960px-Logo_for_AT%26T_SportsNet.svg.png",
+      "w": 960,
+      "h": 208,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0273",
+  "country": "US",
+  "kind": "channel",
+  "key": "AVATA THE LAST AIRBENDER",
+  "rowNames": [
+   "US: AVATA THE LAST AIRBENDER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0274",
+  "country": "US",
+  "kind": "channel",
+  "key": "AWE",
+  "rowNames": [
+   "US: AWE HD",
+   "US| AWE HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "AWE.us",
+   "epg:AWealthofEntertainment.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "AWE.us",
+    "name": "AWE",
+    "closed": null,
+    "website": "https://www.awetv.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/OjpCtGj.png",
+      "w": 250,
+      "h": 97,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0275",
+  "country": "US",
+  "kind": "channel",
+  "key": "AXS TV NOW",
+  "rowNames": [
+   "US: AXS TV NOW"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "AXSTVNOW.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "AXSTVNOW.us",
+    "name": "AXS TV NOW",
+    "closed": null,
+    "website": "https://www.axs.tv/channel/axs-tv-now-concerts-documentaries-xumo/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/lYa793q.png",
+      "w": 512,
+      "h": 286,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0276",
+  "country": "US",
+  "kind": "channel",
+  "key": "B R MAX SPORTS EVENTS 1",
+  "rowNames": [
+   "US: B/R MAX SPORTS EVENTS 1 ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0277",
+  "country": "US",
+  "kind": "channel",
+  "key": "B R MAX SPORTS EVENTS 10",
+  "rowNames": [
+   "US: B/R MAX SPORTS EVENTS 10 ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0278",
+  "country": "US",
+  "kind": "channel",
+  "key": "B R MAX SPORTS EVENTS 11",
+  "rowNames": [
+   "US: B/R MAX SPORTS EVENTS 11 ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0279",
+  "country": "US",
+  "kind": "channel",
+  "key": "B R MAX SPORTS EVENTS 12",
+  "rowNames": [
+   "US: B/R MAX SPORTS EVENTS 12 ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

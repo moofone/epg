@@ -1,0 +1,581 @@
+[
+ {
+  "brandID": "B0160",
+  "country": "CA",
+  "kind": "channel",
+  "key": "SAN FRANCISCO: UNIVISION 14 KDTV-DT",
+  "rowNames": [
+   "CA: SAN FRANCISCO: UNIVISION 14 KDTV-DT ᴿᴬᵂ",
+   "CA| SAN FRANCISCO| UNIVISION 14 KDTV-DT"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | LATIN UNIVISION"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0161",
+  "country": "CA",
+  "kind": "channel",
+  "key": "SAN JOSE BARRACUDA",
+  "rowNames": [
+   "CA: SAN JOSE BARRACUDA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0162",
+  "country": "CA",
+  "kind": "channel",
+  "key": "SANTA BARBARA: UNIMÁS 35 KTSB-CD",
+  "rowNames": [
+   "CA: SANTA BARBARA: UNIMÁS 35 KTSB-CD ᴿᴬᵂ",
+   "CA| SANTA BARBARA| UNIMÁS 35 KTSB-CD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | LATIN UNIMAS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0163",
+  "country": "CA",
+  "kind": "channel",
+  "key": "SHOPPING",
+  "rowNames": [
+   "CA: SHOPPING"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "HSN.us@East",
+    "names": [
+     "HSN - Home Shopping Network"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "TSC.ca@SD",
+    "names": [
+     "The Shopping Channel"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "GemShoppingNetwork.us",
+    "name": "Gem Shopping Network",
+    "closed": null,
+    "website": "https://www.gemshopping.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/WlHEpAu.png",
+      "w": 100,
+      "h": 50,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "HorseShoppingChannel.us",
+    "name": "Horse Shopping Channel",
+    "closed": null,
+    "website": "https://horseshoppingchanneltexas.com/contact-us/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/ZNjtOdZ.png",
+      "w": 244,
+      "h": 80,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "TSC.ca",
+    "name": "TSC",
+    "closed": null,
+    "website": "https://www.tsc.ca/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/TSC_logo.svg/960px-TSC_logo.svg.png",
+      "w": 960,
+      "h": 924,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0164",
+  "country": "CA",
+  "kind": "channel",
+  "key": "SONY AATH",
+  "rowNames": [
+   "CA| SONY AATH"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "epg:SonyAATH.in"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNSonyAath.ca",
+    "name": "ATN Sony Aath",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-sony-aath",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/jMCYnrb.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0165",
+  "country": "CA",
+  "kind": "channel",
+  "key": "SPIKE TV PARAMOUNT",
+  "rowNames": [
+   "CA: SPIKE TV / PARAMOUNT"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0166",
+  "country": "CA",
+  "kind": "channel",
+  "key": "SPORTSN ET WORLD EXTRA 4",
+  "rowNames": [
+   "CA: SPORTSN ET WORLD EXTRA 4 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0167",
+  "country": "CA",
+  "kind": "channel",
+  "key": "SPRINGFIELD THUNDERBIRDS",
+  "rowNames": [
+   "CA: SPRINGFIELD THUNDERBIRDS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0168",
+  "country": "CA",
+  "kind": "channel",
+  "key": "SYRACUSE CRUNCH",
+  "rowNames": [
+   "CA: SYRACUSE CRUNCH"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0169",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TELEMAG",
+  "rowNames": [
+   "CA| TELEMAG"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FRENCH"
+  ],
+  "providerHints": [
+   "TeleMagQuebec.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0170",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TELEMAGINO",
+  "rowNames": [
+   "CA: TELEMAGINO",
+   "CA FR: TELEMAGINO",
+   "CA FR: TELEMAGINO HD"
+  ],
+  "rows": 3,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Telemagino.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "Telemagino.ca@SD",
+    "names": [
+     "Télémagino"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "Telemagino.ca",
+    "name": "Telemagino",
+    "closed": "2025-10-22",
+    "website": "http://www.telemagino.ca/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/UZhWqI9.png",
+      "w": 510,
+      "h": 239,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0171",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TEMOIN",
+  "rowNames": [
+   "CA| TEMOIN HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FRENCH"
+  ],
+  "providerHints": [
+   "Temoin.ca",
+   "epg:Moicie.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "Temoin.ca",
+    "name": "Temoin",
+    "closed": null,
+    "website": "https://www.qub.ca/tvaplus/temoin",
+    "logos": []
+   }
+  ]
+ },
+ {
+  "brandID": "B0172",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TEXAS STARS",
+  "rowNames": [
+   "CA: TEXAS STARS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0173",
+  "country": "CA",
+  "kind": "channel",
+  "key": "THE AFRICA CHANNEL",
+  "rowNames": [
+   "CA| THE AFRICA CHANNEL"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "TheAfricaChannel.us",
+    "name": "The Africa Channel",
+    "closed": null,
+    "website": "https://theafricachannel.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/TAC_LOGO_13_black.jpg/960px-TAC_LOGO_13_black.jpg",
+      "w": 960,
+      "h": 435,
+      "fmt": "JPEG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0174",
+  "country": "CA",
+  "kind": "channel",
+  "key": "THE FIGHT NETWORK",
+  "rowNames": [
+   "CA EN: THE FIGHT NETWORK HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0175",
+  "country": "CA",
+  "kind": "channel",
+  "key": "THE NEWS FORUM",
+  "rowNames": [
+   "CA| THE NEWS FORUM"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "TheNewsForum.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "TheNewsForum.ca",
+    "name": "The News Forum",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/hhqqiqg.png",
+      "w": 512,
+      "h": 161,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0176",
+  "country": "CA",
+  "kind": "channel",
+  "key": "THE WEATHER CHANNEL",
+  "rowNames": [
+   "CA| THE WEATHER CHANNEL"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "TheWeatherChannel.us@SD",
+    "names": [
+     "The Weather Channel HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "TheWeatherChannel.us",
+    "name": "The Weather Channel",
+    "closed": null,
+    "website": "https://weather.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/PIaNjfa.png",
+      "w": 512,
+      "h": 512,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "W14DKD144.us",
+    "name": "W14DK-D 14.4",
+    "closed": null,
+    "website": "https://tvdelmarva.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/61Xshgx.png",
+      "w": 451,
+      "h": 338,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0177",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TIVI 5",
+  "rowNames": [
+   "CA FR: TIVI 5"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0178",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TLC CANADA",
+  "rowNames": [
+   "CA: TLC CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0179",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TMN 1",
+  "rowNames": [
+   "CA: TMN 1"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Crave1.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "Crave1.ca",
+    "name": "Crave 1",
+    "closed": null,
+    "website": "https://www.crave.ca/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/ZkRQ0r1.png",
+      "w": 100,
+      "h": 14,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ }
+]

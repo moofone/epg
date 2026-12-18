@@ -1,0 +1,406 @@
+[
+ {
+  "brandID": "B1100",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE BLAZE",
+  "rowNames": [
+   "US| THE BLAZE HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1101",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE CAROL BURNETT SHOW",
+  "rowNames": [
+   "US| THE CAROL BURNETT SHOW"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [
+   "TheCarolBurnettShow.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "TheCarolBurnettShow.us@SD",
+    "names": [
+     "The Carol Burnett Show"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "TheCarolBurnettShow.us",
+    "name": "The Carol Burnett Show",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/the-carol-burnett-show",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/1a03FlX.png",
+      "w": 484,
+      "h": 150,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/gFHKCbZ.png",
+      "w": 484,
+      "h": 150,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1102",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE COSBY SHOW",
+  "rowNames": [
+   "US: THE COSBY SHOW 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1103",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE DUKES OF HAZZARD",
+  "rowNames": [
+   "US: THE DUKES OF HAZZARD 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1104",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE FILM DETECTIVE",
+  "rowNames": [
+   "US| THE FILM DETECTIVE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | MOVIES NET"
+  ],
+  "providerHints": [
+   "TheFilmDetective.us",
+   "epg:TFD.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "TheFilmDetective.us",
+    "name": "The Film Detective",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/yfOwmsP.png",
+      "w": 512,
+      "h": 305,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B1105",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE FLINTSTONES",
+  "rowNames": [
+   "US: THE FLINTSTONES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1106",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE GOODIES",
+  "rowNames": [
+   "US: THE GOODIES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1107",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE GRAND TOUR",
+  "rowNames": [
+   "US: THE GRAND TOUR 4K",
+   "US: THE GRAND TOUR ᴿᴬᵂ",
+   "US| THE GRAND TOUR ᴿᴬᵂ"
+  ],
+  "rows": 3,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "24/7 PRIME VIDEO",
+   "ENGLISH US | 24/7 PRIME VIDEO RAW 60Fps"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1108",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE INCREDIBLE HULK",
+  "rowNames": [
+   "US: THE INCREDIBLE HULK 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1109",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE KING OF QUEENS",
+  "rowNames": [
+   "US: THE KING OF QUEENS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1110",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE MASK ANIMATED",
+  "rowNames": [
+   "US: THE MASK ANIMATED 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1111",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE MASTERS - AMEN CORNER (FIRST ROUND)",
+  "rowNames": [
+   "US: THE MASTERS - AMEN CORNER (FIRST ROUND)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1112",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE MASTERS - CBS COVERAGE",
+  "rowNames": [
+   "US: THE MASTERS - CBS COVERAGE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1113",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE MASTERS - FEATURED GROUPS (FIRST ROUND)",
+  "rowNames": [
+   "US: THE MASTERS - FEATURED GROUPS (FIRST ROUND)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1114",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE MASTERS - HOLES 15 & 16 (FIRST ROUND)",
+  "rowNames": [
+   "US: THE MASTERS - HOLES 15 & 16 (FIRST ROUND)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1115",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE MASTERS - HOLES 4, 5 & 6 (FIRST ROUND)",
+  "rowNames": [
+   "US: THE MASTERS - HOLES 4, 5 & 6 (FIRST ROUND)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1116",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE MASTERS - SKY GOLF",
+  "rowNames": [
+   "US: THE MASTERS - SKY GOLF"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1117",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE MASTERS - SKY NEW ZEALAND",
+  "rowNames": [
+   "US: THE MASTERS - SKY NEW ZEALAND"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1118",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE MOD SQUAD",
+  "rowNames": [
+   "US: THE MOD SQUAD 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B1119",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE MUNSTERS",
+  "rowNames": [
+   "US: THE MUNSTERS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

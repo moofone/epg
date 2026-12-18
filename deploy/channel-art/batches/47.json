@@ -1,0 +1,342 @@
+[
+ {
+  "brandID": "B0940",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY MARVEL 2",
+  "rowNames": [
+   "US: ONEPLAY MARVEL 2 ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0941",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Masha&Bear",
+  "rowNames": [
+   "US: ONEPLAY Masha&Bear ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0942",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Mickey Mouse",
+  "rowNames": [
+   "US: ONEPLAY Mickey Mouse ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0943",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY MightyLittleBheem",
+  "rowNames": [
+   "US: ONEPLAY MightyLittleBheem ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0944",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - MissionImpossible",
+  "rowNames": [
+   "US: ONEPLAY - MissionImpossible ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0945",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY MrBean",
+  "rowNames": [
+   "US: ONEPLAY MrBean ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0946",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Nastya",
+  "rowNames": [
+   "US: ONEPLAY Nastya ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0947",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - Ocean's",
+  "rowNames": [
+   "US: ONEPLAY - Ocean's ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0948",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Oddbods",
+  "rowNames": [
+   "US: ONEPLAY Oddbods ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0949",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Oggy",
+  "rowNames": [
+   "US: ONEPLAY Oggy ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0950",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Omar&Hana",
+  "rowNames": [
+   "US: ONEPLAY Omar&Hana ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0951",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Paw Patrol",
+  "rowNames": [
+   "US: ONEPLAY Paw Patrol ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0952",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Peppa Pig",
+  "rowNames": [
+   "US: ONEPLAY Peppa Pig ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0953",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Pets",
+  "rowNames": [
+   "US: ONEPLAY Pets ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0954",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Pink Panther",
+  "rowNames": [
+   "US: ONEPLAY Pink Panther ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0955",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - PiratesCaribbean",
+  "rowNames": [
+   "US: ONEPLAY - PiratesCaribbean ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0956",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Pj Masks",
+  "rowNames": [
+   "US: ONEPLAY Pj Masks ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0957",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY - Planet of Apes",
+  "rowNames": [
+   "US: ONEPLAY - Planet of Apes ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0958",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY PREMIERE",
+  "rowNames": [
+   "US: ONEPLAY PREMIERE ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0959",
+  "country": "US",
+  "kind": "channel",
+  "key": "ONEPLAY Prophet Stories",
+  "rowNames": [
+   "US: ONEPLAY Prophet Stories ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

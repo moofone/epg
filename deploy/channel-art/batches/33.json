@@ -1,0 +1,553 @@
+[
+ {
+  "brandID": "B0660",
+  "country": "US",
+  "kind": "channel",
+  "key": "HELL ON WHEELS",
+  "rowNames": [
+   "US: HELL ON WHEELS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0661",
+  "country": "US",
+  "kind": "channel",
+  "key": "HELLS KITCHEN",
+  "rowNames": [
+   "US: HELLS KITCHEN 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "HellsKitchen.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0662",
+  "country": "US",
+  "kind": "channel",
+  "key": "HENRY DANGER",
+  "rowNames": [
+   "US: HENRY DANGER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0663",
+  "country": "US",
+  "kind": "channel",
+  "key": "HERCULES",
+  "rowNames": [
+   "US: HERCULES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0664",
+  "country": "US",
+  "kind": "channel",
+  "key": "HEROES & ICONS",
+  "rowNames": [
+   "US: HEROES & ICONS",
+   "US| HEROES & ICONS"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "HeroesIcons.us",
+   "epg:HeroesAndIconsTV.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "HeroesIcons.us",
+    "name": "Heroes & Icons",
+    "closed": null,
+    "website": "https://www.handitv.com/",
+    "logos": [
+     {
+      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIqZ2UZBiPh7xI3EVuhY-66GDadiq_TC-0hqKbC-6zCUbfG_IFvDvL_ZeBPGFMMYutpcE&usqp=CAU",
+      "w": 220,
+      "h": 143,
+      "fmt": "JPEG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/S2zlGZK.png",
+      "w": 400,
+      "h": 204,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://sc.dish.com/shared/images/station-logos/HERIC.png",
+      "w": 0,
+      "h": 0,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://static-us-east-2-fastly-a.www.philo.com/images/channel_logos/HRICNST/large_white.png?auto=webp&ver=1&auto=webp&ver=1&width=200",
+      "w": 200,
+      "h": 199,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0665",
+  "country": "US",
+  "kind": "channel",
+  "key": "HI-DE-HI!",
+  "rowNames": [
+   "US: HI-DE-HI! 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0666",
+  "country": "US",
+  "kind": "channel",
+  "key": "HILL STREET BLUES",
+  "rowNames": [
+   "US: HILL STREET BLUES 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0667",
+  "country": "US",
+  "kind": "channel",
+  "key": "HOGANS HEROS",
+  "rowNames": [
+   "US: HOGANS HEROS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0668",
+  "country": "US",
+  "kind": "channel",
+  "key": "HOME IMPROVEMENT",
+  "rowNames": [
+   "US: HOME IMPROVEMENT 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0669",
+  "country": "US",
+  "kind": "channel",
+  "key": "HOPE CHANNEL",
+  "rowNames": [
+   "US: HOPE CHANNEL",
+   "US| HOPE CHANNEL"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:HopeChannel.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "HopeChannelNorthAmerica.us@SD",
+    "names": [
+     "Hope Channel"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "HopeChannelCanada.ca",
+    "name": "Hope Channel Canada",
+    "closed": null,
+    "website": "https://hopetv.ca/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/AIDFtGr.png",
+      "w": 512,
+      "h": 147,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "HopeChannelInterAmerica.us",
+    "name": "Hope Channel Inter-America",
+    "closed": null,
+    "website": "https://www.hopechannelinteramerica.org/espanol/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/wzvgAch.png",
+      "w": 512,
+      "h": 137,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "HopeChannelInterAmericaEnglish.us",
+    "name": "Hope Channel Inter-America English",
+    "closed": null,
+    "website": "https://en.hopechannelinteramerica.org/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/wzvgAch.png",
+      "w": 512,
+      "h": 137,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "HopeChannelInternational.us",
+    "name": "Hope Channel International",
+    "closed": null,
+    "website": "https://www.hopetv.org/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/PNihgl2.png",
+      "w": 512,
+      "h": 455,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "HopeChannelNorthAmerica.us",
+    "name": "Hope Channel North America",
+    "closed": null,
+    "website": "https://www.hopetv.org/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/2qXqajS.png",
+      "w": 512,
+      "h": 137,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0670",
+  "country": "US",
+  "kind": "channel",
+  "key": "HOUSE OF CARDS",
+  "rowNames": [
+   "US: HOUSE OF CARDS ᴿᴬᵂ",
+   "US: HOUSE OF CARDS 4K",
+   "US| HOUSE OF CARDS ᴿᴬᵂ"
+  ],
+  "rows": 3,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NETFLIX ON AIR RAW 60FPS",
+   "NETFLIX ON AIR"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0671",
+  "country": "US",
+  "kind": "channel",
+  "key": "HOW I MET YOUR MOTHER",
+  "rowNames": [
+   "US: HOW I MET YOUR MOTHER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0672",
+  "country": "US",
+  "kind": "channel",
+  "key": "HUNT CHANNEL",
+  "rowNames": [
+   "US| HUNT CHANNEL"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "HuntChannel.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "HuntChannel.us",
+    "name": "Hunt Channel",
+    "closed": null,
+    "website": "https://www.huntchannel.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/uhEn9SF.png",
+      "w": 199,
+      "h": 121,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0673",
+  "country": "US",
+  "kind": "channel",
+  "key": "I DREAM OF JEANNIE",
+  "rowNames": [
+   "US: I DREAM OF JEANNIE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0674",
+  "country": "US",
+  "kind": "channel",
+  "key": "I LOVE LUCY",
+  "rowNames": [
+   "US: I LOVE LUCY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "ILoveLucy.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ILoveLucy.us",
+    "name": "I Love Lucy",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/i-love-lucy-ptv1/details",
+    "logos": [
+     {
+      "url": "https://images.pluto.tv/channels/63a2f1dda0d69700078b7cba/colorLogoPNG.png",
+      "w": 576,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://images.pluto.tv/channels/63a2f1dda0d69700078b7cba/colorLogoSVG.svg",
+      "w": 576,
+      "h": 288,
+      "fmt": "SVG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0675",
+  "country": "US",
+  "kind": "channel",
+  "key": "ID",
+  "rowNames": [
+   "US| ID HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "InvestigationDiscovery.us",
+   "epg:InvestigationDiscovery.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "InvestigationDiscovery.uk@SD",
+    "names": [
+     "ID"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "InvestigationDiscoveryEurope.us@SD",
+    "names": [
+     "ID HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0676",
+  "country": "US",
+  "kind": "channel",
+  "key": "ID INVESTIGATION DISCOVERY",
+  "rowNames": [
+   "US: ID INVESTIGATION DISCOVERY HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0677",
+  "country": "US",
+  "kind": "channel",
+  "key": "ID WEST",
+  "rowNames": [
+   "US| ID WEST HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:US| ID WEST HD"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0678",
+  "country": "US",
+  "kind": "channel",
+  "key": "IMPRACTICAL JOKERS",
+  "rowNames": [
+   "US: IMPRACTICAL JOKERS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0679",
+  "country": "US",
+  "kind": "channel",
+  "key": "IN LIVING COLOR",
+  "rowNames": [
+   "US: IN LIVING COLOR 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

@@ -1,0 +1,575 @@
+[
+ {
+  "brandID": "B0018",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN CRICKET PLUS",
+  "rowNames": [
+   "CA| ATN CRICKET PLUS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNCricketPlus.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNCricketPlus.ca",
+    "name": "ATN Cricket Plus",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-cricket-plus",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/C4WBetH.png",
+      "w": 83,
+      "h": 53,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "not crisp 95x90",
+   "previousChannel": "ATN Cricket Plus",
+   "previousLogoURL": "https://asiantelevision.com/uploads/channel_logo/1507821977_atn-cricket-plus-web.png",
+   "previousNotes": "Exact ATN Cricket Plus logo from official ATN site channel_logo; only 95px PNG found (Wikipedia logo is GIF 389px, not PNG/SVG)"
+  }
+ },
+ {
+  "brandID": "B0046",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BLOOMBERG",
+  "rowNames": [
+   "CA| BLOOMBERG HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:BusinessNewsNetworkBloomberg.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "Bloomberg.us@SD",
+    "names": [
+     "Bloomberg"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "BloombergTV.us@Africa",
+    "names": [
+     "BLOOMBERG"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "BloombergTV.us@Europe",
+    "names": [
+     "Bloomberg HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "BloombergTV.us@EuropeHD",
+    "names": [
+     "Bloomberg HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BNNBloomberg.ca",
+    "name": "BNN Bloomberg",
+    "closed": null,
+    "website": "https://www.bnnbloomberg.ca/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/BNN_Bloomberg.svg/960px-BNN_Bloomberg.svg.png",
+      "w": 960,
+      "h": 358,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "BloombergOriginals.us",
+    "name": "Bloomberg Originals",
+    "closed": null,
+    "website": "https://www.bloomberg.com/originals/live",
+    "logos": [
+     {
+      "url": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png",
+      "w": 376,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://provider-static.plex.tv/epg/cms/production/a69341a2-fce3-4a05-af2e-469540b25d73/BBOriginals_2023_Plex_Stacked_WHTrdx.png",
+      "w": 1500,
+      "h": 1000,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "BloombergQuicktake.us",
+    "name": "Bloomberg Quicktake",
+    "closed": null,
+    "website": "https://www.bloomberg.com/qt",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/T4HwPUn.png",
+      "w": 512,
+      "h": 170,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "BloombergTV.us",
+    "name": "Bloomberg TV",
+    "closed": null,
+    "website": "https://www.bloomberg.com/live/us/btv",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/OuogLHx.png",
+      "w": 512,
+      "h": 160,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/R7FCaB5.png",
+      "w": 3200,
+      "h": 2400,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_TV.png",
+      "w": 376,
+      "h": 288,
+      "fmt": "PNG",
+      "feed": "Plus"
+     }
+    ]
+   },
+   {
+    "id": "BloombergTVCanada.ca",
+    "name": "Bloomberg TV Canada",
+    "closed": "2017-10-05",
+    "website": "http://bloombergtv.ca/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Bloomberg_TV_Canada_Logo.png/960px-Bloomberg_TV_Canada_Logo.png",
+      "w": 960,
+      "h": 298,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "unsafe svg",
+   "previousChannel": "Bloomberg Television",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/6/66/Bloomberg_Television_logo.svg",
+   "previousNotes": "provider B CA BLOOMBERG HD alongside separate BNN HD row, so Bloomberg Television (US) not BNN Bloomberg despite epg hint; Wikidata P154 Commons SVG; guide BloombergTV feeds are regional variants"
+  }
+ },
+ {
+  "brandID": "B0048",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BOOK TV",
+  "rowNames": [
+   "CA| BOOK TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "unsafe svg",
+   "previousChannel": "Book Television",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/0/09/BookTelevision_logo.svg",
+   "previousNotes": "Book TV (Canada) = defunct BookTelevision channel; Commons SVG from Wikipedia article, Wikidata Q2910440"
+  }
+ },
+ {
+  "brandID": "B0060",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CF JC",
+  "rowNames": [
+   "CA| CF JC HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:CFJC.ca2"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "not crisp 300x102",
+   "previousChannel": "CFJC-TV",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/a/a6/CFJC_Main.png",
+   "previousNotes": "CFJC-TV Kamloops; infobox CFJC Main.png also iptv-org Citytv.ca feed CFJCTV logo; guide CFJCTV.ca@SD exact; small 300px source only"
+  }
+ },
+ {
+  "brandID": "B0061",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CFL 02x: No Scheduled Event",
+  "rowNames": [
+   "CA | CFL 02ⓧ: No Scheduled Event"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "Canadian Football League",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/1/1e/CFL_2016_logo.svg",
+   "previousNotes": "Event row CFL 02x No Scheduled Event; carrying league brand CFL per brief; CFL 2016 logo enwiki SVG"
+  }
+ },
+ {
+  "brandID": "B0065",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CHANNEL PUNJABI",
+  "rowNames": [
+   "CA| CHANNEL PUNJABI"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ChannelPunjabi.ca",
+   "epg:PTCPunjabi.uk"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ChannelPunjabi.ca",
+    "name": "Channel Punjabi",
+    "closed": null,
+    "website": null,
+    "logos": []
+   }
+  ],
+  "retry": {
+   "reason": "not crisp 147x65",
+   "previousChannel": "Channel Punjabi",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/6/67/Channel_Punjabi.png",
+   "previousNotes": "Channel Punjabi enwiki PNG only 147x65 RGBA; iptv-org ChannelPunjabi.ca has no logo entry"
+  }
+ },
+ {
+  "brandID": "B0086",
+  "country": "CA",
+  "kind": "channel",
+  "key": "DISCOVERY CANADA",
+  "rowNames": [
+   "CA: DISCOVERY CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "DiscoveryChannel.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "DiscoveryChannel.ca",
+    "name": "Discovery Channel",
+    "closed": null,
+    "website": "https://citytvplus.ca/brands/discovery",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+      "w": 960,
+      "h": 199,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "unsafe svg",
+   "previousChannel": "Discovery Channel Canada",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/2/27/Discovery_Channel_-_Logo_2019.svg",
+   "previousNotes": "Commons 2019 Discovery logo used by Canadian channel article"
+  }
+ },
+ {
+  "brandID": "B0125",
+  "country": "CA",
+  "kind": "channel",
+  "key": "KTO",
+  "rowNames": [
+   "CA FR: KTO"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "KTO.fr@SD",
+    "names": [
+     "KTO"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "not crisp 176x158",
+   "previousChannel": "KTO",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/7/7a/KTO_t%C3%A9l%C3%A9vision_catholique_-_logo_2022.png",
+   "previousNotes": "French Catholic KTO; Commons logo 2022 PNG (Wikipedia infobox); guide KTO.fr@SD exact"
+  }
+ },
+ {
+  "brandID": "B0129",
+  "country": "CA",
+  "kind": "channel",
+  "key": "LUDIKIDS",
+  "rowNames": [
+   "CA FR: LUDIKIDS",
+   "CA EN: LUDIKIDS"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "not crisp 269x57",
+   "previousChannel": "Ludikids",
+   "previousLogoURL": "https://ludikids.com/wp-content/uploads/2020/03/ludikids_website_logo_v2.png",
+   "previousNotes": "GHI Media Ludikids linear kids channel; official site logo PNG (ludikids_website_logo_v2, RGBA, <512px); no Wikidata/Wikipedia logo found"
+  }
+ },
+ {
+  "brandID": "B0131",
+  "country": "CA",
+  "kind": "channel",
+  "key": "MEDIASET ITALIA CANADA",
+  "rowNames": [
+   "CA| MEDIASET ITALIA CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "not crisp 605x173",
+   "previousChannel": "Mediaset Italia",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/3/38/Mediaset_Italia.png",
+   "previousNotes": "Mediaset Italia Canada; Wikidata P154 Mediaset Italia.png via Commons, RGBA 605px; guide exact"
+  }
+ },
+ {
+  "brandID": "B0149",
+  "country": "CA",
+  "kind": "channel",
+  "key": "RAI NEWS 24",
+  "rowNames": [
+   "CA| RAI NEWS 24"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "epg:RaiNews.it"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "unsafe svg",
+   "previousChannel": "Rai News 24",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Rai_News_24_logo_%282022%29.svg",
+   "previousNotes": "Current 2022 logo per Wikidata P154/Rai News 24 article via Commons"
+  }
+ },
+ {
+  "brandID": "B0153",
+  "country": "CA",
+  "kind": "channel",
+  "key": "RUSSIA TODAY",
+  "rowNames": [
+   "CA| RUSSIA TODAY HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "no transparency",
+   "previousChannel": "RT (Russia Today)",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Russia-today-logo.svg",
+   "previousNotes": "RT network current logo file on RT article via Commons"
+  }
+ },
+ {
+  "brandID": "B0169",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TELEMAG",
+  "rowNames": [
+   "CA| TELEMAG"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FRENCH"
+  ],
+  "providerHints": [
+   "TeleMagQuebec.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "not crisp 221x119",
+   "previousChannel": "Tele-Mag Quebec (CHMG-DT)",
+   "previousLogoURL": "https://i.imgur.com/AeeWZH1.png",
+   "previousNotes": "TeleMag Quebec = CHMG-DT Quebec City (provider hint TeleMagQuebec.ca, CRTC); enwiki Tele mag hd.PNG (325px) rejected: no alpha channel, so transparent iptv-org imgur PNG of same logo (without HD suffix) used. No Wikidata entity found"
+  }
+ },
+ {
+  "brandID": "B0175",
+  "country": "CA",
+  "kind": "channel",
+  "key": "THE NEWS FORUM",
+  "rowNames": [
+   "CA| THE NEWS FORUM"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "TheNewsForum.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "TheNewsForum.ca",
+    "name": "The News Forum",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/hhqqiqg.png",
+      "w": 512,
+      "h": 161,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "not crisp 512x161",
+   "previousChannel": "The News Forum",
+   "previousLogoURL": "https://i.imgur.com/hhqqiqg.png",
+   "previousNotes": "enwiki The News Forum logo.png (508px) rejected: no alpha channel; transparent iptv-org imgur PNG (512x161, same white logo) used"
+  }
+ },
+ {
+  "brandID": "B0177",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TIVI 5",
+  "rowNames": [
+   "CA FR: TIVI 5"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "not crisp 162x82",
+   "previousChannel": "TiVi5 Monde",
+   "previousLogoURL": "https://i.imgur.com/fVVKpmk.png",
+   "previousNotes": "TiVi5 Monde (CA FR row); Wikidata P154 Commons TiVi5 monde.png rejected: RGB no alpha, so transparent iptv-org imgur PNG of same current logo used (162px, only transparent source found; tv5monde.com fetch failed/no larger logo)"
+  }
+ }
+]

@@ -1,0 +1,482 @@
+[
+ {
+  "brandID": "B0209",
+  "country": "CA",
+  "kind": "channel",
+  "key": "WSBK",
+  "rowNames": [
+   "CA: WSBK",
+   "CA| WSBK HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:ca.WSBK (TV-38) Boston HD"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "WSBKTV381.us@HD",
+    "names": [
+     "WSBK"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "WSBKTV381.us",
+    "name": "WSBK-TV 38.1",
+    "closed": null,
+    "website": "https://boston.cbslocal.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/WSBK-TV_2015_logo.svg/960px-WSBK-TV_2015_logo.svg.png",
+      "w": 960,
+      "h": 739,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "unsafe svg",
+   "previousChannel": "WSBK-TV",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/0/04/WSBK-TV_logo.svg",
+   "previousNotes": "Wikipedia infobox/Wikidata P154 logo; guide station WSBK exact"
+  }
+ },
+ {
+  "brandID": "B0214",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ZOOM CANADA",
+  "rowNames": [
+   "CA| ZOOM CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "not crisp 95x90",
+   "previousChannel": "ATN Zoom",
+   "previousLogoURL": "https://asiantelevision.com/uploads/channel_logo/1507822651_atn-zoom-web.png",
+   "previousNotes": "Zoom Canada = ATN Zoom (Canada/foreign); official ATN site PNG RGBA but only 95x90. Wikipedia logo is a 182px JPEG so official PNG preferred"
+  }
+ },
+ {
+  "brandID": "B0222",
+  "country": "US",
+  "kind": "channel",
+  "key": "3ABN INTERNATIONAL NETWORK",
+  "rowNames": [
+   "US| 3ABN INTERNATIONAL NETWORK"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | BIBLICAL | RELIGIOUS"
+  ],
+  "providerHints": [
+   "epg:3ABN.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "not crisp 490x114",
+   "previousChannel": "3ABN International Network",
+   "previousLogoURL": "https://i.imgur.com/IecOZHR.png",
+   "previousNotes": "iptv-org 3ABNInternational.us transparent PNG (490<512, best available); no Wikidata/Commons/official larger logo found"
+  }
+ },
+ {
+  "brandID": "B0225",
+  "country": "US",
+  "kind": "channel",
+  "key": "3ABN PROCLAIM! NETWORK",
+  "rowNames": [
+   "US| 3ABN PROCLAIM! NETWORK"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | BIBLICAL | RELIGIOUS"
+  ],
+  "providerHints": [
+   "3ABNProclaimNetwork.us",
+   "epg:3ABN.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "3ABNProclaimNetwork.us",
+    "name": "3ABN Proclaim! Network",
+    "closed": null,
+    "website": "https://3abnplus.tv/programs/live-wdte__35mhy",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/K9ah20m.png",
+      "w": 632,
+      "h": 225,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/zUMUNhe.png",
+      "w": 499,
+      "h": 180,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "not crisp 632x225",
+   "previousChannel": "3ABN Proclaim! Network",
+   "previousLogoURL": "https://i.imgur.com/K9ah20m.png",
+   "previousNotes": "iptv-org 3ABNProclaimNetwork.us PNG with alpha verified, max>=512"
+  }
+ },
+ {
+  "brandID": "B0228",
+  "country": "US",
+  "kind": "channel",
+  "key": "69 NEWS (WFMZ) PHILADELPHIA",
+  "rowNames": [
+   "US| 69 NEWS (WFMZ) PHILADELPHIA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "not crisp 163x183",
+   "previousChannel": "WFMZ-TV (69 News)",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/1/1f/WFMZ.png",
+   "previousNotes": "Station WHDH-style local affiliate logo from enwiki WFMZ-TV article; guide WFMZTV691.us@HD exact station; small but only station logo found, alpha verified"
+  }
+ },
+ {
+  "brandID": "B0229",
+  "country": "US",
+  "kind": "channel",
+  "key": "7NEWS BOSTON (WHDH)",
+  "rowNames": [
+   "US: 7NEWS BOSTON (WHDH) HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "not crisp 226x235",
+   "previousChannel": "WHDH (7 News Boston)",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/en/b/b5/WHDH_7_logo.png",
+   "previousNotes": "Station logo from enwiki WHDH (TV) infobox; guide WHDH71.us@HD exact; alpha verified"
+  }
+ },
+ {
+  "brandID": "B0235",
+  "country": "US",
+  "kind": "channel",
+  "key": "A WEALTH OF ENTERTAINMENT (AWE)",
+  "rowNames": [
+   "US: A WEALTH OF ENTERTAINMENT (AWE)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "not crisp 300x116",
+   "previousChannel": "AWE (A Wealth of Entertainment)",
+   "previousLogoURL": "https://awetv.com/wp-content/uploads/2025/10/AWE-top-logo.webp",
+   "previousNotes": "Official AWE top logo (transparent WebP converted to PNG with sips; iptv-org PNG had no alpha, Commons logo is JPEG); iptv AWE.us Herring Networks"
+  }
+ },
+ {
+  "brandID": "B0240",
+  "country": "US",
+  "kind": "channel",
+  "key": "ABC NEWS 2",
+  "rowNames": [
+   "US: ABC NEWS 2 HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "ABC News Live",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/6/63/ABC_News_Live_logo_2021.svg",
+   "previousNotes": "No distinct 'ABC News 2' entity; numbered provider feed treated as ABC News Live (iptv-org ABCNewsLive2.us uses same logo); Wikidata P154 2021 logo via Commons"
+  }
+ },
+ {
+  "brandID": "B0247",
+  "country": "US",
+  "kind": "channel",
+  "key": "AFN SPORT",
+  "rowNames": [
+   "US: AFN SPORT HD",
+   "US| AFN SPORT"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "AFNSports.us",
+   "epg:AFNSports.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "not crisp 186x38",
+   "previousChannel": "AFN Sports",
+   "previousLogoURL": "https://i.imgur.com/dGRhc5A.png",
+   "previousNotes": "American Forces Network sports channel; channel-specific logo from iptv-org entry (RGBA); only 186px found, official AFN site returned 502, no AFN Sports logo on Wikimedia (Commons AFN parent logo rejected as not channel-specific)"
+  }
+ },
+ {
+  "brandID": "B0249",
+  "country": "US",
+  "kind": "channel",
+  "key": "ALF",
+  "rowNames": [
+   "US: ALF 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "ALF.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "ALF.us@SD",
+    "names": [
+     "ALF"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "ALF.us",
+    "name": "ALF",
+    "closed": null,
+    "website": "https://watch.plex.tv/live-tv/channel/alf",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/fWRs1gX.png",
+      "w": 509,
+      "h": 237,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "not crisp 509x237",
+   "previousChannel": "ALF",
+   "previousLogoURL": "https://i.imgur.com/fWRs1gX.png",
+   "previousNotes": "Plex FAST channel ALF; logo from iptv-org ALF.us entry (509px RGBA, guide station exact); Plex channel page/static logo now 404/403"
+  }
+ },
+ {
+  "brandID": "B0270",
+  "country": "US",
+  "kind": "channel",
+  "key": "AT&T SPORTSNET PITTSBURGH",
+  "rowNames": [
+   "US: AT&T SPORTSNET PITTSBURGH HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "ATTSportsNetPittsburgh.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATTSportsNetPittsburgh.us",
+    "name": "AT&T SportsNet Pittsburgh",
+    "closed": "2023-12-31",
+    "website": "http://pittsburgh-attsn.att.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/3VcEarY.png",
+      "w": 512,
+      "h": 109,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "AT&T SportsNet Pittsburgh",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/4/47/Logo_for_AT%26T_SportsNet.svg",
+   "previousNotes": "Regional feed uses AT&T SportsNet main logo (enwiki File:Logo for AT&T SportsNet.svg, served from Commons); iptv-org logo is its thumb"
+  }
+ },
+ {
+  "brandID": "B0276",
+  "country": "US",
+  "kind": "channel",
+  "key": "B R MAX SPORTS EVENTS 1",
+  "rowNames": [
+   "US: B/R MAX SPORTS EVENTS 1 ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "B/R Max Sports Events",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Bleacher_Report_logo.svg",
+   "previousNotes": "Numbered PPV sports-event feed; carrying service is B/R Sports on Max (Bleacher Report), Bleacher Report logo from Wikidata P154 via Commons"
+  }
+ },
+ {
+  "brandID": "B0277",
+  "country": "US",
+  "kind": "channel",
+  "key": "B R MAX SPORTS EVENTS 10",
+  "rowNames": [
+   "US: B/R MAX SPORTS EVENTS 10 ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "B/R Max Sports Events",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Bleacher_Report_logo.svg",
+   "previousNotes": "Numbered PPV sports-event feed; carrying service is B/R Sports on Max (Bleacher Report), Bleacher Report logo from Wikidata P154 via Commons"
+  }
+ },
+ {
+  "brandID": "B0292",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS ARIZONA PLUS",
+  "rowNames": [
+   "US: BALLY SPORTS ARIZONA PLUS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "BallySportsArizonaPlus.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BallySportsArizonaPlus.us",
+    "name": "Bally Sports Arizona Plus",
+    "closed": "2023-10-21",
+    "website": "https://www.ballysports.com/arizona/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/p0RMElK.png",
+      "w": 151,
+      "h": 135,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "retry": {
+   "reason": "not crisp 151x135",
+   "previousChannel": "Bally Sports Arizona Plus",
+   "previousLogoURL": "https://i.imgur.com/p0RMElK.png",
+   "previousNotes": "Exact Arizona Plus logo from iptv-org api_logos; only source found (no Commons logo), small 151px; channel closed 2023-10-21 with Arizona"
+  }
+ },
+ {
+  "brandID": "B0293",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS CINCINNATI",
+  "rowNames": [
+   "US: BALLY SPORTS CINCINNATI HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "retry": {
+   "reason": "shared-logo",
+   "previousChannel": "FanDuel Sports Network Ohio Cincinnati",
+   "previousLogoURL": "https://upload.wikimedia.org/wikipedia/commons/5/53/FanDuel_Sports_Network_Ohio_logo.svg",
+   "previousNotes": "Current FanDuel Ohio logo (Commons) used by Cincinnati feed; iptv-org OhioCincinnati logo is stale pre-rebrand Bally branding, rejected"
+  }
+ }
+]

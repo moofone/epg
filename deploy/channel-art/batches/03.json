@@ -1,0 +1,475 @@
+[
+ {
+  "brandID": "B0060",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CF JC",
+  "rowNames": [
+   "CA| CF JC HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:CFJC.ca2"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0061",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CFL 02x: No Scheduled Event",
+  "rowNames": [
+   "CA | CFL 02ⓧ: No Scheduled Event"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0062",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CFL 03x: No Scheduled Event",
+  "rowNames": [
+   "CA | CFL 03ⓧ: No Scheduled Event"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0063",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CFL 04x: No Scheduled Event",
+  "rowNames": [
+   "CA | CFL 04ⓧ: No Scheduled Event"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0064",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CGTN FRANCAIS",
+  "rowNames": [
+   "CA| CGTN FRANCAIS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FRENCH"
+  ],
+  "providerHints": [
+   "epg:CGTNFrench.cn"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0065",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CHANNEL PUNJABI",
+  "rowNames": [
+   "CA| CHANNEL PUNJABI"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ChannelPunjabi.ca",
+   "epg:PTCPunjabi.uk"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ChannelPunjabi.ca",
+    "name": "Channel Punjabi",
+    "closed": null,
+    "website": null,
+    "logos": []
+   }
+  ]
+ },
+ {
+  "brandID": "B0066",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CHARLOTTE CHECKERS",
+  "rowNames": [
+   "CA: CHARLOTTE CHECKERS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0067",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CHCH",
+  "rowNames": [
+   "CA: CHCH",
+   "CA| CHCH HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "CHCHDT.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "CHCHDT.ca@SD",
+    "names": [
+     "CHCH Hamilton, ON"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "CHCHDT.ca",
+    "name": "CHCH-DT",
+    "closed": null,
+    "website": "http://www.chch.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/CHCH2010.svg/960px-CHCH2010.svg.png",
+      "w": 960,
+      "h": 887,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0068",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CHICAGO WOLVES",
+  "rowNames": [
+   "CA: CHICAGO WOLVES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0069",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CHICO-REDDING: UNIMÁS 30 KKTF-LD",
+  "rowNames": [
+   "CA: CHICO-REDDING: UNIMÁS 30 KKTF-LD ᴿᴬᵂ",
+   "CA| CHICO-REDDING| UNIMÁS 30 KKTF-LD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | LATIN UNIMAS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0070",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CHICO-REDDING: UNIVISION 27 KUCO-LD",
+  "rowNames": [
+   "CA: CHICO-REDDING: UNIVISION 27 KUCO-LD ᴿᴬᵂ",
+   "CA| CHICO-REDDING| UNIVISION 27 KUCO-LD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | LATIN UNIVISION"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0071",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CINELATINO",
+  "rowNames": [
+   "CA| CINELATINO"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0072",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CITY CALGARY",
+  "rowNames": [
+   "CA EN: CITY CALGARY"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0073",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CITY MONTREAL",
+  "rowNames": [
+   "CA| CITY MONTREAL HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:ca.CITY Montreal, QC"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0074",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CITY TV 2",
+  "rowNames": [
+   "CA| CITY TV 2 HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:CFPL.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0075",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CJWV Oldies 96.7 FM",
+  "rowNames": [
+   "CA: CJWV Oldies 96.7 FM"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0076",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CLEVELAND MONSTERS",
+  "rowNames": [
+   "CA: CLEVELAND MONSTERS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0077",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CNN INTERNATIONAL",
+  "rowNames": [
+   "CA: CNN INTERNATIONAL"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "CNNInternational.us@AsiaPacific",
+    "names": [
+     "CNN International"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "CNNInternational.us@HD",
+    "names": [
+     "CNN International"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "CNNInternational.us@LatinAmerica",
+    "names": [
+     "CNN International"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "CNNInternational.us@SouthAsia",
+    "names": [
+     "CNN International"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "CNNInternational.us",
+    "name": "CNN International",
+    "closed": null,
+    "website": "https://edition.cnn.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/dfxefQw.png",
+      "w": 292,
+      "h": 175,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png",
+      "w": 960,
+      "h": 596,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0078",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CNN NEWS",
+  "rowNames": [
+   "CA| CNN NEWS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:ca.CNN HD"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0079",
+  "country": "CA",
+  "kind": "channel",
+  "key": "COACHELLA VALLEY FIREBIRDS",
+  "rowNames": [
+   "CA: COACHELLA VALLEY FIREBIRDS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

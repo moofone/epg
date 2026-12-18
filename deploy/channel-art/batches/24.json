@@ -1,0 +1,409 @@
+[
+ {
+  "brandID": "B0480",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM HOLLYWOOD PREMIERE 5",
+  "rowNames": [
+   "US: CM HOLLYWOOD PREMIERE 5 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0481",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM HOLLYWOOD PREMIERE 6",
+  "rowNames": [
+   "US: CM HOLLYWOOD PREMIERE 6 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0482",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM HOLLYWOOD PREMIERE 7",
+  "rowNames": [
+   "US: CM HOLLYWOOD PREMIERE 7 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0483",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM HOLLYWOOD PREMIERE 8",
+  "rowNames": [
+   "US: CM HOLLYWOOD PREMIERE 8 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0484",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM HOLLYWOOD PREMIERE 9",
+  "rowNames": [
+   "US: CM HOLLYWOOD PREMIERE 9 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0485",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM NETFLIX 1",
+  "rowNames": [
+   "US: CM NETFLIX 1 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0486",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM NETFLIX 2",
+  "rowNames": [
+   "US: CM NETFLIX 2 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0487",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM NETFLIX 3",
+  "rowNames": [
+   "US: CM NETFLIX 3 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0488",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM NETFLIX 4",
+  "rowNames": [
+   "US: CM NETFLIX 4 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0489",
+  "country": "US",
+  "kind": "channel",
+  "key": "CM NETFLIX 5",
+  "rowNames": [
+   "US: CM NETFLIX 5 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0490",
+  "country": "US",
+  "kind": "channel",
+  "key": "CMT MUSIC",
+  "rowNames": [
+   "US| CMT MUSIC"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "CMTMusic.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "CMTMusic.us",
+    "name": "CMT Music",
+    "closed": null,
+    "website": "http://www.cmt.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/mRzh6Fb.png",
+      "w": 512,
+      "h": 83,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0491",
+  "country": "US",
+  "kind": "channel",
+  "key": "CNC 3 TRINIDAD",
+  "rowNames": [
+   "US: CNC 3 TRINIDAD HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0492",
+  "country": "US",
+  "kind": "channel",
+  "key": "COBRA KAI",
+  "rowNames": [
+   "US: COBRA KAI 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0493",
+  "country": "US",
+  "kind": "channel",
+  "key": "COLD CASE",
+  "rowNames": [
+   "US: COLD CASE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "ColdCaseFiles.us@SD",
+    "names": [
+     "Cold Case Files by A&amp;E"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "ColdCaseFiles.us",
+    "name": "Cold Case Files",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/cold-case-files",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/mowSfj6.png",
+      "w": 512,
+      "h": 97,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0494",
+  "country": "US",
+  "kind": "channel",
+  "key": "COLORADO AVALANCHE",
+  "rowNames": [
+   "US: COLORADO AVALANCHE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0495",
+  "country": "US",
+  "kind": "channel",
+  "key": "COLUMBO",
+  "rowNames": [
+   "US: COLUMBO 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0496",
+  "country": "US",
+  "kind": "channel",
+  "key": "COLUMBUS BLUE JACKETS",
+  "rowNames": [
+   "US: COLUMBUS BLUE JACKETS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0497",
+  "country": "US",
+  "kind": "channel",
+  "key": "COMEDY TV",
+  "rowNames": [
+   "US: COMEDY TV HD",
+   "US| COMEDY TV HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "ComedyTV.us",
+   "epg:CMDTVHD Comedy.TV HD"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ComedyTV.us",
+    "name": "Comedy.TV",
+    "closed": null,
+    "website": "https://entertainmentstudios.com/network/comedy-tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/KLfXnba.png",
+      "w": 364,
+      "h": 64,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0498",
+  "country": "US",
+  "kind": "channel",
+  "key": "CONFESS BY NOSEY",
+  "rowNames": [
+   "US: CONFESS BY NOSEY ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0499",
+  "country": "US",
+  "kind": "channel",
+  "key": "CONSTANTINE",
+  "rowNames": [
+   "US: CONSTANTINE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]

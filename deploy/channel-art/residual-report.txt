@@ -1,0 +1,19 @@
+fixed rows by provider/country: {('provider-a', 'US'): 294, ('provider-a', 'CA'): 58, ('provider-b', 'CA'): 118, ('provider-b', 'US'): 137} total 607
+CA    25 no_logo_found: CA: FRISSON; CA FR: ES1 CANADA; CA FR: KTO; CA FR: FRISSON HD; CA FR: LUDIKIDS; CA FR: TIVI 5
+CA    13 not_a_linear_channel: CA: Best Hits Radio 80's; CA: FUBO PPV SPORTS ᵁᴴᴰ ³⁸⁴⁰ᴾ; CA: FUBO PPV SPORTS 1 ᴿᴬᵂ; CA: FUBO PPV SPORTS 2 ᴿᴬᵂ; CA: FUBO PPV SPORTS 3 ᴿᴬᵂ; CA: FUBO PPV SPORTS 4 ᴿᴬᵂ
+CA    12 found but california-affiliate: CA: SAN FRANCISCO-OAKLAND-SAN JOSE: UNIMÁS 66 KFSF-DT ᴿᴬᵂ; CA: SAN DIEGO: UNIMÁS 36 KDTF-LD ᴿᴬᵂ; CA: BAKERSFIELD: UNIMÁS 31 KBTF-CD ᴿᴬᵂ; CA: SALINAS-MONTEREY: UNIMÁS 33 KDJT-CD ᴿᴬᵂ; CA: SANTA BARBARA: UNIMÁS 35 KTSB-CD ᴿᴬᵂ; CA: CHICO-REDDING: UNIMÁS 30 KKTF-LD ᴿᴬᵂ
+CA    12 not researched: CA| SAN FRANCISCO-OAKLAND-SAN JOSE| UNIMÁS 66 KFSF-DT; CA| SAN DIEGO| UNIMÁS 36 KDTF-LD; CA| BAKERSFIELD| UNIMÁS 31 KBTF-CD; CA| SALINAS-MONTEREY| UNIMÁS 33 KDJT-CD; CA| SANTA BARBARA| UNIMÁS 35 KTSB-CD; CA| CHICO-REDDING| UNIMÁS 30 KKTF-LD
+CA     4 found but excluded: CA| TVA RIVIERE DU LOUP HD; CA| TVA ABITIBI; CA| TVA RIMOUSKI; CA| TVA TROIS-RIVIÈRES
+CA     3 unidentifiable: CA FR: LA CHAINE HD; CA FR: MOI SPORT HD; CA EN: TVA QUEST (R)
+CA     2 found+deployed, matcher still rejects: CA EN: BT HD; CA EN: H2 HD
+CA     2 found but shared-logo: CA | CFL 00ⓧ: Montreal Alouettes vs Hamilton Tiger-Cats | Sat 8th Nov 3:00 PM ET; CA | CFL 01ⓧ: Saskatchewan Roughriders vs B.C. Lions | Sat 8th Nov 6:30 PM ET
+CA     1 found but invalid: CA| RUSSIA TODAY HD
+US   598 show-loop (excluded by design): US: 3 BODY PROPLEM ᴿᴬᵂ; US: A MAN IN FULL ᴿᴬᵂ; US: AGENT ELVIS ᴿᴬᵂ; US: ALICE IN BORDERLAND ᴿᴬᵂ; US: ALL OF US ARE DEAD ᴿᴬᵂ; US: AMERICAN PRIMEVAL ᴿᴬᵂ
+US   497 not_a_linear_channel: US: FAMILY FEUD STEVE HARVEY ᴿᴬᵂ; US: THAT 70S SHOW ᴿᴬᵂ; US: BIG BROTHER 1 4K; US: BIG BROTHER 2 4K; US: BIG BROTHER 3 4K; US: IT| 20THCENTURYFOX 4K
+US   134 no_logo_found: US: GHOST HUNTERS CHANNEL ᴿᴬᵂ; US: NEWS 12 NEW YORK ᴿᴬᵂ; US: TEAM USA TV ᴿᴬᵂ; US: CLEO TV 4K; US: COMEDY TV HD; US: JUSTICE CENTRAL HD
+US    24 found but shared-logo: US: SPECTRUM NEWS MO ST LOUIS- IP ᴴᴰ; US: SPECTRUM NEWS - CENTRAL NY ᴴᴰ; US: SPECTRUM NEWS - BUFFALO ᴴᴰ; US: SPECTRUM SPORTSNET [LA DODGERS]; US: SCREENPIX HD; US: DISNEY JR HD
+US    24 found but excluded: US: ABC NEWS; US: CSN CHICAGO HD; US: CSN CHICAGO PLUS HD; US: KIRO 7 NEWS; US: NBC WNDU (A) ᴿᴬᵂ; US: NBC WPTV (A) ᴿᴬᵂ
+US    16 found+deployed, matcher still rejects: US: EWTN CATHOLIC; US:  LATIN PASIONES; US: 90210 4K; US: CHEERS 4K; US: RUGRATS 4K; US: SOUTH PARK 4K
+US     9 unidentifiable: US: LAW & CRIME NETWORK ᴿᴬᵂ; US: LOL! NETWORK ᴿᴬᵂ; US: LIFETIME REAL WOMEN HD; US: LAW & CRIME; US: DUS (S); US: Sport Stak
+US     7 not researched: US: SPECTRUM NEWS - AUSTIN ᴴᴰ; US| SPECTRUM NEWS - AUSTIN; US| SPECTRUM OC16®; US| SPECTRUM XCast; US| SPECTRUM XCast 2; US| SPECTRUM XCast 3
+US     2 found but invalid: US: RT NEWS HD; US| RT NEWS HD

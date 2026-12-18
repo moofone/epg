@@ -1,0 +1,525 @@
+[
+ {
+  "brandID": "B0540",
+  "country": "US",
+  "kind": "channel",
+  "key": "DISNEY JR",
+  "rowNames": [
+   "US: DISNEY JR HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "DisneyJr.uk@HD",
+    "names": [
+     "Disney Jr HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0541",
+  "country": "US",
+  "kind": "channel",
+  "key": "DISNEY JR EAST",
+  "rowNames": [
+   "US| DISNEY JR EAST HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | KIDS"
+  ],
+  "providerHints": [
+   "DisneyJunior.us@East",
+   "epg:DisneyJunior.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0542",
+  "country": "US",
+  "kind": "channel",
+  "key": "DISNEY JR WEST",
+  "rowNames": [
+   "US: DISNEY JR WEST HD",
+   "US| DISNEY JR WEST HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | KIDS"
+  ],
+  "providerHints": [
+   "epg:US| DISNEY JR WEST HD"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0543",
+  "country": "US",
+  "kind": "channel",
+  "key": "DISTRICT KNOWLEDGE NETWORK",
+  "rowNames": [
+   "US: DISTRICT KNOWLEDGE NETWORK 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0544",
+  "country": "US",
+  "kind": "channel",
+  "key": "DISTRICT OF COLUMBIA NETWORK",
+  "rowNames": [
+   "US: DISTRICT OF COLUMBIA NETWORK 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "DistrictofColumbiaNetwork.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "DistrictofColumbiaNetwork.us",
+    "name": "District of Columbia Network",
+    "closed": null,
+    "website": "https://entertainment.dc.gov/page/district-columbia-network-dcn",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/GGZ8BQ8.png",
+      "w": 512,
+      "h": 511,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0545",
+  "country": "US",
+  "kind": "channel",
+  "key": "DOCTOR WHO",
+  "rowNames": [
+   "US: DOCTOR WHO 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "DoctorWho.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "ClassicDoctorWho.us@SD",
+    "names": [
+     "Classic Doctor Who"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "DoctorWhoClassic.us@US",
+    "names": [
+     "Doctor Who Classic"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "DoctorWho.us",
+    "name": "Doctor Who",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/doctor-who-es",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/pMMabI3.png",
+      "w": 494,
+      "h": 97,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0546",
+  "country": "US",
+  "kind": "channel",
+  "key": "DORA THE EXPLORER",
+  "rowNames": [
+   "US: DORA THE EXPLORER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0547",
+  "country": "US",
+  "kind": "channel",
+  "key": "DRAGON BALL SUPER",
+  "rowNames": [
+   "US: DRAGON BALL SUPER 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0548",
+  "country": "US",
+  "kind": "channel",
+  "key": "DRUNK HISTORY",
+  "rowNames": [
+   "US: DRUNK HISTORY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0549",
+  "country": "US",
+  "kind": "channel",
+  "key": "DUCK DYNASTY",
+  "rowNames": [
+   "US: DUCK DYNASTY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "DuckDynasty.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "DuckDynasty.us@UK",
+    "names": [
+     "Duck Dynasty"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "DuckDynasty.us",
+    "name": "Duck Dynasty",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/duck-dynasty-gb",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/vMcSlwm.png",
+      "w": 476,
+      "h": 44,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0550",
+  "country": "US",
+  "kind": "channel",
+  "key": "DUCK TALES 1987",
+  "rowNames": [
+   "US: DUCK TALES 1987 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0551",
+  "country": "US",
+  "kind": "channel",
+  "key": "DUCK TALES 2017",
+  "rowNames": [
+   "US: DUCK TALES 2017 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0552",
+  "country": "US",
+  "kind": "channel",
+  "key": "DUS (S)",
+  "rowNames": [
+   "US: DUS (S)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0553",
+  "country": "US",
+  "kind": "channel",
+  "key": "E! ENTERTAINMENT",
+  "rowNames": [
+   "US: E! ENTERTAINMENT HD",
+   "US| E! ENTERTAINMENT HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:EEntertainment.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "AELatinAmerica.us@South",
+    "names": [
+     "E! Entertainment"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "EAfrica.us@SD",
+    "names": [
+     "E! Entertainment"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "E.ca",
+    "name": "E!",
+    "closed": null,
+    "website": "http://eonline.com/ca",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/TWFDkap.png",
+      "w": 159,
+      "h": 512,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0554",
+  "country": "US",
+  "kind": "channel",
+  "key": "E! ENTERTAINMENT WEST",
+  "rowNames": [
+   "US: E! ENTERTAINMENT WEST HD",
+   "US| E! ENTERTAINMENT WEST HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:US| E! ENTERTAINMENT WEST HD"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0555",
+  "country": "US",
+  "kind": "channel",
+  "key": "EBONY TV BY LIONSGATE",
+  "rowNames": [
+   "US: EBONY TV BY LIONSGATE ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "EbonyTVbyLionsgate.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "EbonyTVbyLionsgate.us@SD",
+    "names": [
+     "Ebony TV by Lionsgate"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "EbonyTVbyLionsgate.us",
+    "name": "Ebony TV by Lionsgate",
+    "closed": null,
+    "website": "https://lionsgatechannels.com/ebonytv",
+    "logos": [
+     {
+      "url": "https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png",
+      "w": 1500,
+      "h": 1000,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0556",
+  "country": "US",
+  "kind": "channel",
+  "key": "EDMONTON OILERS",
+  "rowNames": [
+   "US: EDMONTON OILERS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0557",
+  "country": "US",
+  "kind": "channel",
+  "key": "EL REY REBEL",
+  "rowNames": [
+   "US| EL REY REBEL HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0558",
+  "country": "US",
+  "kind": "channel",
+  "key": "ELENA OF AVALOR",
+  "rowNames": [
+   "US: ELENA OF AVALOR 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0559",
+  "country": "US",
+  "kind": "channel",
+  "key": "ELEVEN SPORTS",
+  "rowNames": [
+   "US: ELEVEN SPORTS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ElevenSportsUSA.us",
+    "name": "Eleven Sports USA",
+    "closed": "2023-02-15",
+    "website": "http://elevensportsusa.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/1AcP6IA.png",
+      "w": 512,
+      "h": 113,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ }
+]

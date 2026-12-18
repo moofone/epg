@@ -1,0 +1,604 @@
+[
+ {
+  "brandID": "B0020",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN DD INDIA",
+  "rowNames": [
+   "CA| ATN DD INDIA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNDDIndia.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNDDIndia.ca",
+    "name": "ATN DD India",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-dd-india",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/wCgcsn8.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0021",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN DD NEWS",
+  "rowNames": [
+   "CA| ATN DD NEWS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNDDNews.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNDDNews.ca",
+    "name": "ATN DD News",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-dd-news",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/2jk0XxA.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0022",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN FOOD FOOD",
+  "rowNames": [
+   "CA| ATN FOOD FOOD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNFoodFood.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNFoodFood.ca",
+    "name": "ATN Food Food",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-food-food",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/RvLLWD8.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0023",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN GUJARATI",
+  "rowNames": [
+   "CA| ATN GUJARATI"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNGujarati.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNGujarati.ca",
+    "name": "ATN Gujarati",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-gujarati",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/IcdUpgn.png",
+      "w": 73,
+      "h": 64,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0024",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN IBC TAMIL",
+  "rowNames": [
+   "CA| ATN IBC TAMIL"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNIBCTamil.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNIBCTamil.ca",
+    "name": "ATN IBC Tamil",
+    "closed": null,
+    "website": "http://www.asiantelevision.com/channel/atn-ibc-tamil",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Ki23pt2.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0025",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN JAYA TV",
+  "rowNames": [
+   "CA| ATN JAYA TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNJayaTV.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNJayaTV.ca",
+    "name": "ATN Jaya TV",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-jaya-tv",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/hWstBSx.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0026",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN LIFE",
+  "rowNames": [
+   "CA| ATN LIFE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNLife.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNLife.ca",
+    "name": "ATN Life",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-life",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/NFuSpbn.png",
+      "w": 70,
+      "h": 52,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0027",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN MOVIES",
+  "rowNames": [
+   "CA| ATN MOVIES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNMovies.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNMovies.ca",
+    "name": "ATN Movies",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-movies",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/fXjVUtf.png",
+      "w": 85,
+      "h": 34,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0028",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN MTV INDIA",
+  "rowNames": [
+   "CA| ATN MTV INDIA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0029",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN NEWS 18",
+  "rowNames": [
+   "CA| ATN NEWS 18"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNNews18.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNNews18.ca",
+    "name": "ATN News 18",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-news-18",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/7j8YaAt.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0030",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN PUNJABI",
+  "rowNames": [
+   "CA| ATN PUNJABI"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNPunjabi.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNPunjabi.ca",
+    "name": "ATN Punjabi",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-punjabi",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/9w9Srqq.png",
+      "w": 71,
+      "h": 60,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0031",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN PUNJABI TV",
+  "rowNames": [
+   "CA| ATN PUNJABI TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0032",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN RISHTEY",
+  "rowNames": [
+   "CA| ATN RISHTEY"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0033",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN SIKH",
+  "rowNames": [
+   "CA| ATN SIKH"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNSikhChannel.ca",
+    "name": "ATN Sikh Channel",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-sikh-channel",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/PN4lfVx.png",
+      "w": 69,
+      "h": 71,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0034",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN SPORTS",
+  "rowNames": [
+   "CA: ATN SPORTS",
+   "CA| ATN SPORTS"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0035",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN TIMES NOW",
+  "rowNames": [
+   "CA| ATN TIMES NOW"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNTimesNow.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNTimesNow.ca",
+    "name": "ATN Times Now",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-times-now",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Kw945KM.png",
+      "w": 95,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "brandID": "B0036",
+  "country": "CA",
+  "kind": "channel",
+  "key": "B4U CANADA",
+  "rowNames": [
+   "CA| B4U CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "epg:B4UMovies.in"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0037",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BAKERSFIELD CONDORS",
+  "rowNames": [
+   "CA: BAKERSFIELD CONDORS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | AHL"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0038",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BAKERSFIELD: UNIMÁS 31 KBTF-CD",
+  "rowNames": [
+   "CA: BAKERSFIELD: UNIMÁS 31 KBTF-CD ᴿᴬᵂ",
+   "CA| BAKERSFIELD| UNIMÁS 31 KBTF-CD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | LATIN UNIMAS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ },
+ {
+  "brandID": "B0039",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BAKERSFIELD: UNIVISION 39 KABE-CD",
+  "rowNames": [
+   "CA: BAKERSFIELD: UNIVISION 39 KABE-CD ᴿᴬᵂ",
+   "CA| BAKERSFIELD| UNIVISION 39 KABE-CD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | LATIN UNIVISION"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": []
+ }
+]
