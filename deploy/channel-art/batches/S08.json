@@ -1,0 +1,238 @@
+[
+ {
+  "brandID": "B0057",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CBN",
+  "rowNames": [
+   "CA| CBN"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "CBN.ca"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "CBN.ca@SD",
+    "names": [
+     "CBN (Commonwealth Broadcasting Network)"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "CBN.ca",
+    "name": "CBN",
+    "closed": null,
+    "website": "http://www.asiantelevision.com/channel/cbn",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/ct7TD3Q.png",
+      "w": 100,
+      "h": 44,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "WBNA2111.us",
+    "name": "WBNA 21.11",
+    "closed": null,
+    "website": "https://www.wbna21.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/8saxbk0.png",
+      "w": 257,
+      "h": 80,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Identity per CBN.ca hint/guide is ATN CBN (Asian Television Network, Canada), but official ATN logo http://www.asiantelevision.com/uploads/channel_logo/1507822668_cbn-web.png is only 95x90 and iptv-org imgur logo 100x44, both below size gate; Commonwealth Broadcasting Network Commons CBN_TV.PNG is 320x240 also below gate. No qualifying file exists",
+   "previousAnswers": [
+    {
+     "file": "02",
+     "verdict": "no_logo_found",
+     "channelName": "CBN",
+     "logoURL": null,
+     "notes": "Identity per CBN.ca hint/guide is ATN CBN (Asian Television Network, Canada), but official ATN logo http://www.asiantelevision.com/uploads/channel_logo/1507822668_cbn-web.png is only 95x90 and iptv-org imgur logo 100x44, both below size gate; Commonwealth Broadcasting Network Commons CBN_TV.PNG is 320x240 also below gate. No qualifying file exists"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0191",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TVA QUEST (R)",
+  "rowNames": [
+   "CA EN: TVA QUEST (R)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "unidentifiable",
+   "gateReason": "Searched Wikidata, enwiki/frwiki, Commons and web: no channel named TVA Quest found; only ambiguous hotel/Videotron listings and unrelated Quest US/UK networks, no iptv-org or guide match, cannot identify confidently",
+   "previousAnswers": [
+    {
+     "file": "09",
+     "verdict": "unidentifiable",
+     "channelName": "TVA Quest (R)",
+     "logoURL": null,
+     "notes": "Searched Wikidata, enwiki/frwiki, Commons and web: no channel named TVA Quest found; only ambiguous hotel/Videotron listings and unrelated Quest US/UK networks, no iptv-org or guide match, cannot identify confidently"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0543",
+  "country": "US",
+  "kind": "channel",
+  "key": "DISTRICT KNOWLEDGE NETWORK",
+  "rowNames": [
+   "US: DISTRICT KNOWLEDGE NETWORK 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real DCPS/OCTFME education channel DKN (entertainment.dc.gov/page/district-knowledge-network-dkn) but no qualifying logo: no Wikidata/iptv-org/guide entry; DC gov page logo.png is 220x155 agency logo not DKN; CXTvLive DKN page only offers WebP og-image",
+   "previousAnswers": [
+    {
+     "file": "27",
+     "verdict": "no_logo_found",
+     "channelName": "District Knowledge Network",
+     "logoURL": null,
+     "notes": "Real DCPS/OCTFME education channel DKN (entertainment.dc.gov/page/district-knowledge-network-dkn) but no qualifying logo: no Wikidata/iptv-org/guide entry; DC gov page logo.png is 220x155 agency logo not DKN; CXTvLive DKN page only offers WebP og-image"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0752",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE '70's",
+  "rowNames": [
+   "US| MUSIC CHOICE '70's"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoice70s.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found.",
+   "previousAnswers": [
+    {
+     "file": "37",
+     "verdict": "no_logo_found",
+     "channelName": "Music Choice 70s",
+     "logoURL": null,
+     "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0829",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEWS 12 LONG ISLAND",
+  "rowNames": [
+   "US: NEWS 12 LONG ISLAND 4K",
+   "US| NEWS 12 LONG ISLAND"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "News12LongIsland.us",
+   "epg:News12LongIsland.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata.",
+   "previousAnswers": [
+    {
+     "file": "41",
+     "verdict": "no_logo_found",
+     "channelName": "News 12 Long Island",
+     "logoURL": null,
+     "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1073",
+  "country": "US",
+  "kind": "channel",
+  "key": "Sport Stak",
+  "rowNames": [
+   "US: Sport Stak"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "SportStak.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "unidentifiable",
+   "gateReason": "no channel of this name found",
+   "previousAnswers": [
+    {
+     "file": "53",
+     "verdict": "unidentifiable",
+     "channelName": "Sport Stak",
+     "logoURL": null,
+     "notes": "no channel of this name found"
+    }
+   ]
+  }
+ }
+]

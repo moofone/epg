@@ -1,0 +1,248 @@
+[
+ {
+  "brandID": "B0027",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN MOVIES",
+  "rowNames": [
+   "CA| ATN MOVIES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNMovies.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNMovies.ca",
+    "name": "ATN Movies",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-movies",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/fXjVUtf.png",
+      "w": 85,
+      "h": 34,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "ATN-own Canadian Bollywood channel (now airs Star Gold programming but brand/logo is ATN Movies); enwiki ATN Movies.png 150x62 and official ATN logo https://asiantelevision.com/uploads/channel_logo/1796322425_atn-movies-web.png 95x90, both below size gate; no Commons SVG",
+   "previousAnswers": [
+    {
+     "file": "01",
+     "verdict": "no_logo_found",
+     "channelName": "ATN Movies",
+     "logoURL": null,
+     "notes": "ATN-own Canadian Bollywood channel (now airs Star Gold programming but brand/logo is ATN Movies); enwiki ATN Movies.png 150x62 and official ATN logo https://asiantelevision.com/uploads/channel_logo/1796322425_atn-movies-web.png 95x90, both below size gate; no Commons SVG"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0169",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TELEMAG",
+  "rowNames": [
+   "CA| TELEMAG"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FRENCH"
+  ],
+  "providerHints": [
+   "TeleMagQuebec.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 221x119",
+   "previousAnswers": [
+    {
+     "file": "08",
+     "verdict": "found",
+     "channelName": "Tele-Mag Quebec (CHMG-DT)",
+     "logoURL": "https://i.imgur.com/AeeWZH1.png",
+     "notes": "TeleMag Quebec = CHMG-DT Quebec City (provider hint TeleMagQuebec.ca, CRTC); enwiki Tele mag hd.PNG (325px) rejected: no alpha channel, so transparent iptv-org imgur PNG of same logo (without HD suffix) used. No Wikidata entity found"
+    },
+    {
+     "file": "R00",
+     "verdict": "no_logo_found",
+     "channelName": "Telemag",
+     "logoURL": null,
+     "notes": "no larger logo"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0409",
+  "country": "US",
+  "kind": "channel",
+  "key": "CINEMA DINAMITA",
+  "rowNames": [
+   "US: CINEMA DINAMITA 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real MX movie channel in iptv-org but no qualifying logo: iptv-org logo https://i.imgur.com/ebTuWRe.png is 158x61 RGBA (fails 702x248 gate); no Wikidata/Commons logo; official cinemadinamita.com returned 502; CleanPNG/KissPNG 1600x581 preview is watermarked with no alpha.",
+   "previousAnswers": [
+    {
+     "file": "20",
+     "verdict": "no_logo_found",
+     "channelName": "Cinema Dinamita",
+     "logoURL": null,
+     "notes": "Real MX movie channel in iptv-org but no qualifying logo: iptv-org logo https://i.imgur.com/ebTuWRe.png is 158x61 RGBA (fails 702x248 gate); no Wikidata/Commons logo; official cinemadinamita.com returned 502; CleanPNG/KissPNG 1600x581 preview is watermarked with no alpha."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0708",
+  "country": "US",
+  "kind": "channel",
+  "key": "LAW & CRIME NETWORK",
+  "rowNames": [
+   "US: LAW & CRIME NETWORK ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "LawCrime.us@SD",
+    "names": [
+     "Law & Crime Network"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "unidentifiable",
+   "gateReason": "PENDING research",
+   "previousAnswers": [
+    {
+     "file": "35",
+     "verdict": "unidentifiable",
+     "channelName": "Law & Crime Network",
+     "logoURL": null,
+     "notes": "PENDING research"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0801",
+  "country": "US",
+  "kind": "channel",
+  "key": "NBT",
+  "rowNames": [
+   "US| NBT HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "NationalBlackTV.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "NationalBlackTV.us",
+    "name": "National Black TV",
+    "closed": null,
+    "website": "https://nationalblacktelevisionmedia.vhx.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/oLvTOqQ.jpeg",
+      "w": 3840,
+      "h": 2160,
+      "fmt": "JPEG",
+      "feed": null
+     },
+     {
+      "url": "https://image.roku.com/developer_channels/prod/b8d4fb6aa4f83317e832a651117859443ba7b4b1280a1ed54c671c2a2f6d6c2d.png",
+      "w": 290,
+      "h": 218,
+      "fmt": "PNG",
+      "feed": "WUMNLD"
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Checked iptv-org logos: 3840x2160 JPEG on white background (JPEG, no transparency) and Roku PNG 290x218 below size gate; official VHX site logo is white-background JPG (NBT+ 550x365); iOS app icon is white-box JPEG. No qualifying transparent SVG/PNG at gate size found. Best URL tried: https://i.imgur.com/oLvTOqQ.jpeg",
+   "previousAnswers": [
+    {
+     "file": "40",
+     "verdict": "no_logo_found",
+     "channelName": "National Black TV (NBT)",
+     "logoURL": null,
+     "notes": "Checked iptv-org logos: 3840x2160 JPEG on white background (JPEG, no transparency) and Roku PNG 290x218 below size gate; official VHX site logo is white-background JPG (NBT+ 550x365); iOS app icon is white-box JPEG. No qualifying transparent SVG/PNG at gate size found. Best URL tried: https://i.imgur.com/oLvTOqQ.jpeg"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1052",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPACE CITY HOME NETWORK",
+  "rowNames": [
+   "US: SPACE CITY HOME NETWORK HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Same channel as B1051. Only logo found is en-wiki 466x154 PNG (below size gate) at https://upload.wikimedia.org/wikipedia/en/a/ad/Space_City_Home_Network_Logo.png; checked Commons/en-wiki search, iptv-org, guide, official site (parked lander), Logopedia (SVG NEEDED), trademark image (320x106). No qualifying file.",
+   "previousAnswers": [
+    {
+     "file": "52",
+     "verdict": "no_logo_found",
+     "channelName": "Space City Home Network",
+     "logoURL": null,
+     "notes": "Same channel as B1051. Only logo found is en-wiki 466x154 PNG (below size gate) at https://upload.wikimedia.org/wikipedia/en/a/ad/Space_City_Home_Network_Logo.png; checked Commons/en-wiki search, iptv-org, guide, official site (parked lander), Logopedia (SVG NEEDED), trademark image (320x106). No qualifying file."
+    }
+   ]
+  }
+ }
+]

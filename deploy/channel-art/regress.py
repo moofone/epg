@@ -1,17 +1,15 @@
 #!/usr/bin/env python3
-"""Compare live vs sim replay: rows whose match changed or was lost, and picks lost."""
-import json, pathlib
-import sys; sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
-from providers import PROVIDERS
-off = pathlib.Path.home() / 'dev/git/wt/Plozz/coverage72/.build/exhaust/offline/'
-bad = 0
-for label, p in [(x['label'], x['prefix']) for x in PROVIDERS]:
-    a, b = json.load(open(off / (p + 'exhaust-matches.json'))), json.load(open(off / ('sim-' + p + 'exhaust-matches.json')))
-    pa, pb = json.load(open(off / (p + 'exhaust-after.json'))), json.load(open(off / ('sim-' + p + 'exhaust-after.json')))
-    changed = [k for k in a if b.get(k) is None]
-    lost = [k for k in pa if k not in pb]
-    swapped = [k for k in pa if k in pb and pa[k] != pb[k]]
-    print(label, 'matches', len(a), '->', len(b), 'changed/lost', len(changed), 'picks', len(pa), '->', len(pb), 'lost', len(lost), 'swapped', len(swapped))
-    for k in (changed + lost + swapped)[:4]: print('  ', k, a.get(k), '->', b.get(k), '|', pa.get(k), '->', pb.get(k))
-    bad += len(changed) + len(lost)
-raise SystemExit(1 if bad else 0)
+"""Compare live vs sim replay: rows that lose an icon (fails) or swap icon, and rows gained, per country."""
+import json, pathlib, re, collections
+off = pathlib.Path(__file__).resolve().parent / 'ref' / 'harness' / 'data'
+rows = {r[0]: r[1] for r in json.load(open(off / 'a-rows.json'))}
+a, b = json.load(open(off / 'a-live-icons.json')), json.load(open(off / 'a-sim-icons.json'))
+cc = lambda n: 'US' if re.match(r'US\W', n) else 'CA' if re.match(r'CA\W', n) else 'other'
+lost = [k for k in a if k not in b]; swapped = [k for k in a if k in b and a[k] != b[k]]; gained = [k for k in b if k not in a]
+for c in ('US', 'CA', 'other'):
+    print(c, 'live', sum(cc(rows[k]) == c for k in a), 'sim', sum(cc(rows[k]) == c for k in b),
+          'lost', sum(cc(rows[k]) == c for k in lost), 'swapped', sum(cc(rows[k]) == c for k in swapped),
+          'gained', sum(cc(rows[k]) == c for k in gained))
+for k in lost[:20]: print('  LOST', rows[k], a[k])
+for k in swapped[:6]: print('  SWAP', rows[k], a[k].rsplit('/',1)[1][:14], '->', b[k].rsplit('/',1)[1][:14])
+raise SystemExit(1 if lost else 0)

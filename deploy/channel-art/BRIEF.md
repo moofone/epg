@@ -86,3 +86,22 @@ channel names). Find a different, better file for the same channel: an SVG (Comm
 `File:` pages of older/newer versions, the official site's header SVG, brand press kit) or a PNG
 >= 702 px wide or >= 248 px tall. For `shared-logo` find the feed-specific lockup. If nothing
 qualifying exists after a real search, verdict `no_logo_found` and list what you checked in notes.
+
+## Round 2 batches (`S..`)
+Items carry a `round2` object: an earlier researcher already tried this brand and ended with
+`status` (`no_logo_found`, `unidentifiable`, or `invalid` = their file failed a gate; `gateReason`
+says which, e.g. `not crisp 95x90`, `unsafe svg`, `no transparency`). `previousAnswers` lists what
+they returned. Do NOT just repeat their search; go deeper:
+- Identify the channel properly first (call signs, owner, parent network, provider group, iptv-org
+  `api_channels.json` alt names, `ref/guide-channels.json`). For `unidentifiable`, explain what
+  the row most likely is; if it is a provider-made loop/event/show, use `not_a_linear_channel`.
+- Search Wikimedia Commons directly (`list=search&srnamespace=6`, category pages of the network,
+  older/newer logo versions), Wikidata P154 of the channel AND of its owner/parent where the
+  channel uses the parent's lockup, en/fr/es Wikipedia infobox files, the official website's
+  header/footer SVG (look in the HTML for `.svg` URLs and inline `<svg>`; an inline SVG copied
+  into a file is fine), press/media kits, app-store/social pages only if they give a transparent
+  PNG >= 702 px wide or >= 248 px tall.
+- A gate failure is never fixed by upscaling or by adding transparency yourself. A clean
+  wordmark SVG of the CURRENT logo from any reputable source is the best outcome.
+- Spend real effort (aim for 5+ distinct sources per brand) before `no_logo_found`; list the
+  sources you checked in `notes`.

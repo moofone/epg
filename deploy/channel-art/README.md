@@ -61,9 +61,7 @@ server, in `public/channel-art/<sha256>.png`, and are regenerated locally from
 
 - `rsvg-convert` and `sips` (macOS).
 - SSH access to the guide host.
-- A Plozz checkout with the offline exhaust replay harness. `process.py`,
-  `simulate.py` and `regress.py` look for it under
-  `~/dev/git/wt/Plozz/coverage72/.build/exhaust/offline`.
+- The replay harness (see "Replay harness" below), built into the ignored `ref/harness`.
 - `ref/providers.json` (ignored) names the provider corpora of the replay harness (see `providers.py`).
 - `ref/` (ignored) also holds the iptv-org API dumps (`api_channels.json`,
   `api_feeds.json`, `api_logos.json`), `gazetteer.json` and the guide snapshots.
@@ -80,3 +78,31 @@ Covered rows out of all rows, compared with the starting baseline:
 | B | US | 2771/3337 | 2908/3337 |
 
 That is 607 rows fixed. The 598 US show-loop rows were excluded by design.
+
+## Round 2 (US only)
+
+`mks.py` writes `batches/S00-S15.json` for brands that round 1 left as
+`no_logo_found`, `unidentifiable` or gate-failed `invalid`. Each item carries a
+`round2` object with the earlier verdict and answers; `BRIEF.md` has the
+round-2 instructions. `process.py` treats `S*` results like `R*` retries (an
+unsuccessful retry keeps an earlier found result) and ignores non-US `S*` rows.
+`tools/spec-round2.json` holds the verdicts researched by hand
+(`tools/build.py` turns it into `results/`). Result: 30 brands found, 63 no
+usable logo, 4 unidentifiable, 1 not a linear channel.
+
+## Replay harness
+
+`simulate.py` and `regress.py` replay the app's own guide-artwork matcher
+(`LiveTVGuideMatcher.channelIcons`, FeatureLiveTVCore) on the live guide and on
+the live guide with `deploy-plan.json` applied. `cycle.sh` is CLEAN when no row
+loses its guide icon. Build it once:
+
+1. `mkdir -p ref/harness && cd <Plozz checkout> && git archive <ref> Sources/CoreModels Sources/CoreNetworking Sources/MetadataKit Sources/FeatureLiveTVCore | tar -x -C <this dir>/ref/harness`
+2. Copy `harness/buildlibs.sh`, `harness/replay.swift` into `ref/harness`, `harness/BundleModule.swift` into `ref/harness/shim/`, and `Sources/FeatureLiveTVCore/Resources/*.json` into `ref/harness/res.bundle/`.
+3. `ref/harness/buildlibs.sh`, then compile `replay.swift` against `mod/*.a` (`swiftc ... -I mod replay.swift mod/lib*.a -o replay`). A cold build takes 15-60 min.
+4. Put `a-rows.json` (`[[id, name, [groups]]]` for the provider lineup), `guide-live.json`
+   (`{"names":{station:[names]},"icons":{station:url}}`) and `sizes.json` (PNG sizes) in `ref/harness/data`.
+
+This measures guide-icon matching only. It does not model the app's other logo
+sources (bundled iptv-org logos, curated brands, TMDB, Wikidata), so it shows
+that no row loses a guide icon, not total coverage.

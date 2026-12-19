@@ -1,0 +1,324 @@
+[
+ {
+  "brandID": "B0098",
+  "country": "CA",
+  "kind": "channel",
+  "key": "FRISSON",
+  "rowNames": [
+   "CA: FRISSON",
+   "CA FR: FRISSON HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "FrissonsTV.ca@SD",
+    "names": [
+     "Frissons TV SD",
+     "Frisson"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Only verifiable file enwiki Frissons TV New.png 300x226 fails size gate (needs >=702w or >=248h); Frissons TV.jpg 502x193 JPEG also fails. Official current logo https://frissonstv.com/wp-content/uploads/2025/06/Logo_frissons_tv.png exists but download returned HTTP 403 in this environment so could not be staged/verified",
+   "previousAnswers": [
+    {
+     "file": "04",
+     "verdict": "no_logo_found",
+     "channelName": "Frissons TV",
+     "logoURL": null,
+     "notes": "Only verifiable file enwiki Frissons TV New.png 300x226 fails size gate (needs >=702w or >=248h); Frissons TV.jpg 502x193 JPEG also fails. Official current logo https://frissonstv.com/wp-content/uploads/2025/06/Logo_frissons_tv.png exists but download returned HTTP 403 in this environment so could not be staged/verified"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0305",
+  "country": "US",
+  "kind": "channel",
+  "key": "BALLY SPORTS NEW ORLEANS",
+  "rowNames": [
+   "US: BALLY SPORTS NEW ORLEANS HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "BallySportsNewOrleans.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BallySportsNewOrleans.us",
+    "name": "Bally Sports New Orleans",
+    "closed": "2024-10-21",
+    "website": "https://www.ballysports.com/southwest/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/3qxKrIf.png",
+      "w": 512,
+      "h": 354,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 578x225",
+   "previousAnswers": [
+    {
+     "file": "15",
+     "verdict": "found",
+     "channelName": "Bally Sports New Orleans",
+     "logoURL": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bally_Sports_New_Orleans.png",
+     "notes": "Closed 2024-10-21 (iptv-org), never rebranded to FanDuel; Commons Bally logo is its last/current-at-closure logo"
+    },
+    {
+     "file": "R02",
+     "verdict": "no_logo_found",
+     "channelName": "FanDuel Sports Network New Orleans",
+     "logoURL": null,
+     "notes": "no New Orleans lockup on Commons"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0583",
+  "country": "US",
+  "kind": "channel",
+  "key": "FEAR FACTOR",
+  "rowNames": [
+   "US: FEAR FACTOR 4K",
+   "US| FEAR FACTOR"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [
+   "FearFactor.us",
+   "epg:FearFactor.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "FearFactor.us@UK",
+    "names": [
+     "Fear Factor"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "FearFactor.us@US",
+    "names": [
+     "Fear Factor"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "FearFactor.us",
+    "name": "Fear Factor",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/fear-factor",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/CIYnLWz.png",
+      "w": 472,
+      "h": 100,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real Pluto TV Fear Factor channel (iptv-org FearFactor.us, guide FearFactor.us@US) but no logo meets size gate: best is enwiki File:Fear-factor-logo.png 695x142 (https://upload.wikimedia.org/wikipedia/en/9/97/Fear-factor-logo.png) and iptv-org https://i.imgur.com/CIYnLWz.png 472x100, both <702px wide and <248px tall; pluto.tv/en/live-tv/fear-factor returned 404 and Pluto API 404; Commons Polish Fear Factor logo is 600x600 RGB no-alpha Polish branding.",
+   "previousAnswers": [
+    {
+     "file": "29",
+     "verdict": "no_logo_found",
+     "channelName": "Fear Factor",
+     "logoURL": null,
+     "notes": "Real Pluto TV Fear Factor channel (iptv-org FearFactor.us, guide FearFactor.us@US) but no logo meets size gate: best is enwiki File:Fear-factor-logo.png 695x142 (https://upload.wikimedia.org/wikipedia/en/9/97/Fear-factor-logo.png) and iptv-org https://i.imgur.com/CIYnLWz.png 472x100, both <702px wide and <248px tall; pluto.tv/en/live-tv/fear-factor returned 404 and Pluto API 404; Commons Polish Fear Factor logo is 600x600 RGB no-alpha Polish branding."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0758",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE POP HITS",
+  "rowNames": [
+   "US:  MUSIC CHOICE POP HITS",
+   "US| MUSIC CHOICE POP HITS"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoicePopHits.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoicePopHits.us",
+    "name": "Music Choice Pop Hits",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found.",
+   "previousAnswers": [
+    {
+     "file": "37",
+     "verdict": "no_logo_found",
+     "channelName": "Music Choice Pop Hits",
+     "logoURL": null,
+     "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0987",
+  "country": "US",
+  "kind": "channel",
+  "key": "OUTSIDE TV",
+  "rowNames": [
+   "US: OUTSIDE TV HD",
+   "US| OUTSIDE TV HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "OutsideTV.us",
+   "epg:OutsideTV.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "OutsideTVPlus.us@SD",
+    "names": [
+     "Outside TV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "OutsideTV.us",
+    "name": "Outside TV",
+    "closed": null,
+    "website": "http://www.outsidetv.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/0UMmG41.png",
+      "w": 512,
+      "h": 130,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://www.cynopsis.com/wp-content/uploads/2018/02/outside-tv.png",
+      "w": 484,
+      "h": 192,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/666988d3bac4421ebc533616/images/logo_20231219_220634_59.png",
+      "w": 238,
+      "h": 59,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real channel (iptv OutsideTV.us, epg hint OutsideTV.us; guide candidate OutsideTVPlus.us@SD is the distinct Outside TV+ service, so guideStationID null) but no qualifying file: Commons/enwiki File:Outside TV.png only 250x56 PNG; iptv-org best https://i.imgur.com/0UMmG41.png is 512x130 RGBA (downloaded and verified, fails 702w/248h gate), cynopsis copy 484x192, Dish distributor asset 240x120; official outsidetv.com/watch.outsideonline.com serves no standalone logo file (no logo img/SVG in page). Best URL: https://i.imgur.com/0UMmG41.png",
+   "previousAnswers": [
+    {
+     "file": "49",
+     "verdict": "no_logo_found",
+     "channelName": "Outside TV",
+     "logoURL": null,
+     "notes": "Real channel (iptv OutsideTV.us, epg hint OutsideTV.us; guide candidate OutsideTVPlus.us@SD is the distinct Outside TV+ service, so guideStationID null) but no qualifying file: Commons/enwiki File:Outside TV.png only 250x56 PNG; iptv-org best https://i.imgur.com/0UMmG41.png is 512x130 RGBA (downloaded and verified, fails 702w/248h gate), cynopsis copy 484x192, Dish distributor asset 240x120; official outsidetv.com/watch.outsideonline.com serves no standalone logo file (no logo img/SVG in page). Best URL: https://i.imgur.com/0UMmG41.png"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1149",
+  "country": "US",
+  "kind": "channel",
+  "key": "TRINITY TV",
+  "rowNames": [
+   "US| TRINITY TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | BIBLICAL | RELIGIOUS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "unidentifiable",
+   "gateReason": "ambiguous name",
+   "previousAnswers": [
+    {
+     "file": "57",
+     "verdict": "unidentifiable",
+     "channelName": "Trinity TV",
+     "logoURL": null,
+     "notes": "ambiguous name"
+    }
+   ]
+  }
+ }
+]

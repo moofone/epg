@@ -1,0 +1,337 @@
+[
+ {
+  "brandID": "B0023",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN GUJARATI",
+  "rowNames": [
+   "CA| ATN GUJARATI"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNGujarati.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNGujarati.ca",
+    "name": "ATN Gujarati",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-gujarati",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/IcdUpgn.png",
+      "w": 73,
+      "h": 64,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No qualifying file: enwiki Atn gujarati.png 337x295 has no alpha (white bg), official ATN logo https://asiantelevision.com/uploads/channel_logo/1507822282_atn-gujarati-web.png only 95x90, iptv imgur 73x64; Zee Gujarati.png is defunct 2005-2009 predecessor brand not current ATN Gujarati (now TV9-sourced)",
+   "previousAnswers": [
+    {
+     "file": "01",
+     "verdict": "no_logo_found",
+     "channelName": "ATN Gujarati",
+     "logoURL": null,
+     "notes": "No qualifying file: enwiki Atn gujarati.png 337x295 has no alpha (white bg), official ATN logo https://asiantelevision.com/uploads/channel_logo/1507822282_atn-gujarati-web.png only 95x90, iptv imgur 73x64; Zee Gujarati.png is defunct 2005-2009 predecessor brand not current ATN Gujarati (now TV9-sourced)"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0135",
+  "country": "CA",
+  "kind": "channel",
+  "key": "MOI SPORT",
+  "rowNames": [
+   "CA FR: MOI SPORT HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "unidentifiable",
+   "gateReason": "No Wikidata/iptv-org/guide entry for Moi Sport; web searches found only IPTV resale lists and an unrelated satellite listing snippet, no verifiable channel identity or logo",
+   "previousAnswers": [
+    {
+     "file": "06",
+     "verdict": "unidentifiable",
+     "channelName": "Moi Sport",
+     "logoURL": null,
+     "notes": "No Wikidata/iptv-org/guide entry for Moi Sport; web searches found only IPTV resale lists and an unrelated satellite listing snippet, no verifiable channel identity or logo"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0373",
+  "country": "US",
+  "kind": "channel",
+  "key": "BOXING",
+  "rowNames": [
+   "US| BOXING"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "TVSBoxing.us@SD",
+    "names": [
+     "TVS Boxing Network"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BoxingSpotlight.us",
+    "name": "Boxing Spotlight",
+    "closed": null,
+    "website": "https://www.carbontv.com/cams/boxing-spotlight/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/MT1smDH.jpg",
+      "w": 512,
+      "h": 269,
+      "fmt": "JPEG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "PlutoTVBoxing.us",
+    "name": "Pluto TV Boxing",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/pluto-tv-boxing",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/udpJM7Q.png",
+      "w": 488,
+      "h": 102,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   },
+   {
+    "id": "TVSBoxing.us",
+    "name": "TVS Boxing",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/30ZoF75.png",
+      "w": 136,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "provider B group is PLUTO TV, iptv-org PlutoTVBoxing.us; best logo found https://i.imgur.com/udpJM7Q.png is 488x102, fails size gate (<702 wide and <248 tall); Commons search for Pluto TV Boxing logo returned 0 hits, Wikidata empty, Pluto pages 404 from here",
+   "previousAnswers": [
+    {
+     "file": "18",
+     "verdict": "no_logo_found",
+     "channelName": "Pluto TV Boxing",
+     "logoURL": null,
+     "notes": "provider B group is PLUTO TV, iptv-org PlutoTVBoxing.us; best logo found https://i.imgur.com/udpJM7Q.png is 488x102, fails size gate (<702 wide and <248 tall); Commons search for Pluto TV Boxing logo returned 0 hits, Wikidata empty, Pluto pages 404 from here"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0695",
+  "country": "US",
+  "kind": "channel",
+  "key": "KEY TV",
+  "rowNames": [
+   "US: KEY TV HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "WCAYCD.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "WCAYCD.us",
+    "name": "WCAY-CD",
+    "closed": null,
+    "website": "https://wcay.floridakeystv.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/os2okGl.png",
+      "w": 400,
+      "h": 90,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "WCAY-CD Key West branded Key TV (provider hint WCAYCD.us, Wikidata Q7947608). Best file fails size gate: iptv-org PNG 400x90 RGBA https://i.imgur.com/os2okGl.png; Commons File:WCAY34.png 150x90. Official site wcay.floridakeystv.tv unreachable (403). No SVG or PNG >=702x248 found.",
+   "previousAnswers": [
+    {
+     "file": "34",
+     "verdict": "no_logo_found",
+     "channelName": "Key TV (WCAY-CD)",
+     "logoURL": null,
+     "notes": "WCAY-CD Key West branded Key TV (provider hint WCAYCD.us, Wikidata Q7947608). Best file fails size gate: iptv-org PNG 400x90 RGBA https://i.imgur.com/os2okGl.png; Commons File:WCAY34.png 150x90. Official site wcay.floridakeystv.tv unreachable (403). No SVG or PNG >=702x248 found."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0755",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE: HIP-HOP CLASSICS",
+  "rowNames": [
+   "US: MUSIC CHOICE: HIP-HOP CLASSICS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "MusicChoiceHipHopClassics.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceHipHopClassics.us",
+    "name": "Music Choice Hip-Hop Classics",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found.",
+   "previousAnswers": [
+    {
+     "file": "37",
+     "verdict": "no_logo_found",
+     "channelName": "Music Choice Hip-Hop Classics",
+     "logoURL": null,
+     "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1026",
+  "country": "US",
+  "kind": "channel",
+  "key": "RT NEWS",
+  "rowNames": [
+   "US: RT NEWS HD",
+   "US| RT NEWS HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:US-RT America"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "no transparency",
+   "previousAnswers": [
+    {
+     "file": "51",
+     "verdict": "found",
+     "channelName": "RT News",
+     "logoURL": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Russia-today-logo.svg",
+     "notes": "RT main-network logo via Wikidata P154 (Q22868) Commons SVG verified clean; provider hint epg:US-RT America is the RT America feed of RT, no RT America-specific logo on Commons/Wikipedia"
+    },
+    {
+     "file": "R05",
+     "verdict": "found",
+     "channelName": "RT",
+     "logoURL": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Russia-today-logo.svg",
+     "notes": "Wikidata P154"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1195",
+  "country": "US",
+  "kind": "channel",
+  "key": "Z CLASSIC",
+  "rowNames": [
+   "US: Z CLASSIC"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "no Wikimedia logo",
+   "previousAnswers": [
+    {
+     "file": "59",
+     "verdict": "no_logo_found",
+     "channelName": "Zee Classic",
+     "logoURL": null,
+     "notes": "no Wikimedia logo"
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,375 @@
+[
+ {
+  "brandID": "B0018",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN CRICKET PLUS",
+  "rowNames": [
+   "CA| ATN CRICKET PLUS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNCricketPlus.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNCricketPlus.ca",
+    "name": "ATN Cricket Plus",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-cricket-plus",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/C4WBetH.png",
+      "w": 83,
+      "h": 53,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 95x90",
+   "previousAnswers": [
+    {
+     "file": "00",
+     "verdict": "found",
+     "channelName": "ATN Cricket Plus",
+     "logoURL": "https://asiantelevision.com/uploads/channel_logo/1507821977_atn-cricket-plus-web.png",
+     "notes": "Exact ATN Cricket Plus logo from official ATN site channel_logo; only 95px PNG found (Wikipedia logo is GIF 389px, not PNG/SVG)"
+    },
+    {
+     "file": "R00",
+     "verdict": "no_logo_found",
+     "channelName": "ATN Cricket Plus",
+     "logoURL": null,
+     "notes": "no logo >= 702 px wide or >= 248 px tall found"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0129",
+  "country": "CA",
+  "kind": "channel",
+  "key": "LUDIKIDS",
+  "rowNames": [
+   "CA FR: LUDIKIDS",
+   "CA EN: LUDIKIDS"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 269x57",
+   "previousAnswers": [
+    {
+     "file": "06",
+     "verdict": "found",
+     "channelName": "Ludikids",
+     "logoURL": "https://ludikids.com/wp-content/uploads/2020/03/ludikids_website_logo_v2.png",
+     "notes": "GHI Media Ludikids linear kids channel; official site logo PNG (ludikids_website_logo_v2, RGBA, <512px); no Wikidata/Wikipedia logo found"
+    },
+    {
+     "file": "R00",
+     "verdict": "no_logo_found",
+     "channelName": "Ludikids",
+     "logoURL": null,
+     "notes": "no larger logo"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0359",
+  "country": "US",
+  "kind": "channel",
+  "key": "BLOOMBERG QUICKTAKE",
+  "rowNames": [
+   "US| BLOOMBERG QUICKTAKE"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "BloombergQuicktake.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "BloombergQuicktake.us",
+    "name": "Bloomberg Quicktake",
+    "closed": null,
+    "website": "https://www.bloomberg.com/qt",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/T4HwPUn.png",
+      "w": 512,
+      "h": 170,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 512x170",
+   "previousAnswers": [
+    {
+     "file": "17",
+     "verdict": "found",
+     "channelName": "Bloomberg Quicktake",
+     "logoURL": "https://i.imgur.com/T4HwPUn.png",
+     "notes": "Bloomberg Quicktake (Wikidata Q86536513 has no P154 logo); iptv-org PNG 512x170 RGBA verified hasAlpha yes; guide BloombergQuicktake.us@SD now named Bloomberg Originals so not exact, guide null; Bloomberg Television logo not used (different channel)"
+    },
+    {
+     "file": "R03",
+     "verdict": "no_logo_found",
+     "channelName": "Bloomberg Quicktake",
+     "logoURL": null,
+     "notes": "rebranded Bloomberg Originals; no own logo"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0691",
+  "country": "US",
+  "kind": "channel",
+  "key": "JUSTICE CENTRAL",
+  "rowNames": [
+   "US: JUSTICE CENTRAL HD",
+   "US| JUSTICE CENTRAL HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:JusticeCentral.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "JusticeCentralTV.us",
+    "name": "Justice Central.TV",
+    "closed": null,
+    "website": "https://justicecentral.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/peuHszg.png",
+      "w": 246,
+      "h": 155,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real Justice Central.TV channel (iptv-org JusticeCentralTV.us, official justicecentral.tv). Best files fail size gate: official logo_justicecentraltv.png 258x96 RGBA https://justicecentral.tv/files/2024/02/logo_justicecentraltv.png and iptv-org 246x155; ES Networks logo_justice.png 126x111. No SVG or PNG >=702x248 found (Wikidata/Wikipedia/Commons search, official site, ES Networks docs).",
+   "previousAnswers": [
+    {
+     "file": "34",
+     "verdict": "no_logo_found",
+     "channelName": "Justice Central.TV",
+     "logoURL": null,
+     "notes": "Real Justice Central.TV channel (iptv-org JusticeCentralTV.us, official justicecentral.tv). Best files fail size gate: official logo_justicecentraltv.png 258x96 RGBA https://justicecentral.tv/files/2024/02/logo_justicecentraltv.png and iptv-org 246x155; ES Networks logo_justice.png 126x111. No SVG or PNG >=702x248 found (Wikidata/Wikipedia/Commons search, official site, ES Networks docs)."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0761",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE TROPICALES",
+  "rowNames": [
+   "US: MUSIC CHOICE TROPICALES HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "MusicChoiceTropicales.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceTropicales.us",
+    "name": "Music Choice Tropicales",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No qualifying file >=702 wide or >=248 tall: enwiki Music_Choice_logo.png original 456x218 RGBA, official musicchoice.com (Wix) logo PNG 484x186 RGBA, fr/de wiki none, Commons Music-choice-logo.svg is old red wordmark not current silver MC logo, Wikidata Q747557 has no P154. iptv-org thumb 960px is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no Romances/Tropicales-specific logo found (Tropicales)",
+   "previousAnswers": [
+    {
+     "file": "38",
+     "verdict": "no_logo_found",
+     "channelName": "Music Choice Tropicales",
+     "logoURL": null,
+     "notes": "No qualifying file >=702 wide or >=248 tall: enwiki Music_Choice_logo.png original 456x218 RGBA, official musicchoice.com (Wix) logo PNG 484x186 RGBA, fr/de wiki none, Commons Music-choice-logo.svg is old red wordmark not current silver MC logo, Wikidata Q747557 has no P154. iptv-org thumb 960px is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no Romances/Tropicales-specific logo found (Tropicales)"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1014",
+  "country": "US",
+  "kind": "channel",
+  "key": "PTVN MUSIC",
+  "rowNames": [
+   "US| PTVN MUSIC"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | BIBLICAL | RELIGIOUS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No qualifying logo found: PTVN Music (ptvn.org / Roku channel by ChristianWorldMedia) has no Wikidata/iptv-org entry; ptvn.org fetch returns HTTP 444/parked, Roku listing exposes no logo file, myTuner artwork is 256x256 opaque (fails transparency/size quality)",
+   "previousAnswers": [
+    {
+     "file": "50",
+     "verdict": "no_logo_found",
+     "channelName": "PTVN Music",
+     "logoURL": null,
+     "notes": "No qualifying logo found: PTVN Music (ptvn.org / Roku channel by ChristianWorldMedia) has no Wikidata/iptv-org entry; ptvn.org fetch returns HTTP 444/parked, Roku listing exposes no logo file, myTuner artwork is 256x256 opaque (fails transparency/size quality)"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1191",
+  "country": "US",
+  "kind": "channel",
+  "key": "WORLD POKER TOUR",
+  "rowNames": [
+   "US| WORLD POKER TOUR",
+   "US| WORLD POKER TOUR HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV",
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "WorldPokerTour.us",
+   "epg:WorldPokerTour.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "WorldPokerTour.us@Germany",
+    "names": [
+     "World Poker Tour"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "WorldPokerTour.us@Italy",
+    "names": [
+     "World Poker Tour"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "WorldPokerTour.us@Spain",
+    "names": [
+     "World Poker Tour"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "WorldPokerTour.us@UK",
+    "names": [
+     "World Poker Tour"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "WorldPokerTour.us@US",
+    "names": [
+     "World Poker Tour"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "WorldPokerTour.us",
+    "name": "World Poker Tour",
+    "closed": null,
+    "website": "https://www.worldpokertour.tv/watch/channel/live/live/hFz9XetVSqRy-pluto",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/98kLMjj.png",
+      "w": 452,
+      "h": 140,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "only 483x142 PNG",
+   "previousAnswers": [
+    {
+     "file": "59",
+     "verdict": "no_logo_found",
+     "channelName": "World Poker Tour",
+     "logoURL": null,
+     "notes": "only 483x142 PNG"
+    }
+   ]
+  }
+ }
+]

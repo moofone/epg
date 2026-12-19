@@ -1,0 +1,261 @@
+[
+ {
+  "brandID": "B0048",
+  "country": "CA",
+  "kind": "channel",
+  "key": "BOOK TV",
+  "rowNames": [
+   "CA| BOOK TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "unsafe svg",
+   "previousAnswers": [
+    {
+     "file": "02",
+     "verdict": "found",
+     "channelName": "Book Television",
+     "logoURL": "https://upload.wikimedia.org/wikipedia/commons/0/09/BookTelevision_logo.svg",
+     "notes": "Book TV (Canada) = defunct BookTelevision channel; Commons SVG from Wikipedia article, Wikidata Q2910440"
+    },
+    {
+     "file": "R00",
+     "verdict": "no_logo_found",
+     "channelName": "Book TV",
+     "logoURL": null,
+     "notes": "only JPG on Wikipedia"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0184",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TRACE NAIJA",
+  "rowNames": [
+   "CA FR: TRACE NAIJA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "TraceNaija.fr@SD",
+    "names": [
+     "TRACE Naija"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No Wikipedia/Commons logo found (Trace Naija has no enwiki article, Commons search empty); best is iptv https://i.imgur.com/Rguekcp.png 512x242 RGBA, fails size gate (<702 wide and <248 tall); official trace.tv logo URL 404/SSL expired; guide TraceNaija.fr@SD exact",
+   "previousAnswers": [
+    {
+     "file": "09",
+     "verdict": "no_logo_found",
+     "channelName": "Trace Naija",
+     "logoURL": null,
+     "notes": "No Wikipedia/Commons logo found (Trace Naija has no enwiki article, Commons search empty); best is iptv https://i.imgur.com/Rguekcp.png 512x242 RGBA, fails size gate (<702 wide and <248 tall); official trace.tv logo URL 404/SSL expired; guide TraceNaija.fr@SD exact"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0518",
+  "country": "US",
+  "kind": "channel",
+  "key": "CSN WASHINGTON",
+  "rowNames": [
+   "US: CSN WASHINGTON HD",
+   "US| CSN WASHINGTON HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Channel is now Monumental Sports Network (Q5151012, ex CSN Washington). No qualifying file: enwiki Monumental_Sports_Network_Logo.png 408x244 RGBA and Commons NBC_Sports_Washington.png 600x196 both fail size gate; official monumentalsports.com MNMT-web.png 1920x1080 is white-background RGB (no alpha); corporate logo-color.svg is MSE parent logo, not the network logo. Best URLs: https://upload.wikimedia.org/wikipedia/en/e/e1/Monumental_Sports_Network_Logo.png and https://monumentalsports.com/wp-content/uploads/2024/04/MNMT-web.png",
+   "previousAnswers": [
+    {
+     "file": "25",
+     "verdict": "no_logo_found",
+     "channelName": "NBC Sports Washington",
+     "logoURL": null,
+     "notes": "Channel is now Monumental Sports Network (Q5151012, ex CSN Washington). No qualifying file: enwiki Monumental_Sports_Network_Logo.png 408x244 RGBA and Commons NBC_Sports_Washington.png 600x196 both fail size gate; official monumentalsports.com MNMT-web.png 1920x1080 is white-background RGB (no alpha); corporate logo-color.svg is MSE parent logo, not the network logo. Best URLs: https://upload.wikimedia.org/wikipedia/en/e/e1/Monumental_Sports_Network_Logo.png and https://monumentalsports.com/wp-content/uploads/2024/04/MNMT-web.png"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0735",
+  "country": "US",
+  "kind": "channel",
+  "key": "MGM",
+  "rowNames": [
+   "US: MGM HD",
+   "US| MGM HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "epg:MGM.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "MGMHD.us@SD",
+    "names": [
+     "MGM HD (USA)"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "MGMPlusDriveIn.us@SD",
+    "names": [
+     "MGM+ Drive-In"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "MGMPlusHits.us@East",
+    "names": [
+     "MGM+ Hits HD"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "MGMPlusMarquee.us@SD",
+    "names": [
+     "MGM+ Marquee HD"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "MGMHD.us",
+    "name": "MGM HD",
+    "closed": "2022-10-31",
+    "website": "http://www.mgmhd.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/FRbtrxo.png",
+      "w": 250,
+      "h": 174,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Channel closed 2022-10-31; no qualifying file: Commons/Wikidata P154 Mgmhd logo.png 197x49 and iptv-org imgur https://i.imgur.com/FRbtrxo.png 250x174 both fail PNG gate (702w/248h); Commons search mgmhd only that file, no SVG/large PNG exists",
+   "previousAnswers": [
+    {
+     "file": "36",
+     "verdict": "no_logo_found",
+     "channelName": "MGM HD",
+     "logoURL": null,
+     "notes": "Channel closed 2022-10-31; no qualifying file: Commons/Wikidata P154 Mgmhd logo.png 197x49 and iptv-org imgur https://i.imgur.com/FRbtrxo.png 250x174 both fail PNG gate (702w/248h); Commons search mgmhd only that file, no SVG/large PNG exists"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0828",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEWS 12 CONNECTICUT",
+  "rowNames": [
+   "US: NEWS 12 CONNECTICUT",
+   "US| NEWS 12 CONNECTICUT"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "News12PlusConnecticut.us",
+   "epg:News12CT.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata. Provider hint News12PlusConnecticut.us is the News12+ Connecticut simulcast; row name is the main News 12 Connecticut channel (iptv-org id spelled News12Conneticut.us).",
+   "previousAnswers": [
+    {
+     "file": "41",
+     "verdict": "no_logo_found",
+     "channelName": "News 12 Connecticut",
+     "logoURL": null,
+     "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata. Provider hint News12PlusConnecticut.us is the News12+ Connecticut simulcast; row name is the main News 12 Connecticut channel (iptv-org id spelled News12Conneticut.us)."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1084",
+  "country": "US",
+  "kind": "channel",
+  "key": "SUPERSPORT TENNIS",
+  "rowNames": [
+   "US: SUPERSPORT TENNIS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "no SuperSport Tennis logo on Wikimedia",
+   "previousAnswers": [
+    {
+     "file": "54",
+     "verdict": "no_logo_found",
+     "channelName": "SuperSport Tennis",
+     "logoURL": null,
+     "notes": "no SuperSport Tennis logo on Wikimedia"
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,238 @@
+[
+ {
+  "brandID": "B0031",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN PUNJABI TV",
+  "rowNames": [
+   "CA| ATN PUNJABI TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No distinct Wikidata/iptv-org entity for ATN Punjabi TV; appears duplicate provider B naming of ATN Punjabi (B0030, ex Alpha ETC Punjabi) - no distinct logo exists; best official ATN Punjabi logo https://asiantelevision.com/uploads/channel_logo/1553629444_atn-punjabi-web.png only 95x90, below gate. Punjabi TV Canada (Studio7, Q30640607) is a different non-ATN channel with no logo file",
+   "previousAnswers": [
+    {
+     "file": "01",
+     "verdict": "no_logo_found",
+     "channelName": "ATN Punjabi TV",
+     "logoURL": null,
+     "notes": "No distinct Wikidata/iptv-org entity for ATN Punjabi TV; appears duplicate provider B naming of ATN Punjabi (B0030, ex Alpha ETC Punjabi) - no distinct logo exists; best official ATN Punjabi logo https://asiantelevision.com/uploads/channel_logo/1553629444_atn-punjabi-web.png only 95x90, below gate. Punjabi TV Canada (Studio7, Q30640607) is a different non-ATN channel with no logo file"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0177",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TIVI 5",
+  "rowNames": [
+   "CA FR: TIVI 5"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 162x82",
+   "previousAnswers": [
+    {
+     "file": "08",
+     "verdict": "found",
+     "channelName": "TiVi5 Monde",
+     "logoURL": "https://i.imgur.com/fVVKpmk.png",
+     "notes": "TiVi5 Monde (CA FR row); Wikidata P154 Commons TiVi5 monde.png rejected: RGB no alpha, so transparent iptv-org imgur PNG of same current logo used (162px, only transparent source found; tv5monde.com fetch failed/no larger logo)"
+    },
+    {
+     "file": "R00",
+     "verdict": "no_logo_found",
+     "channelName": "TiVi5 Monde",
+     "logoURL": null,
+     "notes": "only 180x180 PNG"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0490",
+  "country": "US",
+  "kind": "channel",
+  "key": "CMT MUSIC",
+  "rowNames": [
+   "US| CMT MUSIC"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "CMTMusic.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "CMTMusic.us",
+    "name": "CMT Music",
+    "closed": null,
+    "website": "http://www.cmt.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/mRzh6Fb.png",
+      "w": 512,
+      "h": 83,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real channel (formerly CMT Pure Country, Q5013036) but no file passing size gate: Commons File:CMT Music Channel Logo.png only 200x34 (best URL https://upload.wikimedia.org/wikipedia/commons/f/fa/CMT_Music_Channel_Logo.png), iptv-org CMTMusic.us PNG 512x83, official cmt.com only carries main CMT svg; Fubo/DIRECTV/streamable pages 404/blocked, Logopedia has no SVG, Commons candidate filenames none",
+   "previousAnswers": [
+    {
+     "file": "24",
+     "verdict": "no_logo_found",
+     "channelName": "CMT Music",
+     "logoURL": null,
+     "notes": "Real channel (formerly CMT Pure Country, Q5013036) but no file passing size gate: Commons File:CMT Music Channel Logo.png only 200x34 (best URL https://upload.wikimedia.org/wikipedia/commons/f/fa/CMT_Music_Channel_Logo.png), iptv-org CMTMusic.us PNG 512x83, official cmt.com only carries main CMT svg; Fubo/DIRECTV/streamable pages 404/blocked, Logopedia has no SVG, Commons candidate filenames none"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0715",
+  "country": "US",
+  "kind": "channel",
+  "key": "LIFETIME REAL WOMEN",
+  "rowNames": [
+   "US: LIFETIME REAL WOMEN HD",
+   "US| LIFETIME REAL WOMEN HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "LifetimeRealWomen.us",
+   "epg:LRW.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "LifetimeRealWomen.us",
+    "name": "Lifetime Real Women",
+    "closed": null,
+    "website": "https://www.aenetworks.tv/our-networks/lifetime",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/LRW_logo_2012.png/960px-LRW_logo_2012.png",
+      "w": 960,
+      "h": 396,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "unidentifiable",
+   "gateReason": "PENDING research",
+   "previousAnswers": [
+    {
+     "file": "35",
+     "verdict": "unidentifiable",
+     "channelName": "Lifetime Real Women",
+     "logoURL": null,
+     "notes": "PENDING research"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0823",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEW JERSEY 12 NEWS",
+  "rowNames": [
+   "US: NEW JERSEY 12 NEWS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata. Row name 'NEW JERSEY 12 NEWS' is the same channel as B0830 News 12 New Jersey.",
+   "previousAnswers": [
+    {
+     "file": "41",
+     "verdict": "no_logo_found",
+     "channelName": "News 12 New Jersey",
+     "logoURL": null,
+     "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata. Row name 'NEW JERSEY 12 NEWS' is the same channel as B0830 News 12 New Jersey."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1067",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM SPORTS 1",
+  "rowNames": [
+   "US: SPECTRUM SPORTS 1 ᴴᴰ",
+   "US| SPECTRUM SPORTS 1"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "ambiguous Spectrum Sports overflow feed; no distinct logo",
+   "previousAnswers": [
+    {
+     "file": "53",
+     "verdict": "no_logo_found",
+     "channelName": "Spectrum Sports 1",
+     "logoURL": null,
+     "notes": "ambiguous Spectrum Sports overflow feed; no distinct logo"
+    }
+   ]
+  }
+ }
+]

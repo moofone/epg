@@ -1,0 +1,273 @@
+[
+ {
+  "brandID": "B0065",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CHANNEL PUNJABI",
+  "rowNames": [
+   "CA| CHANNEL PUNJABI"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ChannelPunjabi.ca",
+   "epg:PTCPunjabi.uk"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ChannelPunjabi.ca",
+    "name": "Channel Punjabi",
+    "closed": null,
+    "website": null,
+    "logos": []
+   }
+  ],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 147x65",
+   "previousAnswers": [
+    {
+     "file": "03",
+     "verdict": "found",
+     "channelName": "Channel Punjabi",
+     "logoURL": "https://upload.wikimedia.org/wikipedia/en/6/67/Channel_Punjabi.png",
+     "notes": "Channel Punjabi enwiki PNG only 147x65 RGBA; iptv-org ChannelPunjabi.ca has no logo entry"
+    },
+    {
+     "file": "R00",
+     "verdict": "no_logo_found",
+     "channelName": "Channel Punjabi",
+     "logoURL": null,
+     "notes": "no Wikimedia logo"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0235",
+  "country": "US",
+  "kind": "channel",
+  "key": "A WEALTH OF ENTERTAINMENT (AWE)",
+  "rowNames": [
+   "US: A WEALTH OF ENTERTAINMENT (AWE)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 300x116",
+   "previousAnswers": [
+    {
+     "file": "11",
+     "verdict": "found",
+     "channelName": "AWE (A Wealth of Entertainment)",
+     "logoURL": "https://awetv.com/wp-content/uploads/2025/10/AWE-top-logo.webp",
+     "notes": "Official AWE top logo (transparent WebP converted to PNG with sips; iptv-org PNG had no alpha, Commons logo is JPEG); iptv AWE.us Herring Networks"
+    },
+    {
+     "file": "R01",
+     "verdict": "no_logo_found",
+     "channelName": "AWE (A Wealth of Entertainment)",
+     "logoURL": null,
+     "notes": "in progress retry search"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0557",
+  "country": "US",
+  "kind": "channel",
+  "key": "EL REY REBEL",
+  "rowNames": [
+   "US| EL REY REBEL HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real Fuse Media FAST channel launched 2024 (enwiki El Rey Network/Fuse Media; fuse.tv/live-tv/el-rey-rebel) under El Rey Network Q5352017, but no qualifying logo: official Fuse logo https://www.fuse.tv/_nuxt/el-rey-rebel/img/el-rey-rebel-logo.png is only 320x181 (fails 702x248 gate); Commons El Rey Network.png 203x147 also sub-gate and is main network not Rebel; Plex page no direct logo",
+   "previousAnswers": [
+    {
+     "file": "27",
+     "verdict": "no_logo_found",
+     "channelName": "El Rey Rebel",
+     "logoURL": null,
+     "notes": "Real Fuse Media FAST channel launched 2024 (enwiki El Rey Network/Fuse Media; fuse.tv/live-tv/el-rey-rebel) under El Rey Network Q5352017, but no qualifying logo: official Fuse logo https://www.fuse.tv/_nuxt/el-rey-rebel/img/el-rey-rebel-logo.png is only 320x181 (fails 702x248 gate); Commons El Rey Network.png 203x147 also sub-gate and is main network not Rebel; Plex page no direct logo"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0756",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE JAZZ",
+  "rowNames": [
+   "US| MUSIC CHOICE JAZZ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoiceJazz.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceJazz.us",
+    "name": "Music Choice Jazz",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found.",
+   "previousAnswers": [
+    {
+     "file": "37",
+     "verdict": "no_logo_found",
+     "channelName": "Music Choice Jazz",
+     "logoURL": null,
+     "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0832",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEWS 12 THE BRONX",
+  "rowNames": [
+   "US: NEWS 12 THE BRONX 4K",
+   "US| NEWS 12 THE BRONX"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "News12Bronx.us",
+   "epg:News12Bronx.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata. No standalone Wikidata item for the Bronx channel; parent is News 12 Networks Q17071643.",
+   "previousAnswers": [
+    {
+     "file": "41",
+     "verdict": "no_logo_found",
+     "channelName": "News 12 The Bronx",
+     "logoURL": null,
+     "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata. No standalone Wikidata item for the Bronx channel; parent is News 12 Networks Q17071643."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1101",
+  "country": "US",
+  "kind": "channel",
+  "key": "THE CAROL BURNETT SHOW",
+  "rowNames": [
+   "US| THE CAROL BURNETT SHOW"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [
+   "TheCarolBurnettShow.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "TheCarolBurnettShow.us@SD",
+    "names": [
+     "The Carol Burnett Show"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "TheCarolBurnettShow.us",
+    "name": "The Carol Burnett Show",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/the-carol-burnett-show",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/1a03FlX.png",
+      "w": 484,
+      "h": 150,
+      "fmt": "PNG",
+      "feed": null
+     },
+     {
+      "url": "https://i.imgur.com/gFHKCbZ.png",
+      "w": 484,
+      "h": 150,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "FAST channel; Wikidata P154 | rejected https://upload.wikimedia.org/wikipedia/commons/c/c5/The_Carol_Burnett_Show_logo.svg: ['<image'] 0x0",
+   "previousAnswers": [
+    {
+     "file": "55",
+     "verdict": "no_logo_found",
+     "channelName": "The Carol Burnett Show",
+     "logoURL": null,
+     "notes": "FAST channel; Wikidata P154 | rejected https://upload.wikimedia.org/wikipedia/commons/c/c5/The_Carol_Burnett_Show_logo.svg: ['<image'] 0x0"
+    }
+   ]
+  }
+ }
+]
