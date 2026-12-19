@@ -1,0 +1,235 @@
+{
+ "S00": [
+  [
+   "B0018",
+   "no_logo_found",
+   "ATN Cricket Plus",
+   null,
+   "low",
+   "round2 parent recheck: not crisp 95x90",
+   null
+  ],
+  [
+   "B0129",
+   "no_logo_found",
+   "Ludikids",
+   null,
+   "low",
+   "ludikids.ca no longer resolves | round2 parent recheck: not crisp 269x57",
+   null
+  ],
+  [
+   "B0359",
+   "no_logo_found",
+   "Bloomberg Quicktake",
+   null,
+   "low",
+   "rebranded Bloomberg Originals 2023; bloomberg.com 403; Commons only other Bloomberg lockups | round2 parent recheck: not crisp 512x170",
+   null
+  ],
+  [
+   "B0691",
+   "no_logo_found",
+   "Justice Central.TV",
+   null,
+   "low",
+   "site icon cropped-logo_justicecentraltv.png 512x512 is an opaque blurry upscale | round2 parent recheck: Real Justice Central.TV channel (iptv-org JusticeCentralTV.us, official justicecentral.tv). Best files fail size gate: official logo_justicecentraltv.png 258x96 RGBA https://justicecentral.tv/files/2024/02/logo_justicecentraltv.png and iptv-org 246x155; ES Networks logo_justice.png 126x111. No SVG or PNG >=702x248 found (Wikidata/Wikipedia/Commons search, official site, ES Networks docs).",
+   null
+  ],
+  [
+   "B0761",
+   "no_logo_found",
+   "Music Choice Tropicales",
+   null,
+   "low",
+   "round2 parent recheck: No qualifying file >=702 wide or >=248 tall: enwiki Music_Choice_logo.png original 456x218 RGBA, official musicchoice.com (Wix) logo PNG 484x186 RGBA, fr/de wiki none, Commons Music-choice-logo.svg is old red wordmark not current silver MC logo, Wikidata Q747557 has no P154. iptv-org thumb 960px is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choi",
+   null
+  ],
+  [
+   "B1014",
+   "no_logo_found",
+   "PTVN Music",
+   null,
+   "low",
+   "round2 parent recheck: No qualifying logo found: PTVN Music (ptvn.org / Roku channel by ChristianWorldMedia) has no Wikidata/iptv-org entry; ptvn.org fetch returns HTTP 444/parked, Roku listing exposes no logo file, myTuner artwork is 256x256 opaque (fails transparency/size quality)",
+   null
+  ],
+  [
+   "B1191",
+   "found",
+   "World Poker Tour",
+   "file:///Users/greg/dev/git/wt/epg/channel-art-exhaust/scratch/S00/WPT_Light_R.png",
+   "high",
+   "Official WPT press kit https://www.clubwpt.com/logos/ -> Dropbox WPT_Logos_01312024_R.zip, WPT_Light_R.png 2500x736 RGBA (light variant for dark backgrounds)",
+   null
+  ]
+ ],
+ "S02": [
+  [
+   "B0026",
+   "no_logo_found",
+   "ATN Life",
+   null,
+   "low",
+   "round2 parent recheck: ATN-own Canadian Hindi general channel (official ATN page); no Wikidata/Wikipedia/Commons entity, best official ATN logo https://asiantelevision.com/uploads/channel_logo/1526412017_atn-life-web.png only 95x90 RGBA and iptv imgur 70x52, both below size gate",
+   null
+  ],
+  [
+   "B0153",
+   "no_logo_found",
+   "RT",
+   null,
+   "low",
+   "RT logo is a solid green square (official, no transparency); RT America transparent lockup is a different (closed) feed",
+   null
+  ],
+  [
+   "B0374",
+   "no_logo_found",
+   "Boxing TV",
+   null,
+   "low",
+   "round2 parent recheck: Real Triple-B Media/Main Events FAST channel (launched 2022, watchboxing.tv); no qualifying logo exists in sources checked: Wikidata search empty, Commons Boxing TV logo search no relevant file, iptv-org/guide refs have no Boxing TV entry, official watchboxing.tv site no longer resolves and boxingtv.com was unreachable",
+   null
+  ],
+  [
+   "B0706",
+   "no_logo_found",
+   "Law&Crime Network",
+   null,
+   "low",
+   "Law&Crime Network (LawCrime.us); same channel as B0708 whose Commons Law_&_Crime_logo.png 975x175 is opaque navy; lawandcrime.com 403; iptv-org only 512 JPEG",
+   null
+  ],
+  [
+   "B0797",
+   "no_logo_found",
+   "NECN",
+   null,
+   "low",
+   "round2 parent recheck: now Spectrum News NECN; only current logo found is enwiki local File:NECN Logo 2026.webp 604x165 (wrong format and below 702x248 gate) https://upload.wikimedia.org/wikipedia/en/b/b5/NECN_Logo_2026.webp ; iptv-org NECN.us imgur PNG 512x111 also fails size; Commons has no NECN/Spectrum NECN logo; official Spectrum site 404/no larger file",
+   null
+  ],
+  [
+   "B1051",
+   "no_logo_found",
+   "Space City Home Network",
+   null,
+   "low",
+   "spacecityhomenetwork.com parked | round2 parent recheck: Short provider name for Space City Home Network (Houston Astros/Rockets RSN, ex AT&T SportsNet Southwest). Only logo found is en-wiki File:Space_City_Home_Network_Logo.png 466x154 (fails 702x248 gate) at https://upload.wikimedia.org/wikipedia/en/a/ad/Space_City_Home_Network_Logo.png; Commons has no other file, Logopedia lists SVG NEEDED, official site is a parked lander, trademark drawing is 320x1",
+   null
+  ]
+ ],
+ "S04": [
+  [
+   "B0030",
+   "no_logo_found",
+   "ATN Punjabi",
+   null,
+   "low",
+   "round2 parent recheck: ATN Alpha ETC Punjabi renamed ATN Punjabi 2019; enwiki ATN Punjabi.jpg 100x88 JPEG and official ATN logo https://asiantelevision.com/uploads/channel_logo/1553629444_atn-punjabi-web.png 95x90, both below size gate; no Commons/large PNG",
+   null
+  ],
+  [
+   "B0175",
+   "found",
+   "The News Forum",
+   "file:///Users/greg/dev/git/wt/epg/channel-art-exhaust/scratch/S04/TheNewsForum.svg",
+   "medium",
+   "Inline header SVG (aria-label The News Forum, viewBox 207.4x64.7) from https://thenewsforum.ca/ ; gold emblem + white wordmark for dark backgrounds",
+   null
+  ],
+  [
+   "B0462",
+   "no_logo_found",
+   "Cleo TV",
+   null,
+   "low",
+   "cleotv.com is a parked domain; Commons CLEO_TV.png 523x150; iptv-org 510x147 | round2 parent recheck: not crisp 523x150",
+   null
+  ],
+  [
+   "B0707",
+   "no_logo_found",
+   "Law&Crime Network",
+   null,
+   "low",
+   "Law&Crime Network, same channel as B0706/B0708; no transparent logo >=702x248 (Commons 975x175 opaque navy, iptv-org 512 JPEG)",
+   null
+  ],
+  [
+   "B0805",
+   "no_logo_found",
+   "NECN",
+   null,
+   "low",
+   "round2 parent recheck: Current 2026 logo only found as enwiki WebP 604x165 (below size gate, wrong format); iptv-org PNG 512x111 also below gate. Commons has no NECN logo file; official Spectrum/NECN sites expose no qualifying logo asset (Scene7 asset is regional illustration, trade-press image is logo over photo). No SVG or PNG >=702x248 exists as far as found. Best URL: https://upload.wikimedia.org/wikipedia/en/b/b5/N",
+   null
+  ],
+  [
+   "B1066",
+   "no_logo_found",
+   "Spectrum OC16",
+   null,
+   "low",
+   "oc16.tv is a JS app; en-wiki Oc16_Television.png 200x86 | round2 parent recheck: no Wikipedia/Commons logo for OC16 found",
+   null
+  ]
+ ],
+ "S09": [
+  [
+   "B0058",
+   "no_logo_found",
+   "CCTV Entertainment (CCTV-3)",
+   null,
+   "low",
+   "round2 parent recheck: Zhongguo central TV entertainment channel logo on zh.wikipedia File:CCTV Entertainment Channel Logo.png (https://upload.wikimedia.org/wikipedia/zh/8/88/CCTV_Entertainment_Channel_Logo.png) is 536x185 PNG below size gate (needs >=702 wide or >=248 tall); enwiki article has no logo and no SVG/larger file found on Commons",
+   null
+  ],
+  [
+   "B0214",
+   "no_logo_found",
+   "ATN Zoom",
+   null,
+   "low",
+   "round2 parent recheck: not crisp 95x90",
+   null
+  ],
+  [
+   "B0549",
+   "no_logo_found",
+   "Duck Dynasty (Pluto TV)",
+   null,
+   "low",
+   "round2 parent recheck: Pluto TV Duck Dynasty linear channel in iptv-org (DuckDynasty.us, guide DuckDynasty.us@UK) but no qualifying logo: only iptv-org PNG https://i.imgur.com/vMcSlwm.png 476x44 (fails 702x248 gate); no Commons/Wikidata P154 channel logo; Pluto page fetch 404",
+   null
+  ],
+  [
+   "B0753",
+   "no_logo_found",
+   "Music Choice Classic Country",
+   null,
+   "low",
+   "round2 parent recheck: No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of t",
+   null
+  ],
+  [
+   "B0830",
+   "no_logo_found",
+   "News 12 New Jersey",
+   null,
+   "low",
+   "round2 parent recheck: Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Op",
+   null
+  ],
+  [
+   "B1085",
+   "not_a_linear_channel",
+   "Takeshi's Castle (Pluto TV)",
+   null,
+   "medium",
+   "Single-show Pluto TV loop; no channel brand distinct from the show",
+   null
+  ]
+ ]
+}

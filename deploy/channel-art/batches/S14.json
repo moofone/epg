@@ -1,0 +1,302 @@
+[
+ {
+  "brandID": "B0125",
+  "country": "CA",
+  "kind": "channel",
+  "key": "KTO",
+  "rowNames": [
+   "CA FR: KTO"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "KTO.fr@SD",
+    "names": [
+     "KTO"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 176x158",
+   "previousAnswers": [
+    {
+     "file": "06",
+     "verdict": "found",
+     "channelName": "KTO",
+     "logoURL": "https://upload.wikimedia.org/wikipedia/commons/7/7a/KTO_t%C3%A9l%C3%A9vision_catholique_-_logo_2022.png",
+     "notes": "French Catholic KTO; Commons logo 2022 PNG (Wikipedia infobox); guide KTO.fr@SD exact"
+    },
+    {
+     "file": "R00",
+     "verdict": "no_logo_found",
+     "channelName": "KTO",
+     "logoURL": null,
+     "notes": "only 176x158 PNG on Commons"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0350",
+  "country": "US",
+  "kind": "channel",
+  "key": "BILLIARD TV",
+  "rowNames": [
+   "US: BILLIARD TV"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "BilliardTV.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "BilliardTV.us@SD",
+    "names": [
+     "Billiard TV"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BilliardTV.us",
+    "name": "Billiard TV",
+    "closed": null,
+    "website": "https://streamstak.com/billiardtv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/BZijfKh.png",
+      "w": 297,
+      "h": 48,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 297x48",
+   "previousAnswers": [
+    {
+     "file": "17",
+     "verdict": "found",
+     "channelName": "Billiard TV",
+     "logoURL": "https://i.imgur.com/BZijfKh.png",
+     "notes": "Real Billiard TV channel; guide BilliardTV.us@SD exact; no Wikidata/Wikipedia logo found (wbsearch empty), iptv-org PNG 297x48 RGBA verified hasAlpha yes (below 512, best available)"
+    },
+    {
+     "file": "R03",
+     "verdict": "no_logo_found",
+     "channelName": "Billiard TV",
+     "logoURL": null,
+     "notes": "no larger logo"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0628",
+  "country": "US",
+  "kind": "channel",
+  "key": "GHOST HUNTERS",
+  "rowNames": [
+   "US: GHOST HUNTERS 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "GhostHunters.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "GhostHunters.us@UK",
+    "names": [
+     "Ghost Hunters Channel"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "GhostHunters.us",
+    "name": "Ghost Hunters",
+    "closed": null,
+    "website": "https://lionsgatechannels.com/channel/ghost-hunters",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/KdBr6rG.png",
+      "w": 434,
+      "h": 232,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real Lionsgate FAST channel Ghost Hunters (iptv-org GhostHunters.us, alt name Ghost Hunters Channel; guide GhostHunters.us@UK), but no logo meeting size gate: best files are iptv-org https://i.imgur.com/KdBr6rG.png (434x232 PNG, RGBA) and official Lionsgate https://lionsgatechannels.com/assets/img/menu-v2/fast-series/Ghost-Hunters.png (179x130 PNG) - both <702px wide and <248px tall. No Commons/Wikipedia logo found (Commons search empty, Ghost Hunters article has no logo file).",
+   "previousAnswers": [
+    {
+     "file": "31",
+     "verdict": "no_logo_found",
+     "channelName": "Ghost Hunters",
+     "logoURL": null,
+     "notes": "Real Lionsgate FAST channel Ghost Hunters (iptv-org GhostHunters.us, alt name Ghost Hunters Channel; guide GhostHunters.us@UK), but no logo meeting size gate: best files are iptv-org https://i.imgur.com/KdBr6rG.png (434x232 PNG, RGBA) and official Lionsgate https://lionsgatechannels.com/assets/img/menu-v2/fast-series/Ghost-Hunters.png (179x130 PNG) - both <702px wide and <248px tall. No Commons/Wikipedia logo found (Commons search empty, Ghost Hunters article has no logo file)."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0759",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE ROCK HITS",
+  "rowNames": [
+   "US| MUSIC CHOICE ROCK HITS"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoiceRockHits.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceRockHits.us",
+    "name": "Music Choice Rock Hits",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found.",
+   "previousAnswers": [
+    {
+     "file": "37",
+     "verdict": "no_logo_found",
+     "channelName": "Music Choice Rock Hits",
+     "logoURL": null,
+     "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1007",
+  "country": "US",
+  "kind": "channel",
+  "key": "POWERNATION",
+  "rowNames": [
+   "US| POWERNATION HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "PowerNationTV.us@SD",
+    "names": [
+     "Powernation"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "PowerNationTV.us",
+    "name": "PowerNation TV",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/jguTO8E.png",
+      "w": 211,
+      "h": 87,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No qualifying file: iptv-org logo https://i.imgur.com/jguTO8E.png is 211x87 (below size gate); official powernationtv.com header is inline old red-box SVG, pn_icon_2024.png is opaque 400x400 red box, pn_studios_light.svg is the white Studios variant. Best URL: https://i.imgur.com/jguTO8E.png",
+   "previousAnswers": [
+    {
+     "file": "50",
+     "verdict": "no_logo_found",
+     "channelName": "PowerNation TV",
+     "logoURL": null,
+     "notes": "No qualifying file: iptv-org logo https://i.imgur.com/jguTO8E.png is 211x87 (below size gate); official powernationtv.com header is inline old red-box SVG, pn_icon_2024.png is opaque 400x400 red box, pn_studios_light.svg is the white Studios variant. Best URL: https://i.imgur.com/jguTO8E.png"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1151",
+  "country": "US",
+  "kind": "channel",
+  "key": "TUBI MLB",
+  "rowNames": [
+   "US: TUBI MLB ᴴᴰ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Tubi FAST channel; no own logo",
+   "previousAnswers": [
+    {
+     "file": "57",
+     "verdict": "no_logo_found",
+     "channelName": "Tubi MLB",
+     "logoURL": null,
+     "notes": "Tubi FAST channel; no own logo"
+    }
+   ]
+  }
+ }
+]

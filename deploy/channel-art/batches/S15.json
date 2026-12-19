@@ -1,0 +1,317 @@
+[
+ {
+  "brandID": "B0126",
+  "country": "CA",
+  "kind": "channel",
+  "key": "LA CHAINE",
+  "rowNames": [
+   "CA FR: LA CHAINE HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "Automotolachaine.fr@SD",
+    "names": [
+     "AUTOMOTO LA CHAINE"
+    ],
+    "hasIcon": true
+   },
+   {
+    "id": "LaChaineMeteo.fr@SD",
+    "names": [
+     "LA CHAINE METEO"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "LaChaineDisney.ca",
+    "name": "La Chaine Disney",
+    "closed": "2025-09-01",
+    "website": "http://www.disneylachaine.ca/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/DisneyLaChaine.svg/960px-DisneyLaChaine.svg.png",
+      "w": 960,
+      "h": 420,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "unidentifiable",
+   "gateReason": "Ambiguous: CA FR LA CHAINE HD could be Automoto La Chaine, La Chaine Meteo, La Chaine Disney (separate in provider lists) or L'Equipe; guide/iptv hints conflict and no source pins provider A row to one channel",
+   "previousAnswers": [
+    {
+     "file": "06",
+     "verdict": "unidentifiable",
+     "channelName": "La Chaine",
+     "logoURL": null,
+     "notes": "Ambiguous: CA FR LA CHAINE HD could be Automoto La Chaine, La Chaine Meteo, La Chaine Disney (separate in provider lists) or L'Equipe; guide/iptv hints conflict and no source pins provider A row to one channel"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0353",
+  "country": "US",
+  "kind": "channel",
+  "key": "BLACK CINEMA",
+  "rowNames": [
+   "US| BLACK CINEMA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | PLUTO TV"
+  ],
+  "providerHints": [
+   "BlackCinema.us",
+   "epg:BlackCinema.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "MaverickBlackCinema.us@SD",
+    "names": [
+     "Maverick Black Cinema"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "BlackCinema.us",
+    "name": "Black Cinema",
+    "closed": null,
+    "website": "https://pluto.tv/live-tv/black-cinema",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/FKBp987.png",
+      "w": 428,
+      "h": 192,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 428x192",
+   "previousAnswers": [
+    {
+     "file": "17",
+     "verdict": "found",
+     "channelName": "Black Cinema",
+     "logoURL": "https://i.imgur.com/FKBp987.png",
+     "notes": "Pluto TV Black Cinema linear channel (provider B Pluto group, hint BlackCinema.us); distinct from guide MaverickBlackCinema.us@SD so guide null; iptv PNG 428x192 RGBA verified hasAlpha yes; no Wikidata entry for Pluto feed"
+    },
+    {
+     "file": "R03",
+     "verdict": "no_logo_found",
+     "channelName": "Maverick Black Cinema",
+     "logoURL": null,
+     "notes": "no larger logo"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0629",
+  "country": "US",
+  "kind": "channel",
+  "key": "GHOST HUNTERS CHANNEL",
+  "rowNames": [
+   "US: GHOST HUNTERS CHANNEL ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "GhostHunters.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "GhostHunters.us@UK",
+    "names": [
+     "Ghost Hunters Channel"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "GhostHunters.us",
+    "name": "Ghost Hunters",
+    "closed": null,
+    "website": "https://lionsgatechannels.com/channel/ghost-hunters",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/KdBr6rG.png",
+      "w": 434,
+      "h": 232,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real Lionsgate FAST channel Ghost Hunters (iptv-org GhostHunters.us, alt name Ghost Hunters Channel; guide GhostHunters.us@UK), but no logo meeting size gate: best files are iptv-org https://i.imgur.com/KdBr6rG.png (434x232 PNG, RGBA) and official Lionsgate https://lionsgatechannels.com/assets/img/menu-v2/fast-series/Ghost-Hunters.png (179x130 PNG) - both <702px wide and <248px tall. No Commons/Wikipedia logo found (Commons search empty, Ghost Hunters article has no logo file). Row name uses iptv-org alt name Ghost Hunters Channel for same channel.",
+   "previousAnswers": [
+    {
+     "file": "31",
+     "verdict": "no_logo_found",
+     "channelName": "Ghost Hunters Channel",
+     "logoURL": null,
+     "notes": "Real Lionsgate FAST channel Ghost Hunters (iptv-org GhostHunters.us, alt name Ghost Hunters Channel; guide GhostHunters.us@UK), but no logo meeting size gate: best files are iptv-org https://i.imgur.com/KdBr6rG.png (434x232 PNG, RGBA) and official Lionsgate https://lionsgatechannels.com/assets/img/menu-v2/fast-series/Ghost-Hunters.png (179x130 PNG) - both <702px wide and <248px tall. No Commons/Wikipedia logo found (Commons search empty, Ghost Hunters article has no logo file). Row name uses iptv-org alt name Ghost Hunters Channel for same channel."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0760",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE ROMANCES",
+  "rowNames": [
+   "US| MUSIC CHOICE ROMANCES"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoiceRomances.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceRomances.us",
+    "name": "Music Choice Romances",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No qualifying file >=702 wide or >=248 tall: enwiki Music_Choice_logo.png original 456x218 RGBA, official musicchoice.com (Wix) logo PNG 484x186 RGBA, fr/de wiki none, Commons Music-choice-logo.svg is old red wordmark not current silver MC logo, Wikidata Q747557 has no P154. iptv-org thumb 960px is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no Romances/Tropicales-specific logo found",
+   "previousAnswers": [
+    {
+     "file": "38",
+     "verdict": "no_logo_found",
+     "channelName": "Music Choice Romances",
+     "logoURL": null,
+     "notes": "No qualifying file >=702 wide or >=248 tall: enwiki Music_Choice_logo.png original 456x218 RGBA, official musicchoice.com (Wix) logo PNG 484x186 RGBA, fr/de wiki none, Commons Music-choice-logo.svg is old red wordmark not current silver MC logo, Wikidata Q747557 has no P154. iptv-org thumb 960px is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no Romances/Tropicales-specific logo found"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1013",
+  "country": "US",
+  "kind": "channel",
+  "key": "PTVN",
+  "rowNames": [
+   "US| PTVN"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | BIBLICAL | RELIGIOUS"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No qualifying logo found: no Wikidata/iptv-org entry; ptvn.org (Icelandic Christian PTVN) now parked and direct fetch returns HTTP 444, Wayback shows parked Sedo page; Passion Television Network Roku listing exposes no retrievable logo file. Checked Wikidata, iptv-org refs, Roku and ptvn.org/Wayback",
+   "previousAnswers": [
+    {
+     "file": "50",
+     "verdict": "no_logo_found",
+     "channelName": "PTVN",
+     "logoURL": null,
+     "notes": "No qualifying logo found: no Wikidata/iptv-org entry; ptvn.org (Icelandic Christian PTVN) now parked and direct fetch returns HTTP 444, Wayback shows parked Sedo page; Passion Television Network Roku listing exposes no retrievable logo file. Checked Wikidata, iptv-org refs, Roku and ptvn.org/Wayback"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1159",
+  "country": "US",
+  "kind": "channel",
+  "key": "VICTORY CHANNEL",
+  "rowNames": [
+   "US| VICTORY CHANNEL"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | BIBLICAL | RELIGIOUS"
+  ],
+  "providerHints": [
+   "VictoryChannel.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "VictoryChannel.us",
+    "name": "Victory Channel",
+    "closed": null,
+    "website": "https://www.govictory.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/JvH5EdV.png",
+      "w": 132,
+      "h": 34,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "no Wikimedia logo",
+   "previousAnswers": [
+    {
+     "file": "57",
+     "verdict": "no_logo_found",
+     "channelName": "Victory Channel",
+     "logoURL": null,
+     "notes": "no Wikimedia logo"
+    }
+   ]
+  }
+ }
+]

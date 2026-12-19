@@ -1,0 +1,232 @@
+[
+ {
+  "brandID": "B0060",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CF JC",
+  "rowNames": [
+   "CA| CF JC HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "epg:CFJC.ca2"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 300x102",
+   "previousAnswers": [
+    {
+     "file": "03",
+     "verdict": "found",
+     "channelName": "CFJC-TV",
+     "logoURL": "https://upload.wikimedia.org/wikipedia/commons/a/a6/CFJC_Main.png",
+     "notes": "CFJC-TV Kamloops; infobox CFJC Main.png also iptv-org Citytv.ca feed CFJCTV logo; guide CFJCTV.ca@SD exact; small 300px source only"
+    },
+    {
+     "file": "R00",
+     "verdict": "no_logo_found",
+     "channelName": "CF JC",
+     "logoURL": null,
+     "notes": "unidentified feed; no logo"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0228",
+  "country": "US",
+  "kind": "channel",
+  "key": "69 NEWS (WFMZ) PHILADELPHIA",
+  "rowNames": [
+   "US| 69 NEWS (WFMZ) PHILADELPHIA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 163x183",
+   "previousAnswers": [
+    {
+     "file": "11",
+     "verdict": "found",
+     "channelName": "WFMZ-TV (69 News)",
+     "logoURL": "https://upload.wikimedia.org/wikipedia/en/1/1f/WFMZ.png",
+     "notes": "Station WHDH-style local affiliate logo from enwiki WFMZ-TV article; guide WFMZTV691.us@HD exact station; small but only station logo found, alpha verified"
+    },
+    {
+     "file": "R01",
+     "verdict": "no_logo_found",
+     "channelName": "WFMZ-TV (69 News)",
+     "logoURL": null,
+     "notes": "in progress retry search"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0552",
+  "country": "US",
+  "kind": "channel",
+  "key": "DUS (S)",
+  "rowNames": [
+   "US: DUS (S)"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "unidentifiable",
+   "gateReason": "US: DUS (S) matches nothing in iptv-org api_channels/api_logos/guide-channels (only unrelated DUS-prefix names) and no Wikidata/web TV channel hit for 'DUS (S)'; cannot pin to a real channel",
+   "previousAnswers": [
+    {
+     "file": "27",
+     "verdict": "unidentifiable",
+     "channelName": "DUS (S)",
+     "logoURL": null,
+     "notes": "US: DUS (S) matches nothing in iptv-org api_channels/api_logos/guide-channels (only unrelated DUS-prefix names) and no Wikidata/web TV channel hit for 'DUS (S)'; cannot pin to a real channel"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0754",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE HIP-HOP AND R&B",
+  "rowNames": [
+   "US: MUSIC CHOICE HIP-HOP AND R&B",
+   "US| MUSIC CHOICE HIP-HOP AND R&B"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoiceHipHopandRB.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceHipHopandRB.us",
+    "name": "Music Choice Hip-Hop and R&B",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found.",
+   "previousAnswers": [
+    {
+     "file": "37",
+     "verdict": "no_logo_found",
+     "channelName": "Music Choice Hip-Hop and R&B",
+     "logoURL": null,
+     "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0831",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEWS 12 NEW YORK",
+  "rowNames": [
+   "US: NEWS 12 NEW YORK ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "News12NewYork.us@SD",
+    "names": [
+     "News 12 New York"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata. Guide station News12NewYork.us@SD is exactly this channel.",
+   "previousAnswers": [
+    {
+     "file": "41",
+     "verdict": "no_logo_found",
+     "channelName": "News 12 New York",
+     "logoURL": null,
+     "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata. Guide station News12NewYork.us@SD is exactly this channel."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1088",
+  "country": "US",
+  "kind": "channel",
+  "key": "TEAM USA TV",
+  "rowNames": [
+   "US: TEAM USA TV ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "no logo found",
+   "previousAnswers": [
+    {
+     "file": "54",
+     "verdict": "no_logo_found",
+     "channelName": "Team USA TV",
+     "logoURL": null,
+     "notes": "no logo found"
+    }
+   ]
+  }
+ }
+]

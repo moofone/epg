@@ -1,0 +1,333 @@
+[
+ {
+  "brandID": "B0030",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN PUNJABI",
+  "rowNames": [
+   "CA| ATN PUNJABI"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [
+   "ATNPunjabi.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ATNPunjabi.ca",
+    "name": "ATN Punjabi",
+    "closed": null,
+    "website": "http://asiantelevision.com/channel/atn-punjabi",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/9w9Srqq.png",
+      "w": 71,
+      "h": 60,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "ATN Alpha ETC Punjabi renamed ATN Punjabi 2019; enwiki ATN Punjabi.jpg 100x88 JPEG and official ATN logo https://asiantelevision.com/uploads/channel_logo/1553629444_atn-punjabi-web.png 95x90, both below size gate; no Commons/large PNG",
+   "previousAnswers": [
+    {
+     "file": "01",
+     "verdict": "no_logo_found",
+     "channelName": "ATN Punjabi",
+     "logoURL": null,
+     "notes": "ATN Alpha ETC Punjabi renamed ATN Punjabi 2019; enwiki ATN Punjabi.jpg 100x88 JPEG and official ATN logo https://asiantelevision.com/uploads/channel_logo/1553629444_atn-punjabi-web.png 95x90, both below size gate; no Commons/large PNG"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0175",
+  "country": "CA",
+  "kind": "channel",
+  "key": "THE NEWS FORUM",
+  "rowNames": [
+   "CA| THE NEWS FORUM"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | ENGLISH"
+  ],
+  "providerHints": [
+   "TheNewsForum.ca"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "TheNewsForum.ca",
+    "name": "The News Forum",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://i.imgur.com/hhqqiqg.png",
+      "w": 512,
+      "h": 161,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 512x161",
+   "previousAnswers": [
+    {
+     "file": "08",
+     "verdict": "found",
+     "channelName": "The News Forum",
+     "logoURL": "https://i.imgur.com/hhqqiqg.png",
+     "notes": "enwiki The News Forum logo.png (508px) rejected: no alpha channel; transparent iptv-org imgur PNG (512x161, same white logo) used"
+    },
+    {
+     "file": "R00",
+     "verdict": "no_logo_found",
+     "channelName": "The News Forum",
+     "logoURL": null,
+     "notes": "only 508x165 PNG"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0462",
+  "country": "US",
+  "kind": "channel",
+  "key": "CLEO TV",
+  "rowNames": [
+   "US: CLEO TV 4K",
+   "US| CLEO TV HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "CleoTV.us",
+   "epg:CleoTV.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "CleoTV.us",
+    "name": "Cleo TV",
+    "closed": null,
+    "website": "https://mycleo.tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/US0T6DC.png",
+      "w": 510,
+      "h": 147,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 523x150",
+   "previousAnswers": [
+    {
+     "file": "23",
+     "verdict": "found",
+     "channelName": "Cleo TV",
+     "logoURL": "https://upload.wikimedia.org/wikipedia/commons/a/ae/CLEO_TV.png",
+     "notes": "Wikidata Q60788044 P154 logo CLEO TV.png on Commons (523x150, >=512 max); downloaded original and verified RGBA/transparent; iptv hint CleoTV.us"
+    },
+    {
+     "file": "R03",
+     "verdict": "no_logo_found",
+     "channelName": "Cleo TV",
+     "logoURL": null,
+     "notes": "no Wikimedia logo"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0707",
+  "country": "US",
+  "kind": "channel",
+  "key": "LAW AND CRIME",
+  "rowNames": [
+   "US| LAW AND CRIME HD"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "LawCrime.us",
+   "epg:LawAndCrime.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "LawCrime.us@SD",
+    "names": [
+     "Law & Crime Network"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "LawCrime.us",
+    "name": "Law & Crime",
+    "closed": null,
+    "website": "https://lawandcrime.com/",
+    "logos": [
+     {
+      "url": "https://yt3.googleusercontent.com/CRP3YudPa55QypbDnIvuh3erLZTsn2HK8ESR-2fJFFiLJVf7US2CKQELCKK_UowmHA3wCjAdxg=s512-c-k-c0x00ffffff-no-rj",
+      "w": 512,
+      "h": 512,
+      "fmt": "JPEG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "unidentifiable",
+   "gateReason": "PENDING research",
+   "previousAnswers": [
+    {
+     "file": "35",
+     "verdict": "unidentifiable",
+     "channelName": "Law And Crime",
+     "logoURL": null,
+     "notes": "PENDING research"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0805",
+  "country": "US",
+  "kind": "channel",
+  "key": "NECN",
+  "rowNames": [
+   "US: NECN HD",
+   "US| NECN HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "NECN.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "NECN.us",
+    "name": "NECN",
+    "closed": null,
+    "website": "https://www.necn.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/AxLdn9b.png",
+      "w": 512,
+      "h": 111,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Current 2026 logo only found as enwiki WebP 604x165 (below size gate, wrong format); iptv-org PNG 512x111 also below gate. Commons has no NECN logo file; official Spectrum/NECN sites expose no qualifying logo asset (Scene7 asset is regional illustration, trade-press image is logo over photo). No SVG or PNG >=702x248 exists as far as found. Best URL: https://upload.wikimedia.org/wikipedia/en/b/b5/NECN_Logo_2026.webp",
+   "previousAnswers": [
+    {
+     "file": "40",
+     "verdict": "no_logo_found",
+     "channelName": "Spectrum News NECN",
+     "logoURL": null,
+     "notes": "Current 2026 logo only found as enwiki WebP 604x165 (below size gate, wrong format); iptv-org PNG 512x111 also below gate. Commons has no NECN logo file; official Spectrum/NECN sites expose no qualifying logo asset (Scene7 asset is regional illustration, trade-press image is logo over photo). No SVG or PNG >=702x248 exists as far as found. Best URL: https://upload.wikimedia.org/wikipedia/en/b/b5/NECN_Logo_2026.webp"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1066",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM OC16",
+  "rowNames": [
+   "US: SPECTRUM OC16 ᴴᴰ",
+   "US| SPECTRUM OC16",
+   "US| SPECTRUM OC16®"
+  ],
+  "rows": 3,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [
+   "SpectrumOC16.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "SpectrumOC16.us",
+    "name": "Spectrum OC16",
+    "closed": null,
+    "website": null,
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/4a/Oc16_Television.png",
+      "w": 200,
+      "h": 86,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "no Wikipedia/Commons logo for OC16 found",
+   "previousAnswers": [
+    {
+     "file": "53",
+     "verdict": "no_logo_found",
+     "channelName": "Spectrum OC16",
+     "logoURL": null,
+     "notes": "no Wikipedia/Commons logo for OC16 found"
+    }
+   ]
+  }
+ }
+]

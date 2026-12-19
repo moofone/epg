@@ -5,6 +5,7 @@
   "BNNBloomberg.ca@SD": "0b70b31fb735bf0c928d6c835f3b33cb901a6d8d11fc627e24c412a1ff6f3d0a.png",
   "Investigation.ca@SD": "f21d214b656890b2e9179d52306a8a15cd36afb77bae74a9cd358be136b9342c.png",
   "CanalM.ca@SD": "ae3e6e0961600b7d9d62028fa1da03517415d58fca02de28ab0ff21ac8046fc2.png",
+  "CFJCTV.ca@SD": "75c31b0dd537fb7827a06b662cda361693d0f647a1a7b4d7ac7da15d4bc92e2d.png",
   "CHCHDT.ca@SD": "124404921f07c517d974046b626079f9736969a3f2caf62ae1f3bb2f71e9f1d4.png",
   "CKALDT.ca@SD": "75c31b0dd537fb7827a06b662cda361693d0f647a1a7b4d7ac7da15d4bc92e2d.png",
   "CJNTDT.ca@SD": "75c31b0dd537fb7827a06b662cda361693d0f647a1a7b4d7ac7da15d4bc92e2d.png",
@@ -80,6 +81,7 @@
   "FuboSportsNetwork.us@SD": "744217a0910e9af7375b30ac425a120c34e890cdfb9c3b50f7593de1eb3a96f0.png",
   "FXM.us@East": "b226f394264edb335842a3ea5d85b7b14fa96d83b37833250aed7de7761dcc08.png",
   "FXMLatinAmerica.us@SD": "27ccb67b15fb89ba8f989f35ba461a4742e704b6b40a354505227a4e66946a6c.png",
+  "GhostHunters.us@UK": "40e79444acb61923de3ae3cd2d6ed26cee69d13ea83c67df0e3f69748c676de5.png",
   "GolTVLatinAmerica.us@SD": "01c169837477e9f2bc79bbf151e359d5a62d3e8a249625139ec2e2e61cd95612.png",
   "GolTVUSA.us@SD": "01c169837477e9f2bc79bbf151e359d5a62d3e8a249625139ec2e2e61cd95612.png",
   "GameShowNetwork.us@East": "f6efcac3b13affcddb80ef9a4a8674c0b22159ada7b6872f09512fada056f589.png",
@@ -99,6 +101,7 @@
   "InkMaster.us@SD": "0493c26eadf93277d419349c472e5cc03ed26f58ae598500b61f8f3b73daa7f5.png",
   "JohnnyCarsonTV.us@SD": "01424ee1fa22ba1c7e38089f0daa4bd1893d8fcc46baa450464b2ea8e1a5cea3.png",
   "PasionesLatinAmerica.us@SD": "01cfe81cb9e649d6f7176268a1b238460c14c482a525010685e9a170bd353975.png",
+  "LawCrime.us@SD": "a63b3c545d92674f5f0b64f75356589170c66ef9ab10e84c90e9d5de4005ae1f.png",
   "WZME491.us@SD": "15a156d7299782e2447aa925c08d62830b3aa7b4fba6686263db96cba598730e.png",
   "MGMPlusDriveIn.us@SD": "116505e3d7e0bae5c42819da7712a18228a87ce2cabc91a827cf1886bbeea3d4.png",
   "MovieMax.us@East": "51e80d983627a7bb32e4547d0d198d81af40c6cd4a8a08e791eee92c61280738.png",
@@ -126,12 +129,14 @@
   "NBCLX.us@SD": "808d82e3edbc3a9667cc2355b2d850fb102cb9d93d691d79f4e6305ebc92e6d5.png",
   "NBCUniverso.us@East": "95566751dac22a45dbccc28daaa1363f3c5c268fa560a91c1a0525f756dc6411.png",
   "HDNetMovies.us@SD": "911969fadaacc6f6e0fdd9097d36efe3b7e3983f0783cefac4cf7b6cc2eb22b6.png",
+  "News12NewYork.us@SD": "9977cdc4920cbd740e12fc30c948f8f0f0f0bd8227d948d2e5240cb1ba719514.png",
   "NFLNetwork.us@SD": "438260bdc90a45e2c18012e47c8fcc3754c14efbc178be83c207b0699c57af1a.png",
   "NFLRedZone.us@SD": "0c7e69cbaef58c7d9045a16fc63b8efc32b3f8f5b7f2f3c84204cb6c275666ae.png",
   "NHLNetworkAlternate.us@SD": "1eee67d36bd67419020e0147c9b797a87203a39ed7870910b6301be2d15321f5.png",
   "OneAmericaNewsNetwork.us@SD": "0e7bc0df3160c94fa2ef7b20e58a7ed2cb6ee0c3511603ba7abe50b9853fbc90.png",
   "PokerGo.us@UK": "5978021d35e9b83dcac892bf3e77dd2bff4d1b7577fe5a7f5732884a37e332f6.png",
   "PokerGo.us@US": "5978021d35e9b83dcac892bf3e77dd2bff4d1b7577fe5a7f5732884a37e332f6.png",
+  "PowerNationTV.us@SD": "5b44c9cf943201337b4a0bcb867175de438dc5d1bebbaa2c641d7dc75d61d1c3.png",
   "RealAmericasVoice.us@SD": "530d3ffe6d9db7bac43dcbbf5791a764038f09ddfbf0e6ecba014aa024911f01.png",
   "PlutoTVReality.us@CA": "c371e884660b4c3493c8d1d32a40b5282c60399d3a6a7b83225a3d9d210f2683.png",
   "PlutoTVReality.us@LatAm": "c371e884660b4c3493c8d1d32a40b5282c60399d3a6a7b83225a3d9d210f2683.png",
@@ -146,6 +151,7 @@
   "Stadium.us@SD": "5b48548911f7029b04d11d1ab1b4b033c46ae1f03c4d5354354b6dcb1a4e2277.png",
   "TelemundoAlDia.us@HD": "90e1d53ddddf60ed4068d2e7d4d81bfb5da8620f2cfe863669d71cdd3b6bbb14.png",
   "TheAndyGriffithShow.us@SD": "fb2cb5cdc4f805ca42be4c205bf962d866bf478ce77afe383d176e5a2dd33e87.png",
+  "TheCarolBurnettShow.us@SD": "c714b1833e47f3bc4a5cc0305a9e8e10e390667456a187990866a577ddad502d.png",
   "ThePinkPanther.us@SD": "4e7e450e55c3398a955f148d5146a5601d94d1b0947f405cbd42c97594e13416.png",
   "ThisOldHouse.us@SD": "8efc2475cd45ce567df18fccfdef1f0afc8298ab02961579d4fe867d187298e5.png",
   "ThreesCompany.us@SD": "41337dd312f55585f45e4e6e9c0496c896afcdb89a6547e051b8ae90c7ecbba1.png",
@@ -155,7 +161,12 @@
   "PlutoTVWesterns.us@US": "4b3a947c6eb8280bcb259eb73376cc8e20222bd629d9c2e8ec7f6501a86860b5.png",
   "WGNHD.us@SD": "fc47082adfb245b6322e5566b9447d1d94ea9782ba06d333bb8b4bbc4383adc3.png",
   "Wired2FishTV.us@SD": "16793c791c87799c33305a774a478ccb9ff8d56781c0882058bf33d7ea53b82a.png",
-  "WorldFishingNetwork.us@SD": "679c5078132649fcdb8ad44627db11618c98f0e69bbb034c1381268fb95da40c.png"
+  "WorldFishingNetwork.us@SD": "679c5078132649fcdb8ad44627db11618c98f0e69bbb034c1381268fb95da40c.png",
+  "WorldPokerTour.us@Germany": "ff88e9b9f65612d238b798263642b57c534ef291bf81f2813ef7aa392a0590ee.png",
+  "WorldPokerTour.us@Italy": "ff88e9b9f65612d238b798263642b57c534ef291bf81f2813ef7aa392a0590ee.png",
+  "WorldPokerTour.us@Spain": "ff88e9b9f65612d238b798263642b57c534ef291bf81f2813ef7aa392a0590ee.png",
+  "WorldPokerTour.us@UK": "ff88e9b9f65612d238b798263642b57c534ef291bf81f2813ef7aa392a0590ee.png",
+  "WorldPokerTour.us@US": "ff88e9b9f65612d238b798263642b57c534ef291bf81f2813ef7aa392a0590ee.png"
  },
  "aliases": [
   [
@@ -373,6 +384,10 @@
   [
    "FXM.us@East",
    "FXM"
+  ],
+  [
+   "GhostHunters.us@UK",
+   "GHOST HUNTERS"
   ],
   [
    "GolTVUSA.us@SD",
@@ -729,6 +744,13 @@
     "BLOOMBERG"
    ],
    "png": "670d0e3400f16febe963a18b9c0bf4e1df101fcc8c5ff82c972c1bc30d4ba706.png"
+  },
+  "BookTelevision.ca@Art": {
+   "names": [
+    "Book Television",
+    "BOOK TV"
+   ],
+   "png": "e0b5d61b97026fc312c4974e42f8b0f7bc834d80507107a5122cb986638c5744.png"
   },
   "Art3815e1001b20.ca@Art": {
    "names": [
@@ -1104,6 +1126,13 @@
    ],
    "png": "2b50640f3455c6f08f50cbd9d45210a7e77881a0a25623688b17a1d762b0666e.png"
   },
+  "RT.ca@Art": {
+   "names": [
+    "RT",
+    "RUSSIA TODAY"
+   ],
+   "png": "47dd11e76d38ca35d4787374aa537f744a77ae975f2268e509bb4881c5cfbf07.png"
+  },
   "SanDiegoGulls.ca@Art": {
    "names": [
     "San Diego Gulls"
@@ -1164,6 +1193,13 @@
     "The Weather Channel"
    ],
    "png": "59eb7614edbdf46483613b14da79406e0e4c25ad7f60601dee36683ed64dee96.png"
+  },
+  "TiVi5Monde.ca@Art": {
+   "names": [
+    "TiVi5 Monde",
+    "TIVI 5"
+   ],
+   "png": "17aa9081fd2a96ea08e2f3cfcb7cfe6bc6f3c1cc76345bc74c94add628a0238e.png"
   },
   "Art638c293c8707.ca@Art": {
    "names": [
@@ -1334,6 +1370,14 @@
    ],
    "png": "6a07eb05a6349a2a0f895c06ffe1c4eaabf0fc9ebfe4fe19fc7def594ac458e4.png"
   },
+  "AWE.us@Art": {
+   "names": [
+    "AWE (A Wealth of Entertainment)",
+    "A WEALTH OF ENTERTAINMENT (AWE)",
+    "AWE"
+   ],
+   "png": "042ceecbdac08c7b13045964b297ba64750e53bd63c33abfbf1c3d28053a89d6.png"
+  },
   "WBMATV.us@Art": {
    "names": [
     "ABC 33/40",
@@ -1414,12 +1458,6 @@
     "AT&T SportsNet Southwest"
    ],
    "png": "1eda32a2017d3173b0de685cd67fc5d9d519477d7dcd12a9ddd9a742e60f186e.png"
-  },
-  "AWE.us@Art": {
-   "names": [
-    "AWE"
-   ],
-   "png": "042ceecbdac08c7b13045964b297ba64750e53bd63c33abfbf1c3d28053a89d6.png"
   },
   "AXSTVNOW.us@Art": {
    "names": [
@@ -1513,6 +1551,12 @@
     "BALLY SPORTS MIDWEST PLUS (MISSOURI)"
    ],
    "png": "f355e2f679a9679fbe4b084290ff78272cba48d214b616a92b1ddcb7757f1088.png"
+  },
+  "BallySportsNewOrleans.us@Art": {
+   "names": [
+    "Bally Sports New Orleans"
+   ],
+   "png": "5b96fff27ac9adbab25f6f31ed45e2c74cbbf137b2da1a18ccece70ccf8cd014.png"
   },
   "BallySportsNewOrleansPlus.us@Art": {
    "names": [
@@ -1766,6 +1810,12 @@
     "Circle Country"
    ],
    "png": "be6699ed09c47c9c13af67a23e1457e6a09a23b5021183e3ee43133246e470cf.png"
+  },
+  "CMTMusic.us@Art": {
+   "names": [
+    "CMT Music"
+   ],
+   "png": "1467b59c71a39ce95cd2f1b0e9a5c4e135c0752076d74cadfad98b1ca92507e8.png"
   },
   "CNC3.us@Art": {
    "names": [
@@ -2381,6 +2431,36 @@
    ],
    "png": "e014083bb27a61186ddc5858ec7bea7c306c052b871c19704f44123dc4b83e78.png"
   },
+  "News12Brooklyn.us@Art": {
+   "names": [
+    "News 12 Brooklyn"
+   ],
+   "png": "2fca9326ee3d642b7922c2b694db0a9cf8b09f5be973c689166afb4339d01091.png"
+  },
+  "News12Conneticut.us@Art": {
+   "names": [
+    "News 12 Connecticut"
+   ],
+   "png": "2f6f1aa7b07fa0fc8595715b7264185f41440184edf190a4a5d93f6f4936f528.png"
+  },
+  "News12LongIsland.us@Art": {
+   "names": [
+    "News 12 Long Island"
+   ],
+   "png": "33ed9485acd73ebfc078a661e7e9ae7b8b91cdddd80014aab55b6cad0abca585.png"
+  },
+  "News12Bronx.us@Art": {
+   "names": [
+    "News 12 The Bronx"
+   ],
+   "png": "2f6f1aa7b07fa0fc8595715b7264185f41440184edf190a4a5d93f6f4936f528.png"
+  },
+  "News12Westchester.us@Art": {
+   "names": [
+    "News 12 Westchester"
+   ],
+   "png": "2fca9326ee3d642b7922c2b694db0a9cf8b09f5be973c689166afb4339d01091.png"
+  },
   "NextLevelSportsEntertainment.us@Art": {
    "names": [
     "Next Level Sports Entertainment",
@@ -2512,6 +2592,13 @@
    ],
    "png": "d16da09354d0237d45302b79f5d011099ba064f9badba455e14464732236230f.png"
   },
+  "RTNewsRTAmerica.us@Art": {
+   "names": [
+    "RT News (RT America)",
+    "RT NEWS"
+   ],
+   "png": "45e293aa050b9c1dab208a882a52ecf0824a76777b9ee8ada4fc89dbddfa8560.png"
+  },
   "SanJoseSharks.us@Art": {
    "names": [
     "San Jose Sharks"
@@ -2613,11 +2700,23 @@
    ],
    "png": "1229a8f361ffc67f58fafce1d82cb1659fea1eed9397ae81ef716715e5e34a3b.png"
   },
+  "SuperSportTennis.us@Art": {
+   "names": [
+    "SuperSport Tennis"
+   ],
+   "png": "a1088dd82d88690cfbb52e768b4d1ee5bf05cd77e7c5fb79b018c44f163e1064.png"
+  },
   "TampaBayLightning.us@Art": {
    "names": [
     "Tampa Bay Lightning"
    ],
    "png": "1fc30722212f0c50725a31c5eed33a3abe24285de19cb73f9340aadcc17cd191.png"
+  },
+  "TeamUSATV.us@Art": {
+   "names": [
+    "Team USA TV"
+   ],
+   "png": "1b9b00a6657f1e5fae8e2f31a281400d13205383d7eaf3abeca6a39e997de91b.png"
   },
   "TelemundoDeportesAhora.us@Art": {
    "names": [
@@ -2697,11 +2796,24 @@
    ],
    "png": "de330b1779c09e4a22f6992d3831037543bbf09b893d7375bf808f42e7bdd46d.png"
   },
+  "TrinityChannel.us@Art": {
+   "names": [
+    "Trinity Channel",
+    "TRINITY TV"
+   ],
+   "png": "d352e69ad5aac3f75483d53a4b86d993088b4dc4aa85e7d34d61ef281427df0e.png"
+  },
   "TRTWorld.us@Art": {
    "names": [
     "TRT World"
    ],
    "png": "b05001506aa97c52074362dea4489ea634838ede74c534f98a20472039434015.png"
+  },
+  "TubiMLB.us@Art": {
+   "names": [
+    "Tubi MLB"
+   ],
+   "png": "0ecf0ca2d1236a381992c2a29e2f8aec82b00ee33cec4b560bdebd407acd0935.png"
   },
   "KTXATXA21.us@Art": {
    "names": [
@@ -2870,6 +2982,13 @@
     "YAHOO SPORTS NETWORK"
    ],
    "png": "39a6d2e23d77b84a737c008e9884ba6103ff06c1700af35290bf2de02474deb4.png"
+  },
+  "ZeeClassic.us@Art": {
+   "names": [
+    "Zee Classic",
+    "Z CLASSIC"
+   ],
+   "png": "60a1348c57a3a772d876dda4a786912227d4e276e4bd33735a7d4269cddb2e8b.png"
   },
   "ZeeTV.us@Art": {
    "names": [
@@ -3356,8 +3475,15 @@
    "channelName": "BNN Bloomberg"
   },
   "B0048": {
-   "status": "invalid",
-   "notes": "unsafe svg"
+   "status": "found",
+   "station": "BookTelevision.ca@Art",
+   "png": "e0b5d61b97026fc312c4974e42f8b0f7bc834d80507107a5122cb986638c5744.png",
+   "w": 1536,
+   "h": 1054,
+   "alias": "BOOK TV",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/BookTelevision_logo.svg",
+   "confidence": "high",
+   "channelName": "Book Television"
   },
   "B0049": {
    "status": "found",
@@ -3467,8 +3593,15 @@
    "channelName": "CCTV-4"
   },
   "B0060": {
-   "status": "invalid",
-   "notes": "not crisp 300x102"
+   "status": "shared-logo",
+   "station": "CFJCTV.ca@SD",
+   "png": "75c31b0dd537fb7827a06b662cda361693d0f647a1a7b4d7ac7da15d4bc92e2d.png",
+   "w": 1590,
+   "h": 379,
+   "alias": "CF JC",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/CFJC_Main.png",
+   "confidence": "high",
+   "channelName": "CFJC-TV"
   },
   "B0061": {
    "status": "shared-logo",
@@ -4329,8 +4462,15 @@
    "channelName": "Rockford IceHogs"
   },
   "B0153": {
-   "status": "invalid",
-   "notes": "no transparency"
+   "status": "found",
+   "station": "RT.ca@Art",
+   "png": "47dd11e76d38ca35d4787374aa537f744a77ae975f2268e509bb4881c5cfbf07.png",
+   "w": 1536,
+   "h": 1389,
+   "alias": "RUSSIA TODAY",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Russia-today-logo.svg",
+   "confidence": "high",
+   "channelName": "RT"
   },
   "B0154": {
    "status": "california-affiliate",
@@ -4514,10 +4654,6 @@
    "confidence": "high",
    "channelName": "Fight Network"
   },
-  "B0175": {
-   "status": "invalid",
-   "notes": "not crisp 512x161"
-  },
   "B0176": {
    "status": "found",
    "station": "TheWeatherChannel.ca@Art",
@@ -4530,8 +4666,15 @@
    "channelName": "The Weather Channel"
   },
   "B0177": {
-   "status": "invalid",
-   "notes": "not crisp 162x82"
+   "status": "found",
+   "station": "TiVi5Monde.ca@Art",
+   "png": "17aa9081fd2a96ea08e2f3cfcb7cfe6bc6f3c1cc76345bc74c94add628a0238e.png",
+   "w": 1081,
+   "h": 984,
+   "alias": "TIVI 5",
+   "url": "https://i.imgur.com/fVVKpmk.png",
+   "confidence": "medium",
+   "channelName": "TiVi5 Monde"
   },
   "B0178": {
    "status": "found",
@@ -5001,8 +5144,15 @@
    "notes": "provider A show-name row (A HAUNTING 4K): single-show loop named after series; no linear channel brand in guide/iptv-org/Wikidata"
   },
   "B0235": {
-   "status": "invalid",
-   "notes": "not crisp 300x116"
+   "status": "found",
+   "station": "AWE.us@Art",
+   "png": "042ceecbdac08c7b13045964b297ba64750e53bd63c33abfbf1c3d28053a89d6.png",
+   "w": 1500,
+   "h": 620,
+   "alias": "A WEALTH OF ENTERTAINMENT (AWE)",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/A_Wealth_of_Entertainment_network_logo.png",
+   "confidence": "high",
+   "channelName": "AWE (A Wealth of Entertainment)"
   },
   "B0236": {
    "status": "not_a_linear_channel",
@@ -5073,10 +5223,6 @@
   "B0246": {
    "status": "not_a_linear_channel",
    "notes": "Show-named provider row (animated series title), no such linear channel in iptv-org; provider loop"
-  },
-  "B0247": {
-   "status": "invalid",
-   "notes": "not crisp 186x38"
   },
   "B0248": {
    "status": "found",
@@ -5545,8 +5691,15 @@
    "channelName": "FanDuel Sports Network Midwest Plus"
   },
   "B0305": {
-   "status": "invalid",
-   "notes": "not crisp 578x225"
+   "status": "found",
+   "station": "BallySportsNewOrleans.us@Art",
+   "png": "5b96fff27ac9adbab25f6f31ed45e2c74cbbf137b2da1a18ccece70ccf8cd014.png",
+   "w": 1536,
+   "h": 807,
+   "alias": "BALLY SPORTS NEW ORLEANS",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Bally_Sports_logo.svg",
+   "confidence": "low",
+   "channelName": "Bally Sports New Orleans"
   },
   "B0306": {
    "status": "found",
@@ -5951,10 +6104,6 @@
    "status": "not_a_linear_channel",
    "notes": "Show-name 4K loop row; no iptv-org channel or guide station found in ref data"
   },
-  "B0353": {
-   "status": "invalid",
-   "notes": "not crisp 428x192"
-  },
   "B0354": {
    "status": "not_a_linear_channel",
    "notes": "Show-name 4K loop row; no iptv-org channel or guide station found in ref data"
@@ -6082,11 +6231,11 @@
   },
   "B0373": {
    "status": "no_logo_found",
-   "notes": "provider B group is PLUTO TV, iptv-org PlutoTVBoxing.us; best logo found https://i.imgur.com/udpJM7Q.png is 488x102, fails size gate (<702 wide and <248 tall); Commons search for Pluto TV Boxing logo returned 0 hits, Wikidata empty, Pluto pages 404 from here"
+   "notes": "Pluto TV FAST channel; only iptv-org PNG 488x102 (fails size gate); no Commons/Wikidata logo."
   },
   "B0374": {
    "status": "no_logo_found",
-   "notes": "Real Triple-B Media/Main Events FAST channel (launched 2022, watchboxing.tv); no qualifying logo exists in sources checked: Wikidata search empty, Commons Boxing TV logo search no relevant file, iptv-org/guide refs have no Boxing TV entry, official watchboxing.tv site no longer resolves and boxingtv.com was unreachable"
+   "notes": "round2 parent recheck: Real Triple-B Media/Main Events FAST channel (launched 2022, watchboxing.tv); no qualifying logo exists in sources checked: Wikidata search empty, Commons Boxing TV logo search no relevant file, iptv-org/guide refs have no Boxing TV entry, official watchboxing.tv site no longer resolves and boxingtv.com was unreachable"
   },
   "B0375": {
    "status": "not_a_linear_channel",
@@ -6345,7 +6494,7 @@
   },
   "B0409": {
    "status": "no_logo_found",
-   "notes": "Real MX movie channel in iptv-org but no qualifying logo: iptv-org logo https://i.imgur.com/ebTuWRe.png is 158x61 RGBA (fails 702x248 gate); no Wikidata/Commons logo; official cinemadinamita.com returned 502; CleanPNG/KissPNG 1600x581 preview is watermarked with no alpha."
+   "notes": "Round2: MX movie channel; no Wikidata/Wikipedia (en/es) article, Commons search only unrelated files; iptv-org logo 158x61; cinemadinamita.com does not resolve. No qualifying logo."
   },
   "B0410": {
    "status": "not_a_linear_channel",
@@ -6675,8 +6824,15 @@
    "notes": "Numbered CM provider loop row (NETFLIX 5, provider A 'US: CM NETFLIX 5 4K'); Netflix is a streaming service with no such linear channel, no iptv-org channel or guide station in ref data (grep empty), same numbered-CM loop pattern as batch 23"
   },
   "B0490": {
-   "status": "no_logo_found",
-   "notes": "Real channel (formerly CMT Pure Country, Q5013036) but no file passing size gate: Commons File:CMT Music Channel Logo.png only 200x34 (best URL https://upload.wikimedia.org/wikipedia/commons/f/fa/CMT_Music_Channel_Logo.png), iptv-org CMTMusic.us PNG 512x83, official cmt.com only carries main CMT svg; Fubo/DIRECTV/streamable pages 404/blocked, Logopedia has no SVG, Commons candidate filenames none"
+   "status": "found",
+   "station": "CMTMusic.us@Art",
+   "png": "1467b59c71a39ce95cd2f1b0e9a5c4e135c0752076d74cadfad98b1ca92507e8.png",
+   "w": 1536,
+   "h": 1193,
+   "alias": "CMT MUSIC",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/CMT_2017_logo.svg",
+   "confidence": "low",
+   "channelName": "CMT Music"
   },
   "B0491": {
    "status": "found",
@@ -6725,7 +6881,7 @@
   },
   "B0497": {
    "status": "no_logo_found",
-   "notes": "Real Allen Media Group channel Comedy.TV, iptvOrgID ComedyTV.us, but no file passing size gate: iptv-org PNG 364x64 (best URL https://i.imgur.com/KLfXnba.png), official allenmedia.tv logo_comedytv1.png only 145x111, entertainmentstudios.com/es.tv unreachable (502), no Commons/enwiki logo file (API probes none; Logopedia 'SVG NEEDED'), Philo/Fubo/Sling/Xumo distributor pages 404/not carried"
+   "notes": "Allen Media Group Comedy.TV. Checked: allenmedia.tv network page (comedy_tv_logo_sq.png 416x416 colormap, no alpha; logo_comedytv1.png 145x111), iptv-org imgur KLfXnba.png 364x64, comedy.tv (403), entertainmentstudios.com (unreachable), Commons search (only unrelated Comedy channels), enwiki (none), web search. No qualifying transparent file."
   },
   "B0498": {
    "status": "found",
@@ -6891,7 +7047,7 @@
   },
   "B0518": {
    "status": "no_logo_found",
-   "notes": "Channel is now Monumental Sports Network (Q5151012, ex CSN Washington). No qualifying file: enwiki Monumental_Sports_Network_Logo.png 408x244 RGBA and Commons NBC_Sports_Washington.png 600x196 both fail size gate; official monumentalsports.com MNMT-web.png 1920x1080 is white-background RGB (no alpha); corporate logo-color.svg is MSE parent logo, not the network logo. Best URLs: https://upload.wikimedia.org/wikipedia/en/e/e1/Monumental_Sports_Network_Logo.png and https://monumentalsports.com/wp-content/uploads/2024/04/MNMT-web.png"
+   "notes": "Enwiki logo 408x244 and Commons NBC_Sports_Washington.png 600x196, CSNMidAtlantic.png 270x101 all below gate; official monumentalsports.com returns 403 and monumentalsportsnetwork.com is JS-only (no static svg); Wikidata P154 only PNGs. No SVG exists."
   },
   "B0519": {
    "status": "not_a_linear_channel",
@@ -7068,7 +7224,7 @@
   },
   "B0543": {
    "status": "no_logo_found",
-   "notes": "Real DCPS/OCTFME education channel DKN (entertainment.dc.gov/page/district-knowledge-network-dkn) but no qualifying logo: no Wikidata/iptv-org/guide entry; DC gov page logo.png is 220x155 agency logo not DKN; CXTvLive DKN page only offers WebP og-image"
+   "notes": "Real DC public-education channel (DKN, DCPS/OCTFME). No Wikidata/iptv-org/guide entry, no SVG on Commons, web search finds no standalone vector; dc.gov logo is an agency logo 220x155."
   },
   "B0544": {
    "status": "found",
@@ -7106,7 +7262,7 @@
   },
   "B0549": {
    "status": "no_logo_found",
-   "notes": "Pluto TV Duck Dynasty linear channel in iptv-org (DuckDynasty.us, guide DuckDynasty.us@UK) but no qualifying logo: only iptv-org PNG https://i.imgur.com/vMcSlwm.png 476x44 (fails 702x248 gate); no Commons/Wikidata P154 channel logo; Pluto page fetch 404"
+   "notes": "round2 parent recheck: Pluto TV Duck Dynasty linear channel in iptv-org (DuckDynasty.us, guide DuckDynasty.us@UK) but no qualifying logo: only iptv-org PNG https://i.imgur.com/vMcSlwm.png 476x44 (fails 702x248 gate); no Commons/Wikidata P154 channel logo; Pluto page fetch 404"
   },
   "B0550": {
    "status": "not_a_linear_channel",
@@ -7118,7 +7274,7 @@
   },
   "B0552": {
    "status": "unidentifiable",
-   "notes": "US: DUS (S) matches nothing in iptv-org api_channels/api_logos/guide-channels (only unrelated DUS-prefix names) and no Wikidata/web TV channel hit for 'DUS (S)'; cannot pin to a real channel"
+   "notes": "Row 'US: DUS (S)' has no provider group or EPG hint. No match in iptv-org channels/logos/guide-channels (closest DUST.us 'Alien Nation by DUST' is speculative, not supported by the row). Likely a truncated/placeholder or provider-internal label, not a real channel brand."
   },
   "B0553": {
    "status": "found",
@@ -7166,7 +7322,7 @@
   },
   "B0557": {
    "status": "no_logo_found",
-   "notes": "Real Fuse Media FAST channel launched 2024 (enwiki El Rey Network/Fuse Media; fuse.tv/live-tv/el-rey-rebel) under El Rey Network Q5352017, but no qualifying logo: official Fuse logo https://www.fuse.tv/_nuxt/el-rey-rebel/img/el-rey-rebel-logo.png is only 320x181 (fails 702x248 gate); Commons El Rey Network.png 203x147 also sub-gate and is main network not Rebel; Plex page no direct logo"
+   "notes": "Real Fuse Media FAST channel under El Rey Network. Checked: fuse.tv el-rey-rebel-logo.png (320x181, fails gate), Fuse header logo-header.png, elreynetwork.com /images/logo.png (main network), Commons El Rey Network.png 203x147 and El-Rey-Network-logo.jpg 1000x562 (JPEG, parent network, not Rebel), Wikidata Q5352017 P154 (El Rey Network.png), Fuse Media Q124071795 (Fuse Media logo.png, parent), iptv-org (no entry). No qualifying Rebel-specific logo exists."
   },
   "B0558": {
    "status": "not_a_linear_channel",
@@ -7333,7 +7489,7 @@
   },
   "B0583": {
    "status": "no_logo_found",
-   "notes": "Real Pluto TV Fear Factor channel (iptv-org FearFactor.us, guide FearFactor.us@US) but no logo meets size gate: best is enwiki File:Fear-factor-logo.png 695x142 (https://upload.wikimedia.org/wikipedia/en/9/97/Fear-factor-logo.png) and iptv-org https://i.imgur.com/CIYnLWz.png 472x100, both <702px wide and <248px tall; pluto.tv/en/live-tv/fear-factor returned 404 and Pluto API 404; Commons Polish Fear Factor logo is 600x600 RGB no-alpha Polish branding."
+   "notes": "Real Pluto TV channel. Sources checked: enwiki Fear-factor-logo.png 695x142 (just under 702w/248h), iptv-org imgur 472x100, Commons search (only Polish/Malaysian variants), pluto.tv page/API 404, web search. No qualifying file or SVG."
   },
   "B0584": {
    "status": "found",
@@ -7713,12 +7869,26 @@
    "notes": "Provider 4K loop named for the show 'Ghost Adventures'; no linear channel brand, no guide/iptv-org entry for it as a channel. Verdict not_a_linear_channel per brief (show-name loops)."
   },
   "B0628": {
-   "status": "no_logo_found",
-   "notes": "Real Lionsgate FAST channel Ghost Hunters (iptv-org GhostHunters.us, alt name Ghost Hunters Channel; guide GhostHunters.us@UK), but no logo meeting size gate: best files are iptv-org https://i.imgur.com/KdBr6rG.png (434x232 PNG, RGBA) and official Lionsgate https://lionsgatechannels.com/assets/img/menu-v2/fast-series/Ghost-Hunters.png (179x130 PNG) - both <702px wide and <248px tall. No Commons/Wikipedia logo found (Commons search empty, Ghost Hunters article has no logo file)."
+   "status": "found",
+   "station": "GhostHunters.us@UK",
+   "png": "01af111802dbddbd63661daf2d859d4f66556033a71ef34be9dca1b89140c638.png",
+   "w": 438,
+   "h": 299,
+   "alias": "GHOST HUNTERS",
+   "url": "https://lionsgatechannels.com/assets/img/channel/new/ghost-hunters-title.png",
+   "confidence": "medium",
+   "channelName": "Ghost Hunters Channel"
   },
   "B0629": {
-   "status": "no_logo_found",
-   "notes": "Real Lionsgate FAST channel Ghost Hunters (iptv-org GhostHunters.us, alt name Ghost Hunters Channel; guide GhostHunters.us@UK), but no logo meeting size gate: best files are iptv-org https://i.imgur.com/KdBr6rG.png (434x232 PNG, RGBA) and official Lionsgate https://lionsgatechannels.com/assets/img/menu-v2/fast-series/Ghost-Hunters.png (179x130 PNG) - both <702px wide and <248px tall. No Commons/Wikipedia logo found (Commons search empty, Ghost Hunters article has no logo file). Row name uses iptv-org alt name Ghost Hunters Channel for same channel."
+   "status": "found",
+   "station": "GhostHunters.us@UK",
+   "png": "40e79444acb61923de3ae3cd2d6ed26cee69d13ea83c67df0e3f69748c676de5.png",
+   "w": 576,
+   "h": 288,
+   "alias": "GHOST HUNTERS CHANNEL",
+   "url": "https://images.pluto.tv/channels/65cf8ace332fec00081e7ea2/colorLogoPNG.png",
+   "confidence": "medium",
+   "channelName": "Ghost Hunters"
   },
   "B0630": {
    "status": "not_a_linear_channel",
@@ -8146,7 +8316,7 @@
   },
   "B0691": {
    "status": "no_logo_found",
-   "notes": "Real Justice Central.TV channel (iptv-org JusticeCentralTV.us, official justicecentral.tv). Best files fail size gate: official logo_justicecentraltv.png 258x96 RGBA https://justicecentral.tv/files/2024/02/logo_justicecentraltv.png and iptv-org 246x155; ES Networks logo_justice.png 126x111. No SVG or PNG >=702x248 found (Wikidata/Wikipedia/Commons search, official site, ES Networks docs)."
+   "notes": "site icon cropped-logo_justicecentraltv.png 512x512 is an opaque blurry upscale | round2 parent recheck: Real Justice Central.TV channel (iptv-org JusticeCentralTV.us, official justicecentral.tv). Best files fail size gate: official logo_justicecentraltv.png 258x96 RGBA https://justicecentral.tv/files/2024/02/logo_justicecentraltv.png and iptv-org 246x155; ES Networks logo_justice.png 126x111. No SVG or PNG >=702x248 found (Wikidata/Wikipedia/Commons search, official site, ES Networks docs)."
   },
   "B0692": {
    "status": "not_a_linear_channel",
@@ -8162,7 +8332,7 @@
   },
   "B0695": {
    "status": "no_logo_found",
-   "notes": "WCAY-CD Key West branded Key TV (provider hint WCAYCD.us, Wikidata Q7947608). Best file fails size gate: iptv-org PNG 400x90 RGBA https://i.imgur.com/os2okGl.png; Commons File:WCAY34.png 150x90. Official site wcay.floridakeystv.tv unreachable (403). No SVG or PNG >=702x248 found."
+   "notes": "Best: iptv-org PNG 400x90, Commons WCAY34.png 150x90; both fail size gate; official site 403."
   },
   "B0696": {
    "status": "not_a_linear_channel",
@@ -8225,16 +8395,23 @@
    "channelName": "Pasiones"
   },
   "B0706": {
-   "status": "unidentifiable",
-   "notes": "PENDING research"
+   "status": "no_logo_found",
+   "notes": "Law&Crime Network (LawCrime.us); same channel as B0708 whose Commons Law_&_Crime_logo.png 975x175 is opaque navy; lawandcrime.com 403; iptv-org only 512 JPEG"
   },
   "B0707": {
-   "status": "unidentifiable",
-   "notes": "PENDING research"
+   "status": "no_logo_found",
+   "notes": "Law&Crime Network, same channel as B0706/B0708; no transparent logo >=702x248 (Commons 975x175 opaque navy, iptv-org 512 JPEG)"
   },
   "B0708": {
-   "status": "unidentifiable",
-   "notes": "PENDING research"
+   "status": "found",
+   "station": "LawCrime.us@SD",
+   "png": "a63b3c545d92674f5f0b64f75356589170c66ef9ab10e84c90e9d5de4005ae1f.png",
+   "w": 975,
+   "h": 175,
+   "alias": "LAW & CRIME NETWORK",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Law_%26_Crime_logo.png",
+   "confidence": "medium",
+   "channelName": "Law&Crime Network"
   },
   "B0709": {
    "status": "not_a_linear_channel",
@@ -8261,8 +8438,8 @@
    "notes": "TV series title show-name 4K loop row; no iptv-org channel or guide station in ref data, no linear channel brand"
   },
   "B0715": {
-   "status": "unidentifiable",
-   "notes": "PENDING research"
+   "status": "no_logo_found",
+   "notes": "Identified: Lifetime Real Women (LRW), A+E channel (Wikidata Q56304328). Only logo is Commons LRW_logo_2012.png, 400x165 RGBA, below gate (iptv-org 960px URL is a thumb upscale). No SVG on Wikidata, Wikipedia, Commons search. Lifetime 2020 SVG would be a parent logo, not used."
   },
   "B0716": {
    "status": "not_a_linear_channel",
@@ -8284,8 +8461,8 @@
    "channelName": "Local Now"
   },
   "B0719": {
-   "status": "unidentifiable",
-   "notes": "PENDING research"
+   "status": "no_logo_found",
+   "notes": "Identified: Kevin Hart's LOL! Network (Hartbeat/Laugh Out Loud) FAST channel; matches guide station and iptv-org id. Checked: iptv-org imgur Tiy3Ur2.png 312x208, laughoutloud.com lol-logo.png 512x195 (unverified site, under gate), Commons (LOL LLC logo.svg is an unrelated company), Wikidata (no entity), enwiki (no article/logo), hartbeat.com (only Hartbeat symbol, not channel). Nothing passes size gate."
   },
   "B0720": {
    "status": "not_a_linear_channel",
@@ -8405,7 +8582,7 @@
   },
   "B0735": {
    "status": "no_logo_found",
-   "notes": "Channel closed 2022-10-31; no qualifying file: Commons/Wikidata P154 Mgmhd logo.png 197x49 and iptv-org imgur https://i.imgur.com/FRbtrxo.png 250x174 both fail PNG gate (702w/248h); Commons search mgmhd only that file, no SVG/large PNG exists"
+   "notes": "Channel closed 2022-10-31. Only Commons Mgmhd logo.png 197x49 and iptv-org 250x174 (both too small). Not substituting MGM+ (Epix rebrand, File:MGM+ logo.svg) since it is a different channel; if provider row now carries MGM+, that SVG would apply. Checked Commons, enwiki MGM HD/MGM Holdings, Wikidata, iptv-org."
   },
   "B0736": {
    "status": "found",
@@ -8543,43 +8720,43 @@
   },
   "B0752": {
    "status": "no_logo_found",
-   "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+   "notes": "Parent Music Choice only (no 70s lockup; musicchoice.com gallery has no 70s art). Best: https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png 456x218; Commons LogoMusicChoice_notag_red.png 564x232 (old), Music-choice-logo.svg old red; Wikidata has no P154; worldvectorlogo/seeklogo not usable. All fail size gate."
   },
   "B0753": {
    "status": "no_logo_found",
-   "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+   "notes": "round2 parent recheck: No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of t"
   },
   "B0754": {
    "status": "no_logo_found",
-   "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+   "notes": "Best is parent Music Choice logo https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate). Rechecked Commons: Music-choice-logo.svg (old red wordmark, 815x173), LogoMusicChoice notag red.png (564x232 old), Music choice.png (300x300); musicchoice.com has no SVG logo (only emptystate svg); no genre-specific lockup found."
   },
   "B0755": {
    "status": "no_logo_found",
-   "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+   "notes": "parent logo only; enwiki Music_Choice_logo.png 456x218 and official 484x186 fail size gate; Commons SVG is old red logo."
   },
   "B0756": {
    "status": "no_logo_found",
-   "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+   "notes": "Real Music Choice genre channel. No qualifying current logo: enwiki Music_Choice_logo.png 456x218, commons LogoMusicChoice_notag_red.png 564x232 (below gate), official musicchoice.com Wix logos 484x186; Commons Music-choice-logo.svg (815x173 red wordmark+target) is the older red wordmark, not the current MC logo, so rejected; Wikidata Q747557 no P154; no jazz-specific lockup (parent logo only); iptv-org 960px thumb is an upscale."
   },
   "B0757": {
    "status": "no_logo_found",
-   "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+   "notes": "Parent Music Choice logo only (no Max lockup). enwiki original 456x218, official musicchoice.com Wix original MC Guide Logo.png 484x186 RGBA (re-downloaded and verified) both fail size gate; Commons svg is old 2015 red logo."
   },
   "B0758": {
    "status": "no_logo_found",
-   "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+   "notes": "parent logo only. Checked: enwiki Music_Choice_logo.png 456x218, musicchoice.com Wix 'MC Guide Logo.png' 484x186 RGBA, Commons Music-choice-logo.svg (old red wordmark 815x173, not current), Wikidata no P154, iptv-org 960px thumb is an upscale. No feed-specific Pop Hits lockup; nothing meets size gate."
   },
   "B0759": {
    "status": "no_logo_found",
-   "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+   "notes": "Music Choice genre channel; parent logo only. Checked Wikidata Q747557, Commons (Music-choice-logo.svg is old red wordmark, not the current silver MC script; LogoMusicChoice notag red.png 564x232; Music choice.png 300x300), enwiki Music_Choice_logo.png 456x218, musicchoice.com (header logo 484x186; 3840px genre art on Wix is photo/art tiles and has no Rock Hits logo). Nothing qualifying."
   },
   "B0760": {
    "status": "no_logo_found",
-   "notes": "No qualifying file >=702 wide or >=248 tall: enwiki Music_Choice_logo.png original 456x218 RGBA, official musicchoice.com (Wix) logo PNG 484x186 RGBA, fr/de wiki none, Commons Music-choice-logo.svg is old red wordmark not current silver MC logo, Wikidata Q747557 has no P154. iptv-org thumb 960px is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no Romances/Tropicales-specific logo found"
+   "notes": "Parent Music Choice logo only: enwiki 456x218, musicchoice.com Wix 484x186, Commons SVG is old red wordmark; none pass size gate."
   },
   "B0761": {
    "status": "no_logo_found",
-   "notes": "No qualifying file >=702 wide or >=248 tall: enwiki Music_Choice_logo.png original 456x218 RGBA, official musicchoice.com (Wix) logo PNG 484x186 RGBA, fr/de wiki none, Commons Music-choice-logo.svg is old red wordmark not current silver MC logo, Wikidata Q747557 has no P154. iptv-org thumb 960px is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no Romances/Tropicales-specific logo found (Tropicales)"
+   "notes": "round2 parent recheck: No qualifying file >=702 wide or >=248 tall: enwiki Music_Choice_logo.png original 456x218 RGBA, official musicchoice.com (Wix) logo PNG 484x186 RGBA, fr/de wiki none, Commons Music-choice-logo.svg is old red wordmark not current silver MC logo, Wikidata Q747557 has no P154. iptv-org thumb 960px is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choi"
   },
   "B0762": {
    "status": "found",
@@ -8931,7 +9108,7 @@
   },
   "B0797": {
    "status": "no_logo_found",
-   "notes": "now Spectrum News NECN; only current logo found is enwiki local File:NECN Logo 2026.webp 604x165 (wrong format and below 702x248 gate) https://upload.wikimedia.org/wikipedia/en/b/b5/NECN_Logo_2026.webp ; iptv-org NECN.us imgur PNG 512x111 also fails size; Commons has no NECN/Spectrum NECN logo; official Spectrum site 404/no larger file"
+   "notes": "round2 parent recheck: now Spectrum News NECN; only current logo found is enwiki local File:NECN Logo 2026.webp 604x165 (wrong format and below 702x248 gate) https://upload.wikimedia.org/wikipedia/en/b/b5/NECN_Logo_2026.webp ; iptv-org NECN.us imgur PNG 512x111 also fails size; Commons has no NECN/Spectrum NECN logo; official Spectrum site 404/no larger file"
   },
   "B0798": {
    "status": "found",
@@ -8952,7 +9129,7 @@
   },
   "B0801": {
    "status": "no_logo_found",
-   "notes": "Checked iptv-org logos: 3840x2160 JPEG on white background (JPEG, no transparency) and Roku PNG 290x218 below size gate; official VHX site logo is white-background JPG (NBT+ 550x365); iOS app icon is white-box JPEG. No qualifying transparent SVG/PNG at gate size found. Best URL tried: https://i.imgur.com/oLvTOqQ.jpeg"
+   "notes": "Round2: iptv-org NationalBlackTV.us logos: 3840x2160 JPEG (no alpha), Roku PNG 290x218; no Wikipedia article, no Commons/Wikidata entry (searches empty); official site VHX JPG only. Best URL https://i.imgur.com/oLvTOqQ.jpeg"
   },
   "B0802": {
    "status": "found",
@@ -8989,7 +9166,7 @@
   },
   "B0805": {
    "status": "no_logo_found",
-   "notes": "Current 2026 logo only found as enwiki WebP 604x165 (below size gate, wrong format); iptv-org PNG 512x111 also below gate. Commons has no NECN logo file; official Spectrum/NECN sites expose no qualifying logo asset (Scene7 asset is regional illustration, trade-press image is logo over photo). No SVG or PNG >=702x248 exists as far as found. Best URL: https://upload.wikimedia.org/wikipedia/en/b/b5/NECN_Logo_2026.webp"
+   "notes": "round2 parent recheck: Current 2026 logo only found as enwiki WebP 604x165 (below size gate, wrong format); iptv-org PNG 512x111 also below gate. Commons has no NECN logo file; official Spectrum/NECN sites expose no qualifying logo asset (Scene7 asset is regional illustration, trade-press image is logo over photo). No SVG or PNG >=702x248 exists as far as found. Best URL: https://upload.wikimedia.org/wikipedia/en/b/b5/N"
   },
   "B0806": {
    "status": "found",
@@ -9096,7 +9273,7 @@
   },
   "B0823": {
    "status": "no_logo_found",
-   "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata. Row name 'NEW JERSEY 12 NEWS' is the same channel as B0830 News 12 New Jersey."
+   "notes": "Same channel as News 12 New Jersey. Current logo only as Commons News_12_logo_2019.png 484x104 RGBA and a 268x294 PNG. Commons News 12 Networks logo.svg is 78x22 and pre-2019. news12.com header SVG is white inline, not usable. Checked Wikidata (P154 of Q17071643), Commons search, en Wikipedia, news12.com."
   },
   "B0824": {
    "status": "found",
@@ -9132,32 +9309,74 @@
    "channelName": "New York Rangers"
   },
   "B0827": {
-   "status": "no_logo_found",
-   "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata."
+   "status": "found",
+   "station": "News12Brooklyn.us@Art",
+   "png": "2fca9326ee3d642b7922c2b694db0a9cf8b09f5be973c689166afb4339d01091.png",
+   "w": 268,
+   "h": 294,
+   "alias": "NEWS 12 BROOKLYN",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_updated_News12_logo_as_of_November_2019.png",
+   "confidence": "low",
+   "channelName": "News 12 Brooklyn"
   },
   "B0828": {
-   "status": "no_logo_found",
-   "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata. Provider hint News12PlusConnecticut.us is the News12+ Connecticut simulcast; row name is the main News 12 Connecticut channel (iptv-org id spelled News12Conneticut.us)."
+   "status": "found",
+   "station": "News12Conneticut.us@Art",
+   "png": "2f6f1aa7b07fa0fc8595715b7264185f41440184edf190a4a5d93f6f4936f528.png",
+   "w": 1536,
+   "h": 508,
+   "alias": "NEWS 12 CONNECTICUT",
+   "url": "https://connecticut.news12.com/",
+   "confidence": "medium",
+   "channelName": "News 12 Connecticut"
   },
   "B0829": {
-   "status": "no_logo_found",
-   "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata."
+   "status": "found",
+   "station": "News12LongIsland.us@Art",
+   "png": "33ed9485acd73ebfc078a661e7e9ae7b8b91cdddd80014aab55b6cad0abca585.png",
+   "w": 1536,
+   "h": 315,
+   "alias": "NEWS 12 LONG ISLAND",
+   "url": "https://longisland.news12.com/",
+   "confidence": "low",
+   "channelName": "News 12 Long Island"
   },
   "B0830": {
    "status": "no_logo_found",
-   "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata."
+   "notes": "round2 parent recheck: Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Op"
   },
   "B0831": {
-   "status": "no_logo_found",
-   "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata. Guide station News12NewYork.us@SD is exactly this channel."
+   "status": "found",
+   "station": "News12NewYork.us@SD",
+   "png": "9977cdc4920cbd740e12fc30c948f8f0f0f0bd8227d948d2e5240cb1ba719514.png",
+   "w": 1536,
+   "h": 508,
+   "alias": "NEWS 12 NEW YORK",
+   "url": "https://newyork.news12.com/",
+   "confidence": "high",
+   "channelName": "News 12 New York"
   },
   "B0832": {
-   "status": "no_logo_found",
-   "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata. No standalone Wikidata item for the Bronx channel; parent is News 12 Networks Q17071643."
+   "status": "found",
+   "station": "News12Bronx.us@Art",
+   "png": "2f6f1aa7b07fa0fc8595715b7264185f41440184edf190a4a5d93f6f4936f528.png",
+   "w": 1536,
+   "h": 508,
+   "alias": "NEWS 12 THE BRONX",
+   "url": "https://bronx.news12.com/",
+   "confidence": "low",
+   "channelName": "News 12 The Bronx"
   },
   "B0833": {
-   "status": "no_logo_found",
-   "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata. No standalone Wikidata item for the Westchester channel; parent is News 12 Networks Q17071643."
+   "status": "found",
+   "station": "News12Westchester.us@Art",
+   "png": "2fca9326ee3d642b7922c2b694db0a9cf8b09f5be973c689166afb4339d01091.png",
+   "w": 268,
+   "h": 294,
+   "alias": "NEWS 12 WESTCHESTER",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_updated_News12_logo_as_of_November_2019.png",
+   "confidence": "medium",
+   "channelName": "News 12 Westchester"
   },
   "B0834": {
    "status": "found",
@@ -9900,7 +10119,7 @@
   },
   "B0987": {
    "status": "no_logo_found",
-   "notes": "Real channel (iptv OutsideTV.us, epg hint OutsideTV.us; guide candidate OutsideTVPlus.us@SD is the distinct Outside TV+ service, so guideStationID null) but no qualifying file: Commons/enwiki File:Outside TV.png only 250x56 PNG; iptv-org best https://i.imgur.com/0UMmG41.png is 512x130 RGBA (downloaded and verified, fails 702w/248h gate), cynopsis copy 484x192, Dish distributor asset 240x120; official outsidetv.com/watch.outsideonline.com serves no standalone logo file (no logo img/SVG in page). Best URL: https://i.imgur.com/0UMmG41.png"
+   "notes": "Real channel (guide OutsideTVPlus.us@SD is distinct Outside+ service). Checked: Commons Outside TV.png 250x56, iptv-org imgur 512x130 and cynopsis 484x192, DistroTV 238x59, outsidetv.com homepage (only inline Outside+ yellow SVG, a different brand; og:image is a 1600x900 colormap banner), enwiki article, web search (seeklogo only). No qualifying Outside TV file."
   },
   "B0988": {
    "status": "found",
@@ -10070,8 +10289,15 @@
    "notes": "Provider loop named after the drama series Poldark; no linear TV channel by this name in Wikidata or iptv-org"
   },
   "B1007": {
-   "status": "no_logo_found",
-   "notes": "No qualifying file: iptv-org logo https://i.imgur.com/jguTO8E.png is 211x87 (below size gate); official powernationtv.com header is inline old red-box SVG, pn_icon_2024.png is opaque 400x400 red box, pn_studios_light.svg is the white Studios variant. Best URL: https://i.imgur.com/jguTO8E.png"
+   "status": "found",
+   "station": "PowerNationTV.us@SD",
+   "png": "5b44c9cf943201337b4a0bcb867175de438dc5d1bebbaa2c641d7dc75d61d1c3.png",
+   "w": 1536,
+   "h": 390,
+   "alias": "POWERNATION",
+   "url": "https://www.powernationtv.com/",
+   "confidence": "medium",
+   "channelName": "PowerNation TV"
   },
   "B1008": {
    "status": "found",
@@ -10106,11 +10332,11 @@
   },
   "B1013": {
    "status": "no_logo_found",
-   "notes": "No qualifying logo found: no Wikidata/iptv-org entry; ptvn.org (Icelandic Christian PTVN) now parked and direct fetch returns HTTP 444, Wayback shows parked Sedo page; Passion Television Network Roku listing exposes no retrievable logo file. Checked Wikidata, iptv-org refs, Roku and ptvn.org/Wayback"
+   "notes": "Likely Passion Television Network (religious group). No Wikidata/iptv-org entry; ptvn.org parked; no logo retrievable."
   },
   "B1014": {
    "status": "no_logo_found",
-   "notes": "No qualifying logo found: PTVN Music (ptvn.org / Roku channel by ChristianWorldMedia) has no Wikidata/iptv-org entry; ptvn.org fetch returns HTTP 444/parked, Roku listing exposes no logo file, myTuner artwork is 256x256 opaque (fails transparency/size quality)"
+   "notes": "round2 parent recheck: No qualifying logo found: PTVN Music (ptvn.org / Roku channel by ChristianWorldMedia) has no Wikidata/iptv-org entry; ptvn.org fetch returns HTTP 444/parked, Roku listing exposes no logo file, myTuner artwork is 256x256 opaque (fails transparency/size quality)"
   },
   "B1015": {
    "status": "found",
@@ -10213,8 +10439,15 @@
    "channelName": "RT Documentary"
   },
   "B1026": {
-   "status": "invalid",
-   "notes": "no transparency"
+   "status": "found",
+   "station": "RTNewsRTAmerica.us@Art",
+   "png": "45e293aa050b9c1dab208a882a52ecf0824a76777b9ee8ada4fc89dbddfa8560.png",
+   "w": 1103,
+   "h": 1316,
+   "alias": "RT NEWS",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RT_America_Logo.png",
+   "confidence": "medium",
+   "channelName": "RT News (RT America)"
   },
   "B1027": {
    "status": "found",
@@ -10396,11 +10629,11 @@
   },
   "B1051": {
    "status": "no_logo_found",
-   "notes": "Short provider name for Space City Home Network (Houston Astros/Rockets RSN, ex AT&T SportsNet Southwest). Only logo found is en-wiki File:Space_City_Home_Network_Logo.png 466x154 (fails 702x248 gate) at https://upload.wikimedia.org/wikipedia/en/a/ad/Space_City_Home_Network_Logo.png; Commons has no other file, Logopedia lists SVG NEEDED, official site is a parked lander, trademark drawing is 320x106 no-alpha. No qualifying file exists."
+   "notes": "spacecityhomenetwork.com parked | round2 parent recheck: Short provider name for Space City Home Network (Houston Astros/Rockets RSN, ex AT&T SportsNet Southwest). Only logo found is en-wiki File:Space_City_Home_Network_Logo.png 466x154 (fails 702x248 gate) at https://upload.wikimedia.org/wikipedia/en/a/ad/Space_City_Home_Network_Logo.png; Commons has no other file, Logopedia lists SVG NEEDED, official site is a parked lander, trademark drawing is 320x1"
   },
   "B1052": {
    "status": "no_logo_found",
-   "notes": "Same channel as B1051. Only logo found is en-wiki 466x154 PNG (below size gate) at https://upload.wikimedia.org/wikipedia/en/a/ad/Space_City_Home_Network_Logo.png; checked Commons/en-wiki search, iptv-org, guide, official site (parked lander), Logopedia (SVG NEEDED), trademark image (320x106). No qualifying file."
+   "notes": "Round2: only en-wiki File:Space_City_Home_Network_Logo.png 466x154 (below gate; article has no other image); no Wikidata/Commons logo; official site is a parked lander. Best URL https://upload.wikimedia.org/wikipedia/en/a/ad/Space_City_Home_Network_Logo.png"
   },
   "B1053": {
    "status": "found",
@@ -10547,15 +10780,29 @@
   },
   "B1066": {
    "status": "no_logo_found",
-   "notes": "no Wikipedia/Commons logo for OC16 found"
+   "notes": "oc16.tv is a JS app; en-wiki Oc16_Television.png 200x86 | round2 parent recheck: no Wikipedia/Commons logo for OC16 found"
   },
   "B1067": {
-   "status": "no_logo_found",
-   "notes": "ambiguous Spectrum Sports overflow feed; no distinct logo"
+   "status": "shared-logo",
+   "station": "SpectrumSports1.us@Art",
+   "png": "13e268b24459099ae5e742c862b667c742b0d006c8e9f2899a70f170dc98e247.png",
+   "w": 1536,
+   "h": 342,
+   "alias": "SPECTRUM SPORTS 1",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Spectrum_Sportsnet_logo.svg",
+   "confidence": "low",
+   "channelName": "Spectrum Sports 1"
   },
   "B1068": {
-   "status": "no_logo_found",
-   "notes": "ambiguous Spectrum Sports overflow feed; no distinct logo"
+   "status": "shared-logo",
+   "station": "SpectrumSports2.us@Art",
+   "png": "13e268b24459099ae5e742c862b667c742b0d006c8e9f2899a70f170dc98e247.png",
+   "w": 1536,
+   "h": 342,
+   "alias": "SPECTRUM SPORTS 2",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Spectrum_Sportsnet_logo.svg",
+   "confidence": "low",
+   "channelName": "Spectrum Sports 2"
   },
   "B1069": {
    "status": "shared-logo",
@@ -10581,8 +10828,8 @@
    "notes": "Spectrum event overflow feed, no channel brand"
   },
   "B1073": {
-   "status": "unidentifiable",
-   "notes": "no channel of this name found"
+   "status": "no_logo_found",
+   "notes": "Identified as SportStak, a StreamStak TV LLC multi-sport FAST channel (streamstak.com/sportstak, also on DAZN/DistroTV). Logos load dynamically via Supabase in an SPA; no static logo file found (streamstak-logo.png is the network logo 13KB, not channel). No Commons/Wikidata entry."
   },
   "B1074": {
    "status": "found",
@@ -10672,12 +10919,19 @@
    "channelName": "SundanceTV"
   },
   "B1084": {
-   "status": "no_logo_found",
-   "notes": "no SuperSport Tennis logo on Wikimedia"
+   "status": "found",
+   "station": "SuperSportTennis.us@Art",
+   "png": "a1088dd82d88690cfbb52e768b4d1ee5bf05cd77e7c5fb79b018c44f163e1064.png",
+   "w": 1527,
+   "h": 1536,
+   "alias": "SUPERSPORT TENNIS",
+   "url": "https://supersport.com/images/SuperSportsLogo.svg",
+   "confidence": "low",
+   "channelName": "SuperSport Tennis"
   },
   "B1085": {
-   "status": "no_logo_found",
-   "notes": "no logo on Wikimedia"
+   "status": "not_a_linear_channel",
+   "notes": "Single-show Pluto TV loop; no channel brand distinct from the show"
   },
   "B1086": {
    "status": "not_a_linear_channel",
@@ -10695,8 +10949,15 @@
    "channelName": "Tampa Bay Lightning"
   },
   "B1088": {
-   "status": "no_logo_found",
-   "notes": "no logo found"
+   "status": "found",
+   "station": "TeamUSATV.us@Art",
+   "png": "1b9b00a6657f1e5fae8e2f31a281400d13205383d7eaf3abeca6a39e997de91b.png",
+   "w": 1536,
+   "h": 223,
+   "alias": "TEAM USA TV",
+   "url": "https://res.cloudinary.com/usopc-prod/image/upload/v1676054595/TeamUSA%20Assets/Assets/Logo-main-teamUSA_xdtsfd.svg",
+   "confidence": "medium",
+   "channelName": "Team USA TV"
   },
   "B1089": {
    "status": "not_a_linear_channel",
@@ -10789,8 +11050,15 @@
    "channelName": "TheBlaze"
   },
   "B1101": {
-   "status": "no_logo_found",
-   "notes": "FAST channel; Wikidata P154 | rejected https://upload.wikimedia.org/wikipedia/commons/c/c5/The_Carol_Burnett_Show_logo.svg: ['<image'] 0x0"
+   "status": "found",
+   "station": "TheCarolBurnettShow.us@SD",
+   "png": "c714b1833e47f3bc4a5cc0305a9e8e10e390667456a187990866a577ddad502d.png",
+   "w": 1022,
+   "h": 146,
+   "alias": "THE CAROL BURNETT SHOW",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/The_Carol_Burnett_Show_logo.svg",
+   "confidence": "medium",
+   "channelName": "The Carol Burnett Show"
   },
   "B1102": {
    "status": "not_a_linear_channel",
@@ -11096,7 +11364,7 @@
   },
   "B1146": {
    "status": "no_logo_found",
-   "notes": "no logo on Wikimedia"
+   "notes": "enwiki File:Tosh 0-titleCard.png is 599x166 (fails gate); iptv-org imgur 474x126 fails; no Commons logo; Pluto TV FAST channel."
   },
   "B1147": {
    "status": "not_a_linear_channel",
@@ -11107,8 +11375,15 @@
    "notes": "provider 4K show loop"
   },
   "B1149": {
-   "status": "unidentifiable",
-   "notes": "ambiguous name"
+   "status": "found",
+   "station": "TrinityChannel.us@Art",
+   "png": "d352e69ad5aac3f75483d53a4b86d993088b4dc4aa85e7d34d61ef281427df0e.png",
+   "w": 720,
+   "h": 480,
+   "alias": "TRINITY TV",
+   "url": "https://static.wixstatic.com/media/175e85_d46c06a06eac49f08d1be0aa39af7978.png",
+   "confidence": "low",
+   "channelName": "Trinity Channel"
   },
   "B1150": {
    "status": "found",
@@ -11122,8 +11397,15 @@
    "channelName": "TRT World"
   },
   "B1151": {
-   "status": "no_logo_found",
-   "notes": "Tubi FAST channel; no own logo"
+   "status": "found",
+   "station": "TubiMLB.us@Art",
+   "png": "0ecf0ca2d1236a381992c2a29e2f8aec82b00ee33cec4b560bdebd407acd0935.png",
+   "w": 1537,
+   "h": 829,
+   "alias": "TUBI MLB",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Major_League_Baseball_logo.svg",
+   "confidence": "low",
+   "channelName": "Tubi MLB"
   },
   "B1152": {
    "status": "not_a_linear_channel",
@@ -11189,8 +11471,15 @@
    "channelName": "Vegas Golden Knights"
   },
   "B1159": {
-   "status": "no_logo_found",
-   "notes": "no Wikimedia logo"
+   "status": "found",
+   "station": "VictoryChannel.us@Art",
+   "png": "cb1d2ff6f1306845d34572bb604343db20825e985c479da9889560fc3e0edcdd.png",
+   "w": 960,
+   "h": 221,
+   "alias": "VICTORY CHANNEL",
+   "url": "https://www.govictory.com/wp-content/themes/victory2027/public/build/assets/victory-channel-logo-white-CRN8PF-3.webp",
+   "confidence": "medium",
+   "channelName": "Victory Channel"
   },
   "B1160": {
    "status": "found",
@@ -11485,8 +11774,15 @@
    "channelName": "World Fishing Network"
   },
   "B1191": {
-   "status": "no_logo_found",
-   "notes": "only 483x142 PNG"
+   "status": "found",
+   "station": "WorldPokerTour.us@US",
+   "png": "ff88e9b9f65612d238b798263642b57c534ef291bf81f2813ef7aa392a0590ee.png",
+   "w": 2500,
+   "h": 736,
+   "alias": "WORLD POKER TOUR",
+   "url": "file:///Users/greg/dev/git/wt/epg/channel-art-exhaust/scratch/S00/WPT_Light_R.png",
+   "confidence": "high",
+   "channelName": "World Poker Tour"
   },
   "B1192": {
    "status": "found",
@@ -11508,8 +11804,15 @@
    "notes": "provider loop"
   },
   "B1195": {
-   "status": "no_logo_found",
-   "notes": "no Wikimedia logo"
+   "status": "found",
+   "station": "ZeeClassic.us@Art",
+   "png": "60a1348c57a3a772d876dda4a786912227d4e276e4bd33735a7d4269cddb2e8b.png",
+   "w": 800,
+   "h": 800,
+   "alias": "Z CLASSIC",
+   "url": "https://static.cdnlogo.com/logos/z/39/zee-classic_800.png",
+   "confidence": "medium",
+   "channelName": "Zee Classic"
   },
   "B1196": {
    "status": "found",

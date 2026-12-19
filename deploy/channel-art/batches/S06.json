@@ -1,0 +1,252 @@
+[
+ {
+  "brandID": "B0034",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ATN SPORTS",
+  "rowNames": [
+   "CA: ATN SPORTS",
+   "CA| ATN SPORTS"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "ATN-own Canadian sports service (official ATN page); no Wikidata/Wikipedia article or Commons logo, best official ATN logo https://asiantelevision.com/uploads/channel_logo/1705938285_atn-sports-web.png only 95x90 RGBA, below size gate",
+   "previousAnswers": [
+    {
+     "file": "01",
+     "verdict": "no_logo_found",
+     "channelName": "ATN Sports",
+     "logoURL": null,
+     "notes": "ATN-own Canadian sports service (official ATN page); no Wikidata/Wikipedia article or Commons logo, best official ATN logo https://asiantelevision.com/uploads/channel_logo/1705938285_atn-sports-web.png only 95x90 RGBA, below size gate"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0183",
+  "country": "CA",
+  "kind": "channel",
+  "key": "TRACE AFRICA",
+  "rowNames": [
+   "CA FR: TRACE AFRICA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "TraceAfrica.fr@SD",
+    "names": [
+     "Trace Africa"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No qualifying transparent PNG >=702 wide or >=248 tall found: best is iptv https://i.imgur.com/kPUkoS7.png 512x242 RGBA (just under gate); enwiki Trace_Africa_logo.webp 512x512 renders on white with no alpha; Commons Trace.TV logo 520x133 also too small; guide TraceAfrica.fr@SD exact",
+   "previousAnswers": [
+    {
+     "file": "09",
+     "verdict": "no_logo_found",
+     "channelName": "Trace Africa",
+     "logoURL": null,
+     "notes": "No qualifying transparent PNG >=702 wide or >=248 tall found: best is iptv https://i.imgur.com/kPUkoS7.png 512x242 RGBA (just under gate); enwiki Trace_Africa_logo.webp 512x512 renders on white with no alpha; Commons Trace.TV logo 520x133 also too small; guide TraceAfrica.fr@SD exact"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0497",
+  "country": "US",
+  "kind": "channel",
+  "key": "COMEDY TV",
+  "rowNames": [
+   "US: COMEDY TV HD",
+   "US| COMEDY TV HD"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "ComedyTV.us",
+   "epg:CMDTVHD Comedy.TV HD"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "ComedyTV.us",
+    "name": "Comedy.TV",
+    "closed": null,
+    "website": "https://entertainmentstudios.com/network/comedy-tv/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/KLfXnba.png",
+      "w": 364,
+      "h": 64,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real Allen Media Group channel Comedy.TV, iptvOrgID ComedyTV.us, but no file passing size gate: iptv-org PNG 364x64 (best URL https://i.imgur.com/KLfXnba.png), official allenmedia.tv logo_comedytv1.png only 145x111, entertainmentstudios.com/es.tv unreachable (502), no Commons/enwiki logo file (API probes none; Logopedia 'SVG NEEDED'), Philo/Fubo/Sling/Xumo distributor pages 404/not carried",
+   "previousAnswers": [
+    {
+     "file": "24",
+     "verdict": "no_logo_found",
+     "channelName": "Comedy.TV",
+     "logoURL": null,
+     "notes": "Real Allen Media Group channel Comedy.TV, iptvOrgID ComedyTV.us, but no file passing size gate: iptv-org PNG 364x64 (best URL https://i.imgur.com/KLfXnba.png), official allenmedia.tv logo_comedytv1.png only 145x111, entertainmentstudios.com/es.tv unreachable (502), no Commons/enwiki logo file (API probes none; Logopedia 'SVG NEEDED'), Philo/Fubo/Sling/Xumo distributor pages 404/not carried"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0719",
+  "country": "US",
+  "kind": "channel",
+  "key": "LOL! NETWORK",
+  "rowNames": [
+   "US: LOL! NETWORK ᴿᴬᵂ"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "KevinHartsLOLNetwork.us@SD",
+    "names": [
+     "LOL! Network"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "KevinHartsLOLNetwork.us",
+    "name": "Kevin Hart's LOL! Network",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/laughoutloud",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Tiy3Ur2.png",
+      "w": 312,
+      "h": 208,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "unidentifiable",
+   "gateReason": "PENDING research",
+   "previousAnswers": [
+    {
+     "file": "35",
+     "verdict": "unidentifiable",
+     "channelName": "Lol! Network",
+     "logoURL": null,
+     "notes": "PENDING research"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0827",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEWS 12 BROOKLYN",
+  "rowNames": [
+   "US: NEWS 12 BROOKLYN",
+   "US| NEWS 12 BROOKLYN"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "News12Brooklyn.us",
+   "epg:us.News 12 Brooklyn HDTV"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata.",
+   "previousAnswers": [
+    {
+     "file": "41",
+     "verdict": "no_logo_found",
+     "channelName": "News 12 Brooklyn",
+     "logoURL": null,
+     "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1068",
+  "country": "US",
+  "kind": "channel",
+  "key": "SPECTRUM SPORTS 2",
+  "rowNames": [
+   "US: SPECTRUM SPORTS 2 ᴴᴰ",
+   "US| SPECTRUM SPORTS 2"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | SPECTRUM NETWORK"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "ambiguous Spectrum Sports overflow feed; no distinct logo",
+   "previousAnswers": [
+    {
+     "file": "53",
+     "verdict": "no_logo_found",
+     "channelName": "Spectrum Sports 2",
+     "logoURL": null,
+     "notes": "ambiguous Spectrum Sports overflow feed; no distinct logo"
+    }
+   ]
+  }
+ }
+]

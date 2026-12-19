@@ -1,0 +1,251 @@
+[
+ {
+  "brandID": "B0058",
+  "country": "CA",
+  "kind": "channel",
+  "key": "CCTV ENTERTAINMENT",
+  "rowNames": [
+   "CA| CCTV ENTERTAINMENT"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Zhongguo central TV entertainment channel logo on zh.wikipedia File:CCTV Entertainment Channel Logo.png (https://upload.wikimedia.org/wikipedia/zh/8/88/CCTV_Entertainment_Channel_Logo.png) is 536x185 PNG below size gate (needs >=702 wide or >=248 tall); enwiki article has no logo and no SVG/larger file found on Commons",
+   "previousAnswers": [
+    {
+     "file": "02",
+     "verdict": "no_logo_found",
+     "channelName": "CCTV Entertainment",
+     "logoURL": null,
+     "notes": "Zhongguo central TV entertainment channel logo on zh.wikipedia File:CCTV Entertainment Channel Logo.png (https://upload.wikimedia.org/wikipedia/zh/8/88/CCTV_Entertainment_Channel_Logo.png) is 536x185 PNG below size gate (needs >=702 wide or >=248 tall); enwiki article has no logo and no SVG/larger file found on Commons"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0214",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ZOOM CANADA",
+  "rowNames": [
+   "CA| ZOOM CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "CANADA | FOREIGN"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 95x90",
+   "previousAnswers": [
+    {
+     "file": "10",
+     "verdict": "found",
+     "channelName": "ATN Zoom",
+     "logoURL": "https://asiantelevision.com/uploads/channel_logo/1507822651_atn-zoom-web.png",
+     "notes": "Zoom Canada = ATN Zoom (Canada/foreign); official ATN site PNG RGBA but only 95x90. Wikipedia logo is a 182px JPEG so official PNG preferred"
+    },
+    {
+     "file": "R01",
+     "verdict": "no_logo_found",
+     "channelName": "ATN Zoom",
+     "logoURL": null,
+     "notes": "in progress retry search"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0549",
+  "country": "US",
+  "kind": "channel",
+  "key": "DUCK DYNASTY",
+  "rowNames": [
+   "US: DUCK DYNASTY 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "DuckDynasty.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "DuckDynasty.us@UK",
+    "names": [
+     "Duck Dynasty"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "DuckDynasty.us",
+    "name": "Duck Dynasty",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/duck-dynasty-gb",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/vMcSlwm.png",
+      "w": 476,
+      "h": 44,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Pluto TV Duck Dynasty linear channel in iptv-org (DuckDynasty.us, guide DuckDynasty.us@UK) but no qualifying logo: only iptv-org PNG https://i.imgur.com/vMcSlwm.png 476x44 (fails 702x248 gate); no Commons/Wikidata P154 channel logo; Pluto page fetch 404",
+   "previousAnswers": [
+    {
+     "file": "27",
+     "verdict": "no_logo_found",
+     "channelName": "Duck Dynasty",
+     "logoURL": null,
+     "notes": "Pluto TV Duck Dynasty linear channel in iptv-org (DuckDynasty.us, guide DuckDynasty.us@UK) but no qualifying logo: only iptv-org PNG https://i.imgur.com/vMcSlwm.png 476x44 (fails 702x248 gate); no Commons/Wikidata P154 channel logo; Pluto page fetch 404"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0753",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE CLASSIC COUNTRY",
+  "rowNames": [
+   "US: MUSIC CHOICE CLASSIC COUNTRY HD",
+   "US| MUSIC CHOICE CLASSIC COUNTRY"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoiceClassicCountry.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceClassicCountry.us",
+    "name": "Music Choice Classic Country",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found.",
+   "previousAnswers": [
+    {
+     "file": "37",
+     "verdict": "no_logo_found",
+     "channelName": "Music Choice Classic Country",
+     "logoURL": null,
+     "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0830",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEWS 12 NEW JERSEY",
+  "rowNames": [
+   "US| NEWS 12 NEW JERSEY"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-b"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata.",
+   "previousAnswers": [
+    {
+     "file": "41",
+     "verdict": "no_logo_found",
+     "channelName": "News 12 New Jersey",
+     "logoURL": null,
+     "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1085",
+  "country": "US",
+  "kind": "channel",
+  "key": "TAKESHI'S CASTLE",
+  "rowNames": [
+   "US: TAKESHI'S CASTLE 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [
+   {
+    "id": "TakeshisCastle.us@Germany",
+    "names": [
+     "Takeshi's Castle"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "no logo on Wikimedia",
+   "previousAnswers": [
+    {
+     "file": "54",
+     "verdict": "no_logo_found",
+     "channelName": "Takeshi's Castle",
+     "logoURL": null,
+     "notes": "no logo on Wikimedia"
+    }
+   ]
+  }
+ }
+]

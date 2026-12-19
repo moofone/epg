@@ -1,0 +1,266 @@
+[
+ {
+  "brandID": "B0093",
+  "country": "CA",
+  "kind": "channel",
+  "key": "ES1 CANADA",
+  "rowNames": [
+   "CA FR: ES1 CANADA"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "ES1 renamed MGG TV 1 Feb 2022 (CRTC 2022-52). No qualifying logo: Commons/Wikipedia/frwiki none; iptv-org MGGTV.fr logo is 113x33; Webedia banner is logo on marble photo, not transparent. Best found https://i.imgur.com/TFXXcIB.png (113x33, fails size gate)",
+   "previousAnswers": [
+    {
+     "file": "04",
+     "verdict": "no_logo_found",
+     "channelName": "ES1 Canada (MGG TV)",
+     "logoURL": null,
+     "notes": "ES1 renamed MGG TV 1 Feb 2022 (CRTC 2022-52). No qualifying logo: Commons/Wikipedia/frwiki none; iptv-org MGGTV.fr logo is 113x33; Webedia banner is logo on marble photo, not transparent. Best found https://i.imgur.com/TFXXcIB.png (113x33, fails size gate)"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0247",
+  "country": "US",
+  "kind": "channel",
+  "key": "AFN SPORT",
+  "rowNames": [
+   "US: AFN SPORT HD",
+   "US| AFN SPORT"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA SPORTS"
+  ],
+  "providerHints": [
+   "AFNSports.us",
+   "epg:AFNSports.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "invalid",
+   "gateReason": "not crisp 186x38",
+   "previousAnswers": [
+    {
+     "file": "12",
+     "verdict": "found",
+     "channelName": "AFN Sports",
+     "logoURL": "https://i.imgur.com/dGRhc5A.png",
+     "notes": "American Forces Network sports channel; channel-specific logo from iptv-org entry (RGBA); only 186px found, official AFN site returned 502, no AFN Sports logo on Wikimedia (Commons AFN parent logo rejected as not channel-specific)"
+    },
+    {
+     "file": "R01",
+     "verdict": "no_logo_found",
+     "channelName": "AFN Sports",
+     "logoURL": null,
+     "notes": "in progress retry search"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0578",
+  "country": "US",
+  "kind": "channel",
+  "key": "FANTASY SPORTS NETWORK",
+  "rowNames": [
+   "US: FANTASY SPORTS NETWORK"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "GamePlus.ca",
+    "name": "Game+",
+    "closed": null,
+    "website": "https://www.gameplusnetwork.com/",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/Lj69WbR.png",
+      "w": 460,
+      "h": 144,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real channel is Game+ (iptv-org GamePlus.ca alt name 'Fantasy Sports Network'; launched as FNTSY Sports Network 2014-2019, rebranded Game+ 2019) but no logo meets size gate: best is enwiki File:Game Plus Neetwork.png 460x160 (https://upload.wikimedia.org/wikipedia/en/c/c1/Game_Plus_Neetwork.png), iptv-org PNG 460x144, FNTSY file is the old logo; Commons search and official gameplusnetwork.com (Wix, no logo file) found nothing larger",
+   "previousAnswers": [
+    {
+     "file": "28",
+     "verdict": "no_logo_found",
+     "channelName": "Game+",
+     "logoURL": null,
+     "notes": "Real channel is Game+ (iptv-org GamePlus.ca alt name 'Fantasy Sports Network'; launched as FNTSY Sports Network 2014-2019, rebranded Game+ 2019) but no logo meets size gate: best is enwiki File:Game Plus Neetwork.png 460x160 (https://upload.wikimedia.org/wikipedia/en/c/c1/Game_Plus_Neetwork.png), iptv-org PNG 460x144, FNTSY file is the old logo; Commons search and official gameplusnetwork.com (Wix, no logo file) found nothing larger"
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0757",
+  "country": "US",
+  "kind": "channel",
+  "key": "MUSIC CHOICE MAX",
+  "rowNames": [
+   "US: MUSIC CHOICE  MAX",
+   "US| MUSIC CHOICE  MAX"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | USA"
+  ],
+  "providerHints": [
+   "MusicChoiceMax.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [
+   {
+    "id": "MusicChoiceMax.us",
+    "name": "Music Choice Max",
+    "closed": null,
+    "website": "https://www.musicchoice.com/",
+    "logos": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c6/Music_Choice_logo.png/960px-Music_Choice_logo.png",
+      "w": 960,
+      "h": 459,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found.",
+   "previousAnswers": [
+    {
+     "file": "37",
+     "verdict": "no_logo_found",
+     "channelName": "Music Choice Max",
+     "logoURL": null,
+     "notes": "No qualifying file >=702 wide or >=248 tall and no feed-specific logo: current Music Choice logo is the silver/white MC script - enwiki Music_Choice_logo.png original 456x218 RGBA and official musicchoice.com logo PNG 484x186 RGBA both fail the size gate; Commons Music-choice-logo.svg (2015) is the old red wordmark, not current; Wikidata Q747557 has no P154; iptv-org 960px thumb is an upscale of the 456px original. Best URL https://upload.wikimedia.org/wikipedia/en/c/c6/Music_Choice_logo.png (456x218, fails size gate); parent Music Choice logo only, no genre-specific lockup found."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B0833",
+  "country": "US",
+  "kind": "channel",
+  "key": "NEWS 12 WESTCHESTER",
+  "rowNames": [
+   "US: NEWS 12 WESTCHESTER HD",
+   "US| NEWS 12 WESTCHESTER"
+  ],
+  "rows": 2,
+  "providers": [
+   "provider-b",
+   "provider-a"
+  ],
+  "providerGroups": [
+   "ENGLISH US | NEWS NET"
+  ],
+  "providerHints": [
+   "News12Westchester.us"
+  ],
+  "guideStationCandidates": [],
+  "iptvOrgCandidates": [],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata. No standalone Wikidata item for the Westchester channel; parent is News 12 Networks Q17071643.",
+   "previousAnswers": [
+    {
+     "file": "41",
+     "verdict": "no_logo_found",
+     "channelName": "News 12 Westchester",
+     "logoURL": null,
+     "notes": "Real News 12 regional channel (parent News 12 Networks Q17071643) but no qualifying logo file: current 2019 logo on Commons is only 484x104 RGBA PNG (best URL https://upload.wikimedia.org/wikipedia/commons/7/7a/News_12_logo_2019.png), below the 702px-wide/248px-tall gate; Commons News 12 Networks logo.svg is the pre-2019 logo, not current; official news12.com header is an inline white NEWS12/by-Optimum SVG on a dark header, not a standalone transparent channel logo; iptv-org imgur/thumbs are smaller or upscaled. No region-specific lockup found on Wikipedia/Wikidata. No standalone Wikidata item for the Westchester channel; parent is News 12 Networks Q17071643."
+    }
+   ]
+  }
+ },
+ {
+  "brandID": "B1146",
+  "country": "US",
+  "kind": "channel",
+  "key": "TOSH.0",
+  "rowNames": [
+   "US: TOSH.0 4K"
+  ],
+  "rows": 1,
+  "providers": [
+   "provider-a"
+  ],
+  "providerGroups": [],
+  "providerHints": [
+   "Tosh0.us"
+  ],
+  "guideStationCandidates": [
+   {
+    "id": "Tosh0.us@SD",
+    "names": [
+     "Tosh.0"
+    ],
+    "hasIcon": true
+   }
+  ],
+  "iptvOrgCandidates": [
+   {
+    "id": "Tosh0.us",
+    "name": "Tosh.0",
+    "closed": null,
+    "website": "https://pluto.tv/en/live-tv/tosh-1",
+    "logos": [
+     {
+      "url": "https://i.imgur.com/sXkluxg.png",
+      "w": 474,
+      "h": 126,
+      "fmt": "PNG",
+      "feed": null
+     }
+    ]
+   }
+  ],
+  "round2": {
+   "status": "no_logo_found",
+   "gateReason": "no logo on Wikimedia",
+   "previousAnswers": [
+    {
+     "file": "57",
+     "verdict": "no_logo_found",
+     "channelName": "Tosh.0",
+     "logoURL": null,
+     "notes": "no logo on Wikimedia"
+    }
+   ]
+  }
+ }
+]

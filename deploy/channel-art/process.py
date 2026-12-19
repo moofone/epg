@@ -40,7 +40,7 @@ def camel(s):
     return ''.join(w[:1].upper() + w[1:] for w in re.findall(r'[A-Za-z0-9]+', unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode())) or 'Channel'
 
 ART = 'http://192.168.2.192:3000/channel-art/'
-SIZES = json.load(open(pathlib.Path.home() / 'dev/git/wt/Plozz/coverage72/.build/exhaust/offline/sizes.json'))
+SIZES = json.load(open(pathlib.Path(__file__).resolve().parent / 'ref' / 'harness' / 'data' / 'sizes.json'))
 def crisp(wh): return bool(wh) and (wh[0] >= 702 or wh[1] >= 248)
 GAZ = json.load(open(here / 'ref' / 'gazetteer.json'))
 PLACES = set(GAZ['canadaCities']) | set(GAZ['canadaRegions'])
@@ -79,8 +79,9 @@ stats = collections.Counter(); rejects = []
 latest = {}
 for f in sorted((here / 'results').glob('*.json')):  # digits sort before R: a retry replaces the first answer
     for r in json.load(open(f)):
+        if f.stem[0] == 'S' and r.get('country') != 'US': continue  # round 2 is US only
         prev = latest.get(r.get('brandID'))
-        if prev and r.get('verdict') != 'found' and prev.get('verdict') == 'found' and f.stem.startswith('R'):
+        if prev and r.get('verdict') != 'found' and prev.get('verdict') == 'found' and f.stem[0] in 'RS':
             prev.setdefault('notes', ''); continue  # an unsuccessful retry keeps the original (still gated)
         latest[r.get('brandID')] = r
 if True:
